@@ -1,23 +1,31 @@
-# Mirror 安装包与更新源
+# Mirror
 
-这里只分发完整安装包与签名更新清单，不镜像开发仓库或提交历史，不存放用户数据、账号令牌或签名私钥。完整安装包包含运行所需的 Python 后台。
+Mirror 是一款本地使用的日历和专注工具。你可以记录待办、得分和心得，也可以提前预约一段专注时间。
 
-## 下载
+**[下载最新版](https://github.com/hejibin20/look_at_me-releases/releases/latest)** · [查看版本记录](https://github.com/hejibin20/look_at_me-releases/releases) · [反馈问题](https://github.com/hejibin20/look_at_me-releases/issues/new)
 
-- [正式版本](https://github.com/hejibin20/look_at_me-releases/releases/latest)
-- 初始 0.1.0 目前只提供 Linux amd64 DEB，包含日历、Python 后台和专注保护服务。
-- Windows/macOS 安装包需要在对应系统构建；不要下载其他系统的包。
+## 下载和安装
 
-首次手动安装含更新功能的版本后，可在「设置 → 应用更新」使用更新。默认自动检查和下载，安装前仍须确认及必要的管理员授权。专注或主动屏蔽有效时不会安装更新。
+当前公开版本提供 **Ubuntu 64 位（Intel 或 AMD）** 完整安装包。打开发布页的 **Assets**，下载 `effi-hjb_0.2.6_amd64.deb`。你可以用系统的软件安装器打开它，也可以在下载目录运行：
 
-## 测试主动更新
+```bash
+sudo apt install ./effi-hjb_0.2.6_amd64.deb
+```
 
-在「设置 → 应用更新 → 更新源」点击「填入 GitHub 测试源」并保存。保持自动检查下载开启，即可演练检查与下载。
+已安装 Mirror 的用户可以从 **设置 → 应用更新** 检查新版。应用会校验更新签名，安装前会请你确认。覆盖升级会保留本机数据。
 
-测试源：`https://github.com/hejibin20/look_at_me-releases/releases/download/v0.1.1-demo/mirror-update.json`
+## 开始使用
 
-演练 Release 为 prerelease，清单签名包含 test_only=true，前后端都禁止安装。文件只有占位文本，并非应用安装包。它不会成为正式 latest。演练结束后恢复「GitHub 更新源」。
+1. **选择记录模式。** 完全手动打分、只记录窗口标题、或允许截屏并使用自动计分，都可以从设置切换。
+2. **记录今天。** 在今日任务清单勾选已完成的任务。右键日历上的日期可以写心得。
+3. **安排一段专注时间。** 从「专注模式」选择规则、设定时长。常用规则可以保存，也能用于单次预约和定期约定。
 
-正常更新源：`https://github.com/hejibin20/look_at_me-releases/releases/latest/download/mirror-update.json`
+使用自动计分时，可以从「自动计分」打开 Look At Me，在时间线里复核分类。GNOME Wayland 用户首次启用截屏时，需要在系统弹窗里选择共享的屏幕。
 
-所有包都应验证签名、大小和 SHA-256；不允许降级，不清空个人数据或专注安全账本来升级。
+## 数据和隐私
+
+日历、窗口标题、截图和归档视频保存在本机。截屏模式会记录所选屏幕中可见的内容。可以在 Look At Me 设置敏感应用和标题关键词，命中时会跳过采样。
+
+电脑版可以导出日历和 Look At Me 备份。完整备份可能包含窗口标题、截图和视频。需要重置或卸载时，从应用的「卸载与重置」选择对应操作。
+
+反馈问题时，请注明 Mirror 版本、操作系统和复现步骤。分享截图前，请先遮住个人信息。
