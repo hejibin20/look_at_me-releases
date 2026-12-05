@@ -6,10 +6,10 @@ Mirror 是一款本地使用的日历和专注工具。你可以记录待办、�
 
 ## 下载和安装
 
-当前公开版本提供 **Ubuntu 64 位（Intel 或 AMD）** 完整安装包。打开发布页的 **Assets**，下载 `effi-hjb_0.2.6_amd64.deb`。你可以用系统的软件安装器打开它，也可以在下载目录运行：
+当前公开版本提供 **Ubuntu 64 位（Intel 或 AMD）** 完整安装包。打开发布页的 **Assets**，下载 `Mirror-0.2.6-linux-amd64.deb`。你可以用系统的软件安装器打开它，也可以在下载目录运行：
 
 ```bash
-sudo apt install ./effi-hjb_0.2.6_amd64.deb
+sudo apt install ./Mirror-0.2.6-linux-amd64.deb
 ```
 
 已安装 Mirror 的用户可以从 **设置 → 应用更新** 检查新版。应用会校验更新签名，安装前会请你确认。覆盖升级会保留本机数据。
