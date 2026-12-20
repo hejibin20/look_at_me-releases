@@ -6,11 +6,7 @@ Mirror 是一款本地使用的日历和专注工具。你可以记录待办、�
 
 ## 下载和安装
 
-当前公开版本提供 **Ubuntu 64 位（Intel 或 AMD）** 完整安装包。打开发布页的 **Assets**，下载 `Mirror-0.2.6-linux-amd64.deb`。你可以用系统的软件安装器打开它，也可以在下载目录运行：
-
-```bash
-sudo apt install ./Mirror-0.2.6-linux-amd64.deb
-```
+在发行页的 **Assets** 中，Windows x64 用户下载以 `x64-setup.exe` 结尾的安装包，Ubuntu amd64 用户下载以 `linux-amd64.deb` 结尾的安装包。
 
 已安装 Mirror 的用户可以从 **设置 → 应用更新** 检查新版。应用会校验更新签名，安装前会请你确认。覆盖升级会保留本机数据。
 
@@ -36,7 +32,11 @@ sudo apt install ./Mirror-0.2.6-linux-amd64.deb
 
 Mirror 是闭源软件。你可以出于个人需要在自己的设备上下载安装和使用，也欢迎分享[GitHub 官方下载页](https://github.com/hejibin20/look_at_me-releases/releases)或 [Gitee 官方下载页](https://gitee.com/hejibin20/look_at_me-releases/releases)。除法律允许的情形外，未经授权，不得复制、修改或重新分发 Mirror 的专有代码和原创美术资源。
 
+本声明适用于 Mirror 已发布及未来发布的各个版本中著作权人依法享有权利的内容。各版本已有的授权及第三方组件许可不受影响。
+
 Mirror is proprietary software. You may download, install and use it on your own devices for personal use. Please share the official download links. Except where permitted by law, copying, modifying or redistributing Mirror’s proprietary code or original artwork requires permission.
+
+This notice covers content in all past and future versions of Mirror to which the copyright holder holds rights under applicable law. Existing permissions for each version and third-party licenses remain unaffected.
 
 ### 第三方组件 · Third-party components
 
