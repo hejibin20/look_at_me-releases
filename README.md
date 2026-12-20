@@ -29,3 +29,17 @@ sudo apt install ./Mirror-0.2.6-linux-amd64.deb
 电脑版可以导出日历和 Look At Me 备份。完整备份可能包含窗口标题、截图和视频。需要重置或卸载时，从应用的「卸载与重置」选择对应操作。
 
 反馈问题时，请注明 Mirror 版本、操作系统和复现步骤。分享截图前，请先遮住个人信息。
+
+## 版权与使用许可 · Copyright and use
+
+© 2026 hejibin20. All rights reserved.
+
+Mirror 是闭源软件。你可以出于个人需要在自己的设备上下载安装和使用，也欢迎分享[GitHub 官方下载页](https://github.com/hejibin20/look_at_me-releases/releases)或 [Gitee 官方下载页](https://gitee.com/hejibin20/look_at_me-releases/releases)。除法律允许的情形外，未经授权，不得复制、修改或重新分发 Mirror 的专有代码和原创美术资源。
+
+Mirror is proprietary software. You may download, install and use it on your own devices for personal use. Please share the official download links. Except where permitted by law, copying, modifying or redistributing Mirror’s proprietary code or original artwork requires permission.
+
+### 第三方组件 · Third-party components
+
+第三方组件按各自的许可协议分发。上述限制不影响这些协议赋予你的权利。Mirror 通过独立进程调用 [FFmpeg 和 FFprobe](https://ffmpeg.org/)。采用新版打包流程的安装包在视频工具旁提供 `GPL-3.0.txt`、`THIRD-PARTY.txt` 和 `FFmpeg-source.zip`，含对应的 FFmpeg 和 x264 源码、构建脚本及校验值。
+
+Third-party components retain their own licenses. Mirror’s terms do not limit your rights under those licenses. Mirror runs FFmpeg and FFprobe as separate programs. Installers using the new distribution process include the GNU GPL v3 license, third-party notices and the corresponding FFmpeg and x264 source code, build script and checksums in the files listed above.
