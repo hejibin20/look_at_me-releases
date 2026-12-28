@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/hejibin20/look_at_me-releases/releases/latest"><img src="../../images/GitHub.svg" alt="Baixar · GitHub" width="122"></a>&nbsp;&nbsp;<a href="https://gitee.com/hejibin20/look_at_me-releases/releases"><img src="../../images/Gitee.svg" alt="Baixar · Gitee" width="122"></a><br>
-  <sub>Windows x64 · Ubuntu amd64 · <a href="https://hejibin20.github.io/look_at_me-releases/pt-BR/">Site oficial do Mirror</a><br>Sem cadastro · Dados no seu dispositivo · Três modos de registro</sub>
+  <sub>Windows x64 · Ubuntu amd64 · <a href="https://hejibin20.github.io/look_at_me-releases/pt-BR/">Site oficial do Mirror</a> · <a href="https://github.com/hejibin20/look_at_me-releases/discussions">Comunidade</a><br>Sem cadastro · Dados no seu dispositivo · Três modos de registro</sub>
 </p>
 
 <p align="center">
@@ -131,7 +131,7 @@ A ideia inicial veio do gráfico de contribuições do GitHub. O calendário foi
 
 ## Contato e sugestões
 
-[hejibin20@mails.ucas.ac.cn](mailto:hejibin20@mails.ucas.ac.cn) · [Relatar um problema](https://github.com/hejibin20/look_at_me-releases/issues/new)
+[hejibin20@mails.ucas.ac.cn](mailto:hejibin20@mails.ucas.ac.cn) · [Relatar um problema](https://github.com/hejibin20/look_at_me-releases/issues/new) · [Comunidade](https://github.com/hejibin20/look_at_me-releases/discussions)
 
 Envie sua opinião em **Ajustes → Enviar feedback**. Ao relatar um problema, se possível informe a versão do Mirror, o sistema operacional e os passos para reproduzi-lo. Oculte os dados pessoais antes de compartilhar capturas ou registros.
 

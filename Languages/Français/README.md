@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/hejibin20/look_at_me-releases/releases/latest"><img src="../../images/GitHub.svg" alt="Télécharger · GitHub" width="122"></a>&nbsp;&nbsp;<a href="https://gitee.com/hejibin20/look_at_me-releases/releases"><img src="../../images/Gitee.svg" alt="Télécharger · Gitee" width="122"></a><br>
-  <sub>Windows x64 · Ubuntu amd64 · <a href="https://hejibin20.github.io/look_at_me-releases/fr-FR/">Site officiel de Mirror</a><br>Sans inscription · Données sur votre appareil · Trois modes d’enregistrement</sub>
+  <sub>Windows x64 · Ubuntu amd64 · <a href="https://hejibin20.github.io/look_at_me-releases/fr-FR/">Site officiel de Mirror</a> · <a href="https://github.com/hejibin20/look_at_me-releases/discussions">Communauté</a><br>Sans inscription · Données sur votre appareil · Trois modes d’enregistrement</sub>
 </p>
 
 <p align="center">
@@ -131,7 +131,7 @@ Il est facile de se laisser distraire en ligne, que les réseaux sociaux et les 
 
 ## Contact et commentaires
 
-[hejibin20@mails.ucas.ac.cn](mailto:hejibin20@mails.ucas.ac.cn) · [Signaler un problème](https://github.com/hejibin20/look_at_me-releases/issues/new)
+[hejibin20@mails.ucas.ac.cn](mailto:hejibin20@mails.ucas.ac.cn) · [Signaler un problème](https://github.com/hejibin20/look_at_me-releases/issues/new) · [Communauté](https://github.com/hejibin20/look_at_me-releases/discussions)
 
 Écrivez-moi dans **Réglages → Votre avis**. En cas de problème, précisez si possible la version de Mirror, votre système et les étapes pour le reproduire. Masquez les données personnelles avant de partager des captures ou des journaux.
 

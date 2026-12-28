@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/hejibin20/look_at_me-releases/releases/latest"><img src="../../images/GitHub.svg" alt="다운로드 · GitHub" width="122"></a>&nbsp;&nbsp;<a href="https://gitee.com/hejibin20/look_at_me-releases/releases"><img src="../../images/Gitee.svg" alt="다운로드 · Gitee" width="122"></a><br>
-  <sub>Windows x64 · Ubuntu amd64 · <a href="https://hejibin20.github.io/look_at_me-releases/ko-KR/">Mirror 공식 사이트</a><br>가입 불필요 · 기록은 기기에 저장 · 세 가지 기록 모드 중 선택 가능</sub>
+  <sub>Windows x64 · Ubuntu amd64 · <a href="https://hejibin20.github.io/look_at_me-releases/ko-KR/">Mirror 공식 사이트</a> · <a href="https://github.com/hejibin20/look_at_me-releases/discussions">커뮤니티</a><br>가입 불필요 · 기록은 기기에 저장 · 세 가지 기록 모드 중 선택 가능</sub>
 </p>
 
 <p align="center">
@@ -131,7 +131,7 @@ Cold Turkey처럼 차분하게 판단할 수 있을 때 나중에 사용할 앱�
 
 ## 문의 및 의견 보내기
 
-[hejibin20@mails.ucas.ac.cn](mailto:hejibin20@mails.ucas.ac.cn) · [문제 신고](https://github.com/hejibin20/look_at_me-releases/issues/new)
+[hejibin20@mails.ucas.ac.cn](mailto:hejibin20@mails.ucas.ac.cn) · [문제 신고](https://github.com/hejibin20/look_at_me-releases/issues/new) · [커뮤니티](https://github.com/hejibin20/look_at_me-releases/discussions)
 
 ‘설정 → 의견 보내기’에서 의견을 보내 주세요. 문제를 알려 주실 때 Mirror 버전, 운영체제, 재현 방법을 적어 주시면 도움이 됩니다. 스크린샷이나 로그를 공유하기 전에 개인 정보를 가려 주세요.
 

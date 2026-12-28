@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/hejibin20/look_at_me-releases/releases/latest"><img src="../../images/GitHub.svg" alt="下载 · GitHub" width="122"></a>&nbsp;&nbsp;<a href="https://gitee.com/hejibin20/look_at_me-releases/releases"><img src="../../images/Gitee.svg" alt="下载 · Gitee" width="122"></a><br>
-  <sub>Windows x64 · Ubuntu amd64 · <a href="https://hejibin20.github.io/look_at_me-releases/zh-CN/">Mirror 官网</a><br>无需注册 · 记录保存在本机 · 三种记录模式可选</sub>
+  <sub>Windows x64 · Ubuntu amd64 · <a href="https://hejibin20.github.io/look_at_me-releases/zh-CN/">Mirror 官网</a> · <a href="https://github.com/hejibin20/look_at_me-releases/discussions">社区讨论</a><br>无需注册 · 记录保存在本机 · 三种记录模式可选</sub>
 </p>
 
 <p align="center">
@@ -131,7 +131,7 @@ GitHub 贡献图给了我最初的灵感。格子日历是 Mirror 最早的功�
 
 ## 联系与反馈
 
-[hejibin20@mails.ucas.ac.cn](mailto:hejibin20@mails.ucas.ac.cn) · [反馈问题](https://github.com/hejibin20/look_at_me-releases/issues/new)
+[hejibin20@mails.ucas.ac.cn](mailto:hejibin20@mails.ucas.ac.cn) · [反馈问题](https://github.com/hejibin20/look_at_me-releases/issues/new) · [社区讨论](https://github.com/hejibin20/look_at_me-releases/discussions)
 
 欢迎在「设置 → 意见反馈」留言。遇到问题时，若能附上 Mirror 版本、操作系统和复现步骤，会很有帮助。分享截图或日志前，请隐去个人信息。
 

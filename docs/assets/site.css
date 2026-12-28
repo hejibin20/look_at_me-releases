@@ -82,7 +82,7 @@ dialog img{max-height:92vh;max-height:92dvh;max-width:min(94vw,1750px);border-ra
 dialog button{position:fixed;top:14px;right:14px;border-radius:50%;width:44px;height:44px;color:var(--ink);border:1px solid #a9c2de;background:#fff;box-shadow:0 1px 12px #102b481e;display:grid;place-items:center}
 body:has(dialog[open]){overflow:hidden}
 @media(max-width:1150px){
- .mainnav{gap:15px;font-size:14px}.mainnav a:last-child{display:none}
+ .mainnav{gap:15px;font-size:14px}.mainnav a:last-child,.mainnav .community{display:none}
  .right{gap:15px}.actions{gap:9px}.actions .btn{padding-inline:14px;font-size:15px}
  .intro{gap:3%;grid-template-columns:47fr 53fr}
  .slide,.privacy,.focusgrid{gap:5%}
