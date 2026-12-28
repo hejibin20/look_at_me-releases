@@ -29,33 +29,35 @@ if (suggestion) {
 }
 
 const gallery = document.querySelector('.gallery');
-const screens = Array.from(gallery.querySelectorAll('.slide'));
-const tabs = Array.from(gallery.querySelectorAll('.switches a'));
-function setScreen(id) {
-  const i = Math.max(0, screens.findIndex(s => s.id === id));
-  screens.forEach((s, n) => s.hidden = n !== i);
-  tabs.forEach((link, n) => {
-    if (n === i) link.setAttribute('aria-current','true');
-    else link.removeAttribute('aria-current');
+if (gallery) {
+  const screens = Array.from(gallery.querySelectorAll('.slide'));
+  const tabs = Array.from(gallery.querySelectorAll('.switches a'));
+  function setScreen(id) {
+    const i = Math.max(0, screens.findIndex(s => s.id === id));
+    screens.forEach((s, n) => s.hidden = n !== i);
+    tabs.forEach((link, n) => {
+      if (n === i) link.setAttribute('aria-current','true');
+      else link.removeAttribute('aria-current');
+    });
+  }
+  gallery.classList.add('enhanced');
+  setScreen(location.hash.slice(1));
+  tabs.forEach(tab => tab.addEventListener('click', event => {
+    if (event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    const focusY = tab.getBoundingClientRect().top;
+    setScreen(tab.hash.slice(1));
+    history.replaceState(null,'',tab.hash);
+    if (Math.abs(tab.getBoundingClientRect().top - focusY) > 1) window.scrollBy({top:tab.getBoundingClientRect().top-focusY,behavior:'instant'});
+  }));
+  document.querySelectorAll('a[href="#calendar"]').forEach(link => link.addEventListener('click', () => setScreen('home')));
+  window.addEventListener('hashchange', () => {
+    if (['#calendar','#home','#notes','#overview'].includes(location.hash)) {
+      setScreen(location.hash.slice(1));
+      gallery.scrollIntoView();
+    }
   });
 }
-gallery.classList.add('enhanced');
-setScreen(location.hash.slice(1));
-tabs.forEach(tab => tab.addEventListener('click', event => {
-  if (event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-  event.preventDefault();
-  const focusY = tab.getBoundingClientRect().top;
-  setScreen(tab.hash.slice(1));
-  history.replaceState(null,'',tab.hash);
-  if (Math.abs(tab.getBoundingClientRect().top - focusY) > 1) window.scrollBy({top:tab.getBoundingClientRect().top-focusY,behavior:'instant'});
-}));
-document.querySelectorAll('a[href="#calendar"]').forEach(link => link.addEventListener('click', () => setScreen('home')));
-window.addEventListener('hashchange', () => {
-  if (['#calendar','#home','#notes','#overview'].includes(location.hash)) {
-    setScreen(location.hash.slice(1));
-    gallery.scrollIntoView();
-  }
-});
 const lightbox = document.querySelector('dialog');
 if (lightbox.showModal) {
   const view = lightbox.querySelector('img');
@@ -90,9 +92,11 @@ async function resolveRelease() {
     const n = tag.slice(1);
     const files = {windows:'Mirror_'+n+'_x64-setup.exe',ubuntu:'Mirror-'+n+'-linux-amd64.deb'};
     for (const [os, file] of Object.entries(files)) {
+      const installer = downloads.querySelector('[data-os='+os+']');
+      if (!installer) continue;
       const link = 'https://github.com/' + repo + '/releases/download/' + tag + '/' + file;
       if (release.assets.some(a => a.name === file && a.browser_download_url === link && a.state === 'uploaded' && a.size > 0)) {
-        downloads.querySelector('[data-os='+os+']').href = link;
+        installer.href = link;
       }
     }
     document.getElementById('version').textContent = tag;
