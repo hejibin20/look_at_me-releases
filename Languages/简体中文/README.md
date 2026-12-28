@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="../README.md">English</a> · <strong>简体中文</strong> · <a href="zh-TW.md">繁體中文</a> · <a href="ja-JP.md">日本語</a> · <a href="ko-KR.md">한국어</a> · <a href="es-ES.md">Español</a> · <a href="fr-FR.md">Français</a> · <a href="pt-BR.md">Português (Brasil)</a>
+  <a href="../../">English</a> · <strong>简体中文</strong> · <a href="../繁體中文/">繁體中文</a> · <a href="../日本語/">日本語</a> · <a href="../한국어/">한국어</a> · <a href="../Español/">Español</a> · <a href="../Français/">Français</a> · <a href="../Português/">Português (Brasil)</a>
 </p>
 
 <h1 align="center">Mirror</h1>
@@ -10,12 +10,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/hejibin20/look_at_me-releases/releases/latest"><img src="../images/GitHub.svg" alt="下载 · GitHub" width="122"></a>&nbsp;&nbsp;<a href="https://gitee.com/hejibin20/look_at_me-releases/releases"><img src="../images/Gitee.svg" alt="下载 · Gitee" width="122"></a><br>
+  <a href="https://github.com/hejibin20/look_at_me-releases/releases/latest"><img src="../../images/GitHub.svg" alt="下载 · GitHub" width="122"></a>&nbsp;&nbsp;<a href="https://gitee.com/hejibin20/look_at_me-releases/releases"><img src="../../images/Gitee.svg" alt="下载 · Gitee" width="122"></a><br>
   <sub>Windows x64 · Ubuntu amd64<br>无需注册 · 记录保存在本机 · 三种记录模式可选</sub>
 </p>
 
 <p align="center">
-  <a href="../images/zh-CN/annual-report.png"><img src="../images/zh-CN/annual-report.png" width="500" alt="2025 年度工作报告，全年 272 天有得分，最长连续 62 天"></a><br>
+  <a href="../../images/zh-CN/annual-report.png"><img src="../../images/zh-CN/annual-report.png" width="500" alt="2025 年度工作报告，全年 272 天有得分，最长连续 62 天"></a><br>
   <sub>从 Mirror 直接导出的年度工作报告示意图。工时与分数的关系取决于个人计分设置。</sub>
 </p>
 
@@ -32,7 +32,7 @@ Mirror用类似 GitHub 贡献图的彩色格子记录每天的工作投入。随
 <sub>¹ 在 ChatGPT 等部分应用中，Mirror 可通过系统辅助功能识别项目名、对话名和内置网页标题。识别范围取决于应用布局和系统权限，可在 Look At Me 时间线核对。</sub>
 
 <p align="center">
-  <a href="../images/zh-CN/home.webp"><img src="../images/zh-CN/home.webp" width="1080" alt="Mirror 首页"></a><br>
+  <a href="../../images/zh-CN/home.webp"><img src="../../images/zh-CN/home.webp" width="1080" alt="Mirror 首页"></a><br>
   <sub>此处为使用示意图</sub>
 </p>
 
@@ -41,14 +41,14 @@ Mirror用类似 GitHub 贡献图的彩色格子记录每天的工作投入。随
 单日和定期任务都显示在首页右侧。计次任务在数字前加 `#`，例如「喝水#8杯」。右键点日历格子，打开当天的心得笔记，写日记、插入图片、设置假日或调整得分。
 
 <p align="center">
-  <a href="../images/zh-CN/notes.webp"><img src="../images/zh-CN/notes.webp" width="300" alt="示意图 · 心得笔记与当日任务"></a><br>
+  <a href="../../images/zh-CN/notes.webp"><img src="../../images/zh-CN/notes.webp" width="300" alt="示意图 · 心得笔记与当日任务"></a><br>
   <sub>示意图 · 心得笔记与当日任务</sub>
 </p>
 
-**日记合辑** · 点击年份切换按钮旁的书本图标 <img src="../images/zh-CN/journal-icon.svg" width="18" height="18" alt="日记">，按日期浏览日记和图片。如果所选日期没有日记，会跳到离它最近的一篇。
+**日记合辑** · 点击年份切换按钮旁的书本图标 <img src="../../images/zh-CN/journal-icon.svg" width="18" height="18" alt="日记">，按日期浏览日记和图片。如果所选日期没有日记，会跳到离它最近的一篇。
 
 <p align="center">
-  <a href="../images/zh-CN/journal.webp"><img src="../images/zh-CN/journal.webp" width="300" alt="示意图 · 日记合辑"></a><br>
+  <a href="../../images/zh-CN/journal.webp"><img src="../../images/zh-CN/journal.webp" width="300" alt="示意图 · 日记合辑"></a><br>
   <sub>示意图 · 日记合辑</sub>
 </p>
 
@@ -65,8 +65,8 @@ Mirror用类似 GitHub 贡献图的彩色格子记录每天的工作投入。随
 护身符无需购买。每月赠送 3 个，当月有效。每 4 枚勋章可兑换 1 个，兑换所得可跨月保留。
 
 <p align="center">
-  <a href="../images/zh-CN/rules.webp"><img src="../images/zh-CN/rules.webp" width="380" alt="示意图 · 放行关键词"></a>
-  <a href="../images/zh-CN/focus.webp"><img src="../images/zh-CN/focus.webp" width="380" alt="示意图 · 专注预约"></a><br>
+  <a href="../../images/zh-CN/rules.webp"><img src="../../images/zh-CN/rules.webp" width="380" alt="示意图 · 放行关键词"></a>
+  <a href="../../images/zh-CN/focus.webp"><img src="../../images/zh-CN/focus.webp" width="380" alt="示意图 · 专注预约"></a><br>
   <sub>示意图 · 放行关键词 / 专注预约</sub>
 </p>
 
@@ -77,20 +77,20 @@ Mirror用类似 GitHub 贡献图的彩色格子记录每天的工作投入。随
 在「只记录标题」或「截屏模式」下，点击首页记录状态即可打开 **Look At Me**。完全手动打分模式下没有后台，专注期间也无法打开。
 
 <p align="center">
-  <a href="../images/zh-CN/overview.webp"><img src="../images/zh-CN/overview.webp" width="1080" alt="概览"></a>
+  <a href="../../images/zh-CN/overview.webp"><img src="../../images/zh-CN/overview.webp" width="1080" alt="概览"></a>
 </p>
 
 **时间线** · 按应用名或窗口标题搜索记录，手动修正工作或休闲分类。小分类器可从符合条件的标注中学习，特例和鼠键未动记录不参与学习。工作和休闲关键词只匹配界面标题，不必为每条记录设置规则。
 
 <p align="center">
-  <a href="../images/zh-CN/timeline.webp"><img src="../images/zh-CN/timeline.webp" width="1080" alt="示意图 · 时间线节选与分类"></a><br>
+  <a href="../../images/zh-CN/timeline.webp"><img src="../../images/zh-CN/timeline.webp" width="1080" alt="示意图 · 时间线节选与分类"></a><br>
   <sub>示意图 · 时间线节选与分类</sub>
 </p>
 
 **视频回放** · 点击时间线上方播放图标旁的日期，选择有截图的一天即可回放。截图可设置保留天数，也可把连续截图压缩为视频，节省空间。新安装默认关闭视频归档。可在 Look At Me 的「设置 → 保留与归档」单独开启。
 
 <p align="center">
-  <a href="../images/zh-CN/replay.webp"><img src="../images/zh-CN/replay.webp" width="690" alt="示意图 · 视频回放"></a><br>
+  <a href="../../images/zh-CN/replay.webp"><img src="../../images/zh-CN/replay.webp" width="690" alt="示意图 · 视频回放"></a><br>
   <sub>示意图 · 视频回放</sub>
 </p>
 
@@ -135,4 +135,4 @@ GitHub 贡献图给了我最初的灵感。格子日历是 Mirror 最早的功�
 
 欢迎在「设置 → 意见反馈」留言。遇到问题时，若能附上 Mirror 版本、操作系统和复现步骤，会很有帮助。分享截图或日志前，请隐去个人信息。
 
-[版权与使用许可](../README.md#版权与使用许可--copyright-and-use)
+[版权与使用许可](../../README.md#版权与使用许可--copyright-and-use)

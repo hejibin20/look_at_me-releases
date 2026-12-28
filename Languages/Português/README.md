@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="../README.md">English</a> · <a href="zh-CN.md">简体中文</a> · <a href="zh-TW.md">繁體中文</a> · <a href="ja-JP.md">日本語</a> · <a href="ko-KR.md">한국어</a> · <a href="es-ES.md">Español</a> · <a href="fr-FR.md">Français</a> · <strong>Português (Brasil)</strong>
+  <a href="../../">English</a> · <a href="../简体中文/">简体中文</a> · <a href="../繁體中文/">繁體中文</a> · <a href="../日本語/">日本語</a> · <a href="../한국어/">한국어</a> · <a href="../Español/">Español</a> · <a href="../Français/">Français</a> · <strong>Português (Brasil)</strong>
 </p>
 
 <h1 align="center">Mirror</h1>
@@ -10,12 +10,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/hejibin20/look_at_me-releases/releases/latest"><img src="../images/GitHub.svg" alt="Baixar · GitHub" width="122"></a>&nbsp;&nbsp;<a href="https://gitee.com/hejibin20/look_at_me-releases/releases"><img src="../images/Gitee.svg" alt="Baixar · Gitee" width="122"></a><br>
+  <a href="https://github.com/hejibin20/look_at_me-releases/releases/latest"><img src="../../images/GitHub.svg" alt="Baixar · GitHub" width="122"></a>&nbsp;&nbsp;<a href="https://gitee.com/hejibin20/look_at_me-releases/releases"><img src="../../images/Gitee.svg" alt="Baixar · Gitee" width="122"></a><br>
   <sub>Windows x64 · Ubuntu amd64<br>Sem cadastro · Dados no seu dispositivo · Três modos de registro</sub>
 </p>
 
 <p align="center">
-  <a href="../images/pt-BR/annual-report.png"><img src="../images/pt-BR/annual-report.png" width="500" alt="Balanço de 2025 com 272 dias com pontos e uma sequência máxima de 62 dias"></a><br>
+  <a href="../../images/pt-BR/annual-report.png"><img src="../../images/pt-BR/annual-report.png" width="500" alt="Balanço de 2025 com 272 dias com pontos e uma sequência máxima de 62 dias"></a><br>
   <sub>Exemplo de relatório anual exportado do Mirror. Suas configurações de pontuação determinam como as horas de trabalho se convertem em pontos.</sub>
 </p>
 
@@ -32,7 +32,7 @@ Na pontuação automática, atingir a meta diária de trabalho vale 1 ponto, com
 <sub>¹ Em alguns aplicativos, como o ChatGPT, o Mirror pode usar os recursos de acessibilidade do sistema para ler nomes de projetos, títulos de conversas e títulos de páginas do navegador integrado. A leitura depende da interface e das permissões do sistema. Confira os títulos na linha do tempo do Look At Me.</sub>
 
 <p align="center">
-  <a href="../images/pt-BR/home.webp"><img src="../images/pt-BR/home.webp" width="1080" alt="Tela inicial"></a><br>
+  <a href="../../images/pt-BR/home.webp"><img src="../../images/pt-BR/home.webp" width="1080" alt="Tela inicial"></a><br>
   <sub>Exemplo de uso</sub>
 </p>
 
@@ -41,14 +41,14 @@ Na pontuação automática, atingir a meta diária de trabalho vale 1 ponto, com
 Tarefas avulsas e recorrentes aparecem à direita da tela inicial. Para contar repetições, coloque `#` antes do número, como em “Beber #8 copos de água”. Clique com o botão direito em um quadrado para abrir as notas do dia, escrever no diário, inserir imagens, marcar uma folga ou ajustar a pontuação.
 
 <p align="center">
-  <a href="../images/pt-BR/notes.webp"><img src="../images/pt-BR/notes.webp" width="300" alt="Exemplo · Notas e tarefas do dia"></a><br>
+  <a href="../../images/pt-BR/notes.webp"><img src="../../images/pt-BR/notes.webp" width="300" alt="Exemplo · Notas e tarefas do dia"></a><br>
   <sub>Exemplo · Notas e tarefas do dia</sub>
 </p>
 
-**Diário** · Clique no ícone de livro <img src="../images/pt-BR/journal-icon.svg" width="18" height="18" alt="Diário"> ao lado do seletor de ano para ver os textos e as imagens por data. Se não houver uma entrada no dia escolhido, o Mirror abrirá a mais próxima.
+**Diário** · Clique no ícone de livro <img src="../../images/pt-BR/journal-icon.svg" width="18" height="18" alt="Diário"> ao lado do seletor de ano para ver os textos e as imagens por data. Se não houver uma entrada no dia escolhido, o Mirror abrirá a mais próxima.
 
 <p align="center">
-  <a href="../images/pt-BR/journal.webp"><img src="../images/pt-BR/journal.webp" width="300" alt="Exemplo · Diário por data"></a><br>
+  <a href="../../images/pt-BR/journal.webp"><img src="../../images/pt-BR/journal.webp" width="300" alt="Exemplo · Diário por data"></a><br>
   <sub>Exemplo · Diário por data</sub>
 </p>
 
@@ -65,8 +65,8 @@ Agende sessões avulsas ou recorrentes. **Tempo de trabalho** conta a atividade 
 Não é preciso comprar escudos. Você recebe 3 por mês, válidos até o fim do mês. Também pode trocar 4 medalhas por 1 escudo que passa de um mês para o outro.
 
 <p align="center">
-  <a href="../images/pt-BR/rules.webp"><img src="../images/pt-BR/rules.webp" width="380" alt="Exemplo · Palavras permitidas"></a>
-  <a href="../images/pt-BR/focus.webp"><img src="../images/pt-BR/focus.webp" width="380" alt="Exemplo · Sessão agendada"></a><br>
+  <a href="../../images/pt-BR/rules.webp"><img src="../../images/pt-BR/rules.webp" width="380" alt="Exemplo · Palavras permitidas"></a>
+  <a href="../../images/pt-BR/focus.webp"><img src="../../images/pt-BR/focus.webp" width="380" alt="Exemplo · Sessão agendada"></a><br>
   <sub>Exemplo · Palavras permitidas / Sessão agendada</sub>
 </p>
 
@@ -77,20 +77,20 @@ Fechar a janela ou reiniciar o computador não cancela a sessão. Até o fim da 
 Nos modos **Somente títulos** ou **Capturas de tela**, clique no indicador de registro da tela inicial para abrir o **Look At Me**. O painel fica indisponível no modo **Pontuação manual** e durante as sessões de foco.
 
 <p align="center">
-  <a href="../images/pt-BR/overview.webp"><img src="../images/pt-BR/overview.webp" width="1080" alt="Visão geral"></a>
+  <a href="../../images/pt-BR/overview.webp"><img src="../../images/pt-BR/overview.webp" width="1080" alt="Visão geral"></a>
 </p>
 
 Na **linha do tempo**, pesquise pelo nome do aplicativo ou pelo título da janela e corrija a classificação de uma atividade como trabalho ou lazer. O classificador pode aprender com as correções que atendem aos critérios. Exceções e registros sem atividade do teclado ou do mouse ficam de fora. As palavras-chave de trabalho e lazer só se aplicam ao título exibido. Não é preciso criar uma regra por registro.
 
 <p align="center">
-  <a href="../images/pt-BR/timeline.webp"><img src="../images/pt-BR/timeline.webp" width="1080" alt="Exemplo · Trecho da linha do tempo"></a><br>
+  <a href="../../images/pt-BR/timeline.webp"><img src="../../images/pt-BR/timeline.webp" width="1080" alt="Exemplo · Trecho da linha do tempo"></a><br>
   <sub>Exemplo · Trecho da linha do tempo</sub>
 </p>
 
 **Reprodução** · Clique na data ao lado do ícone de reprodução e escolha um dia com capturas salvas para ver a sequência de imagens. Defina por quantos dias guardar as capturas ou compacte capturas consecutivas em um vídeo para economizar espaço. O arquivamento em vídeo vem desativado na primeira instalação. Você pode ativá-lo separadamente em “Ajustes → Retenção e arquivamento” no Look At Me.
 
 <p align="center">
-  <a href="../images/pt-BR/replay.webp"><img src="../images/pt-BR/replay.webp" width="690" alt="Exemplo · Reprodução do dia"></a><br>
+  <a href="../../images/pt-BR/replay.webp"><img src="../../images/pt-BR/replay.webp" width="690" alt="Exemplo · Reprodução do dia"></a><br>
   <sub>Exemplo · Reprodução do dia</sub>
 </p>
 
@@ -135,4 +135,4 @@ A ideia inicial veio do gráfico de contribuições do GitHub. O calendário foi
 
 Envie sua opinião em **Ajustes → Enviar feedback**. Ao relatar um problema, se possível informe a versão do Mirror, o sistema operacional e os passos para reproduzi-lo. Oculte os dados pessoais antes de compartilhar capturas ou registros.
 
-[Direitos autorais e condições de uso](../README.md#版权与使用许可--copyright-and-use)
+[Direitos autorais e condições de uso](../../README.md#版权与使用许可--copyright-and-use)

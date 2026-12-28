@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="../README.md">English</a> · <a href="zh-CN.md">简体中文</a> · <a href="zh-TW.md">繁體中文</a> · <a href="ja-JP.md">日本語</a> · <strong>한국어</strong> · <a href="es-ES.md">Español</a> · <a href="fr-FR.md">Français</a> · <a href="pt-BR.md">Português (Brasil)</a>
+  <a href="../../">English</a> · <a href="../简体中文/">简体中文</a> · <a href="../繁體中文/">繁體中文</a> · <a href="../日本語/">日本語</a> · <strong>한국어</strong> · <a href="../Español/">Español</a> · <a href="../Français/">Français</a> · <a href="../Português/">Português (Brasil)</a>
 </p>
 
 <h1 align="center">Mirror</h1>
@@ -10,12 +10,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/hejibin20/look_at_me-releases/releases/latest"><img src="../images/GitHub.svg" alt="다운로드 · GitHub" width="122"></a>&nbsp;&nbsp;<a href="https://gitee.com/hejibin20/look_at_me-releases/releases"><img src="../images/Gitee.svg" alt="다운로드 · Gitee" width="122"></a><br>
+  <a href="https://github.com/hejibin20/look_at_me-releases/releases/latest"><img src="../../images/GitHub.svg" alt="다운로드 · GitHub" width="122"></a>&nbsp;&nbsp;<a href="https://gitee.com/hejibin20/look_at_me-releases/releases"><img src="../../images/Gitee.svg" alt="다운로드 · Gitee" width="122"></a><br>
   <sub>Windows x64 · Ubuntu amd64<br>가입 불필요 · 기록은 기기에 저장 · 세 가지 기록 모드 중 선택 가능</sub>
 </p>
 
 <p align="center">
-  <a href="../images/ko-KR/annual-report.png"><img src="../images/ko-KR/annual-report.png" width="500" alt="2025년 연간 활동 보고서. 점수를 얻은 날은 272일, 최장 연속 기록은 62일입니다."></a><br>
+  <a href="../../images/ko-KR/annual-report.png"><img src="../../images/ko-KR/annual-report.png" width="500" alt="2025년 연간 활동 보고서. 점수를 얻은 날은 272일, 최장 연속 기록은 62일입니다."></a><br>
   <sub>Mirror에서 직접 내보낸 연간 작업 보고서 예시입니다. 작업 시간에 따른 점수는 개인 설정에 따라 달라집니다.</sub>
 </p>
 
@@ -32,7 +32,7 @@ Mirror는 GitHub 기여도 그래프처럼 매일 일에 들인 노력을 색깔
 <sub>¹ ChatGPT 등 일부 앱에서는 시스템의 접근성 기능을 통해 프로젝트 이름, 대화 제목, 내장 브라우저의 페이지 제목도 읽을 수 있습니다. 앱의 화면 구성과 시스템 권한에 따라 인식 범위가 달라집니다. Look At Me 타임라인에서 확인할 수 있습니다.</sub>
 
 <p align="center">
-  <a href="../images/ko-KR/home.webp"><img src="../images/ko-KR/home.webp" width="1080" alt="홈 화면"></a><br>
+  <a href="../../images/ko-KR/home.webp"><img src="../../images/ko-KR/home.webp" width="1080" alt="홈 화면"></a><br>
   <sub>사용 예시</sub>
 </p>
 
@@ -41,14 +41,14 @@ Mirror는 GitHub 기여도 그래프처럼 매일 일에 들인 노력을 색깔
 하루짜리 할 일과 반복할 일은 홈 화면 오른쪽에 표시됩니다. 횟수를 세려면 ‘물 #8잔 마시기’처럼 숫자 앞에 `#`을 붙이세요. 날짜 칸을 마우스 오른쪽 버튼으로 클릭하면 그날의 메모가 열립니다. 일기를 쓰고 이미지를 넣거나 휴일 지정과 점수 조정을 할 수 있습니다.
 
 <p align="center">
-  <a href="../images/ko-KR/notes.webp"><img src="../images/ko-KR/notes.webp" width="300" alt="예시 화면 · 메모와 그날의 할 일"></a><br>
+  <a href="../../images/ko-KR/notes.webp"><img src="../../images/ko-KR/notes.webp" width="300" alt="예시 화면 · 메모와 그날의 할 일"></a><br>
   <sub>예시 화면 · 메모와 그날의 할 일</sub>
 </p>
 
-**일기** · 연도 선택 버튼 옆의 책 아이콘 <img src="../images/ko-KR/journal-icon.svg" width="18" height="18" alt="일기">을 누르면 글과 사진을 날짜순으로 볼 수 있습니다. 선택한 날짜에 일기가 없으면 가장 가까운 날짜의 일기가 열립니다.
+**일기** · 연도 선택 버튼 옆의 책 아이콘 <img src="../../images/ko-KR/journal-icon.svg" width="18" height="18" alt="일기">을 누르면 글과 사진을 날짜순으로 볼 수 있습니다. 선택한 날짜에 일기가 없으면 가장 가까운 날짜의 일기가 열립니다.
 
 <p align="center">
-  <a href="../images/ko-KR/journal.webp"><img src="../images/ko-KR/journal.webp" width="300" alt="예시 화면 · 날짜별 일기"></a><br>
+  <a href="../../images/ko-KR/journal.webp"><img src="../../images/ko-KR/journal.webp" width="300" alt="예시 화면 · 날짜별 일기"></a><br>
   <sub>예시 화면 · 날짜별 일기</sub>
 </p>
 
@@ -65,8 +65,8 @@ Cold Turkey처럼 차분하게 판단할 수 있을 때 나중에 사용할 앱�
 부적은 구매할 필요가 없습니다. 매달 받는 3개는 그달에만 쓸 수 있습니다. 메달 4개로 교환한 부적 1개는 다음 달에도 쓸 수 있습니다.
 
 <p align="center">
-  <a href="../images/ko-KR/rules.webp"><img src="../images/ko-KR/rules.webp" width="380" alt="예시 화면 · 허용 키워드"></a>
-  <a href="../images/ko-KR/focus.webp"><img src="../images/ko-KR/focus.webp" width="380" alt="예시 화면 · 집중 예약"></a><br>
+  <a href="../../images/ko-KR/rules.webp"><img src="../../images/ko-KR/rules.webp" width="380" alt="예시 화면 · 허용 키워드"></a>
+  <a href="../../images/ko-KR/focus.webp"><img src="../../images/ko-KR/focus.webp" width="380" alt="예시 화면 · 집중 예약"></a><br>
   <sub>예시 화면 · 허용 키워드 / 집중 예약</sub>
 </p>
 
@@ -77,20 +77,20 @@ Cold Turkey처럼 차분하게 판단할 수 있을 때 나중에 사용할 앱�
 ‘제목만 기록’이나 ‘화면 캡처’ 모드에서 홈 화면의 기록 상태를 누르면 **Look At Me**가 열립니다. ‘완전 수동 점수’ 모드나 집중 중에는 열 수 없습니다.
 
 <p align="center">
-  <a href="../images/ko-KR/overview.webp"><img src="../images/ko-KR/overview.webp" width="1080" alt="개요"></a>
+  <a href="../../images/ko-KR/overview.webp"><img src="../../images/ko-KR/overview.webp" width="1080" alt="개요"></a>
 </p>
 
 **타임라인**에서 앱 이름이나 창 제목으로 기록을 검색하고 업무와 여가 분류를 수정할 수 있습니다. 분류기는 조건에 맞는 수정 내역을 학습합니다. 예외로 표시한 기록과 마우스나 키보드 입력이 없었던 기록은 제외합니다. 작업과 여가 키워드는 표시된 제목에만 적용합니다. 모든 기록에 규칙을 만들 필요는 없습니다.
 
 <p align="center">
-  <a href="../images/ko-KR/timeline.webp"><img src="../images/ko-KR/timeline.webp" width="1080" alt="예시 화면 · 타임라인 일부"></a><br>
+  <a href="../../images/ko-KR/timeline.webp"><img src="../../images/ko-KR/timeline.webp" width="1080" alt="예시 화면 · 타임라인 일부"></a><br>
   <sub>예시 화면 · 타임라인 일부</sub>
 </p>
 
 **다시 보기**에는 저장된 화면 캡처가 필요합니다. 타임라인 상단의 재생 아이콘 옆 날짜를 클릭하고 캡처가 있는 날을 선택하세요. 캡처 이미지의 보관 일수를 정하거나 연속으로 캡처한 화면을 동영상으로 압축해 저장 공간을 아낄 수 있습니다. 처음 설치할 때 영상 보관은 꺼져 있습니다. Look At Me의 ‘설정 → 보관 기간 및 아카이브’에서 켤 수 있습니다.
 
 <p align="center">
-  <a href="../images/ko-KR/replay.webp"><img src="../images/ko-KR/replay.webp" width="690" alt="예시 화면 · 하루 다시 보기"></a><br>
+  <a href="../../images/ko-KR/replay.webp"><img src="../../images/ko-KR/replay.webp" width="690" alt="예시 화면 · 하루 다시 보기"></a><br>
   <sub>예시 화면 · 하루 다시 보기</sub>
 </p>
 
@@ -135,4 +135,4 @@ Cold Turkey처럼 차분하게 판단할 수 있을 때 나중에 사용할 앱�
 
 ‘설정 → 의견 보내기’에서 의견을 보내 주세요. 문제를 알려 주실 때 Mirror 버전, 운영체제, 재현 방법을 적어 주시면 도움이 됩니다. 스크린샷이나 로그를 공유하기 전에 개인 정보를 가려 주세요.
 
-[저작권 및 이용 조건](../README.md#版权与使用许可--copyright-and-use)
+[저작권 및 이용 조건](../../README.md#版权与使用许可--copyright-and-use)

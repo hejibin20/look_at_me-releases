@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="../README.md">English</a> · <a href="zh-CN.md">简体中文</a> · <a href="zh-TW.md">繁體中文</a> · <strong>日本語</strong> · <a href="ko-KR.md">한국어</a> · <a href="es-ES.md">Español</a> · <a href="fr-FR.md">Français</a> · <a href="pt-BR.md">Português (Brasil)</a>
+  <a href="../../">English</a> · <a href="../简体中文/">简体中文</a> · <a href="../繁體中文/">繁體中文</a> · <strong>日本語</strong> · <a href="../한국어/">한국어</a> · <a href="../Español/">Español</a> · <a href="../Français/">Français</a> · <a href="../Português/">Português (Brasil)</a>
 </p>
 
 <h1 align="center">Mirror</h1>
@@ -10,12 +10,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/hejibin20/look_at_me-releases/releases/latest"><img src="../images/GitHub.svg" alt="ダウンロード · GitHub" width="122"></a>&nbsp;&nbsp;<a href="https://gitee.com/hejibin20/look_at_me-releases/releases"><img src="../images/Gitee.svg" alt="ダウンロード · Gitee" width="122"></a><br>
+  <a href="https://github.com/hejibin20/look_at_me-releases/releases/latest"><img src="../../images/GitHub.svg" alt="ダウンロード · GitHub" width="122"></a>&nbsp;&nbsp;<a href="https://gitee.com/hejibin20/look_at_me-releases/releases"><img src="../../images/Gitee.svg" alt="ダウンロード · Gitee" width="122"></a><br>
   <sub>Windows x64 · Ubuntu amd64<br>登録不要 · 記録は端末内に保存 · 選べる3つの記録モード</sub>
 </p>
 
 <p align="center">
-  <a href="../images/ja-JP/annual-report.png"><img src="../images/ja-JP/annual-report.png" width="500" alt="2025年の年間活動レポート。得点のあった日は272日、最長連続日数は62日。"></a><br>
+  <a href="../../images/ja-JP/annual-report.png"><img src="../../images/ja-JP/annual-report.png" width="500" alt="2025年の年間活動レポート。得点のあった日は272日、最長連続日数は62日。"></a><br>
   <sub>Mirror から直接書き出した年間作業レポートの例です。作業時間に対する点数は採点設定によって変わります。</sub>
 </p>
 
@@ -32,7 +32,7 @@ Mirror は GitHub のコントリビューショングラフのように、毎�
 <sub>¹ ChatGPT など一部のアプリでは、システムのアクセシビリティ機能を使ってプロジェクト名、会話名、内蔵ブラウザーのページタイトルも読み取れます。読み取れる範囲はアプリの画面構成やシステムの権限によって異なります。Look At Me のタイムラインで確認できます。</sub>
 
 <p align="center">
-  <a href="../images/ja-JP/home.webp"><img src="../images/ja-JP/home.webp" width="1080" alt="ホーム画面"></a><br>
+  <a href="../../images/ja-JP/home.webp"><img src="../../images/ja-JP/home.webp" width="1080" alt="ホーム画面"></a><br>
   <sub>使用例</sub>
 </p>
 
@@ -41,14 +41,14 @@ Mirror は GitHub のコントリビューショングラフのように、毎�
 単発のタスクも繰り返しのタスクもホーム画面の右側に表示されます。回数を数えるには「水を#8杯飲む」のように数字の前に `#` をつけます。マスを右クリックすると、その日のメモが開きます。日記の記入、画像の挿入、休日の設定、点数の調整ができます。
 
 <p align="center">
-  <a href="../images/ja-JP/notes.webp"><img src="../images/ja-JP/notes.webp" width="300" alt="画面例 · メモとその日のタスク"></a><br>
+  <a href="../../images/ja-JP/notes.webp"><img src="../../images/ja-JP/notes.webp" width="300" alt="画面例 · メモとその日のタスク"></a><br>
   <sub>画面例 · メモとその日のタスク</sub>
 </p>
 
-**日記** · 年の切り替えボタンの横にある本のアイコン <img src="../images/ja-JP/journal-icon.svg" width="18" height="18" alt="日記"> をクリックすると、日記と画像を日付順に閲覧できます。指定した日に日記がない場合は、最も近い日の記事が開きます。
+**日記** · 年の切り替えボタンの横にある本のアイコン <img src="../../images/ja-JP/journal-icon.svg" width="18" height="18" alt="日記"> をクリックすると、日記と画像を日付順に閲覧できます。指定した日に日記がない場合は、最も近い日の記事が開きます。
 
 <p align="center">
-  <a href="../images/ja-JP/journal.webp"><img src="../images/ja-JP/journal.webp" width="300" alt="画面例 · 日付順の日記"></a><br>
+  <a href="../../images/ja-JP/journal.webp"><img src="../../images/ja-JP/journal.webp" width="300" alt="画面例 · 日付順の日記"></a><br>
   <sub>画面例 · 日付順の日記</sub>
 </p>
 
@@ -65,8 +65,8 @@ Cold Turkey と同じように、冷静なうちに、後で使えるアプリ�
 お守りを購入する必要はありません。毎月もらえる 3 個は当月限りです。メダル 4 枚と交換したお守り 1 個は翌月以降も使えます。
 
 <p align="center">
-  <a href="../images/ja-JP/rules.webp"><img src="../images/ja-JP/rules.webp" width="380" alt="画面例 · 許可キーワード"></a>
-  <a href="../images/ja-JP/focus.webp"><img src="../images/ja-JP/focus.webp" width="380" alt="画面例 · 集中時間の予約"></a><br>
+  <a href="../../images/ja-JP/rules.webp"><img src="../../images/ja-JP/rules.webp" width="380" alt="画面例 · 許可キーワード"></a>
+  <a href="../../images/ja-JP/focus.webp"><img src="../../images/ja-JP/focus.webp" width="380" alt="画面例 · 集中時間の予約"></a><br>
   <sub>画面例 · 許可キーワード / 集中時間の予約</sub>
 </p>
 
@@ -77,20 +77,20 @@ Cold Turkey と同じように、冷静なうちに、後で使えるアプリ�
 「タイトルのみ」または「スクリーンショット」で、ホーム画面の記録状況をクリックすると **Look At Me** が開きます。「完全手動」や集中モード中は開けません。
 
 <p align="center">
-  <a href="../images/ja-JP/overview.webp"><img src="../images/ja-JP/overview.webp" width="1080" alt="概要"></a>
+  <a href="../../images/ja-JP/overview.webp"><img src="../../images/ja-JP/overview.webp" width="1080" alt="概要"></a>
 </p>
 
 **タイムライン** ではアプリ名やウィンドウのタイトルで検索し、作業と余暇の分類を修正できます。分類器は条件を満たす修正から学習します。例外やマウス・キーボードの操作がなかった記録は学習の対象外です。作業と余暇のキーワードは表示されたタイトルだけに照合します。すべての記録にルールを作る必要はありません。
 
 <p align="center">
-  <a href="../images/ja-JP/timeline.webp"><img src="../images/ja-JP/timeline.webp" width="1080" alt="画面例 · タイムラインの一部"></a><br>
+  <a href="../../images/ja-JP/timeline.webp"><img src="../../images/ja-JP/timeline.webp" width="1080" alt="画面例 · タイムラインの一部"></a><br>
   <sub>画面例 · タイムラインの一部</sub>
 </p>
 
 **再生** には保存済みのスクリーンショットが必要です。タイムラインの再生アイコンの横にある日付をクリックし、画像のある日を選びます。スクリーンショットの保存日数を設定したり、連続した画像を動画に圧縮したりして、保存容量を節約できます。新規インストールでは動画保存はオフです。Look At Me の「設定 → 保存とアーカイブ」で有効にできます。
 
 <p align="center">
-  <a href="../images/ja-JP/replay.webp"><img src="../images/ja-JP/replay.webp" width="690" alt="画面例 · 1 日の再生"></a><br>
+  <a href="../../images/ja-JP/replay.webp"><img src="../../images/ja-JP/replay.webp" width="690" alt="画面例 · 1 日の再生"></a><br>
   <sub>画面例 · 1 日の再生</sub>
 </p>
 
@@ -135,4 +135,4 @@ SNS やアプリが依存を招くように設計されているかどうかに�
 
 「設定 → ご意見・ご要望」からご連絡ください。不具合の報告には Mirror のバージョン、OS、再現手順があると助かります。画面やログを共有する前に個人情報を隠してください。
 
-[著作権と利用条件](../README.md#版权与使用许可--copyright-and-use)
+[著作権と利用条件](../../README.md#版权与使用许可--copyright-and-use)

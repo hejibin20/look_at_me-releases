@@ -1,5 +1,5 @@
 <p align="center">
-  <strong>English</strong> · <a href="i18n/zh-CN.md">简体中文</a> · <a href="i18n/zh-TW.md">繁體中文</a> · <a href="i18n/ja-JP.md">日本語</a> · <a href="i18n/ko-KR.md">한국어</a> · <a href="i18n/es-ES.md">Español</a> · <a href="i18n/fr-FR.md">Français</a> · <a href="i18n/pt-BR.md">Português (Brasil)</a>
+  <strong>English</strong> · <a href="Languages/简体中文/">简体中文</a> · <a href="Languages/繁體中文/">繁體中文</a> · <a href="Languages/日本語/">日本語</a> · <a href="Languages/한국어/">한국어</a> · <a href="Languages/Español/">Español</a> · <a href="Languages/Français/">Français</a> · <a href="Languages/Português/">Português (Brasil)</a>
 </p>
 
 <h1 align="center">Mirror</h1>
