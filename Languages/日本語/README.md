@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/hejibin20/look_at_me-releases/releases/latest"><img src="../../images/GitHub.svg" alt="ダウンロード · GitHub" width="122"></a>&nbsp;&nbsp;<a href="https://gitee.com/hejibin20/look_at_me-releases/releases"><img src="../../images/Gitee.svg" alt="ダウンロード · Gitee" width="122"></a><br>
-  <sub>Windows x64 · Ubuntu amd64<br>登録不要 · 記録は端末内に保存 · 選べる3つの記録モード</sub>
+  <sub>Windows x64 · Ubuntu amd64 · <a href="https://hejibin20.github.io/look_at_me-releases/ja-JP/">Mirror 公式サイト</a><br>登録不要 · 記録は端末内に保存 · 選べる3つの記録モード</sub>
 </p>
 
 <p align="center">
