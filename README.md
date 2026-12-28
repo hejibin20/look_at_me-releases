@@ -5,142 +5,141 @@
 <h1 align="center">Mirror</h1>
 
 <p align="center">
-  <strong>A GitHub-style activity calendar for your work</strong><br>
-  Each square represents one day. As your score rises, the color shifts from orange and yellow to green and blue.
+  <strong>Mirror tracks screen time and daily effort. Set limits online and build lasting habits to stay focused while studying, preparing for exams or doing research.</strong><br>
+  Each calendar square shows one day’s score in color. Use your data and notes to review your work patterns.
 </p>
 
 <p align="center">
-  <a href="https://github.com/hejibin20/look_at_me-releases/releases/latest"><img src="images/GitHub.svg" alt="Download · GitHub" width="122"></a><br>
-  <sub>Windows x64 &nbsp; · &nbsp; Ubuntu amd64</sub>
+  <a href="https://github.com/hejibin20/look_at_me-releases/releases/latest"><img src="images/GitHub.svg" alt="Download · GitHub" width="122"></a>&nbsp;&nbsp;<a href="https://gitee.com/hejibin20/look_at_me-releases/releases"><img src="images/Gitee.svg" alt="Download · Gitee" width="122"></a><br>
+  <sub>Windows x64 · Ubuntu amd64<br>No sign-up · Records stay on your device · Three recording modes</sub>
 </p>
 
 <p align="center">
-  <a href="images/en-US/calendar.jpg"><img src="images/en-US/calendar.jpg" width="1080" alt="Example · Work calendar"></a><br>
-  <sub>Example · Work calendar · Screenshots use sample data.</sub>
+  <a href="images/en-US/annual-report.png"><img src="images/en-US/annual-report.png" width="500" alt="2025 in review, with 272 days scored and a longest streak of 62 days"></a><br>
+  <sub>A year in review, exported directly from Mirror. Your scoring settings determine how work hours translate into points.</sub>
 </p>
 
 <p align="center">
-  <a href="#how-the-calendar-works">Work calendar</a> &nbsp;·&nbsp; <a href="#schedule-a-focus-session">Scheduled focus</a> &nbsp;·&nbsp; <a href="#look-at-me-and-daily-replay">Look At Me and replay</a> &nbsp;·&nbsp; <a href="#tasks-notes-and-diary">Tasks and notes</a> &nbsp;·&nbsp; <a href="#installation-and-privacy">Installation</a> &nbsp;·&nbsp; <a href="#contact">Contact</a>
+  <a href="#work-calendar">Calendar</a> &nbsp;·&nbsp; <a href="#tasks-and-notes">Tasks and notes</a> &nbsp;·&nbsp; <a href="#scheduled-focus-sessions">Scheduled focus</a> &nbsp;·&nbsp; <a href="#look-at-me-and-video-replay">Look At Me and replay</a> &nbsp;·&nbsp; <a href="#installation-and-privacy">Installation</a> &nbsp;·&nbsp; <a href="#why-i-built-mirror">Why I built Mirror</a> &nbsp;·&nbsp; <a href="#who-mirror-is-for">Who it’s for</a> &nbsp;·&nbsp; <a href="#contact-and-feedback">Contact</a>
 </p>
 
-## How the calendar works
+## Work calendar
 
-Mirror uses app names and window titles to distinguish work from leisure. It can track time spent writing, reading papers or looking up references. No sign-up or GitHub account is required. Set a local password to help protect your records.
+Mirror uses colored squares like those on GitHub’s contribution graph to track your daily work. As your score rises, squares change from orange and yellow to green and blue. Score yourself on how much of your plan you completed, let Mirror track work time from window titles¹ and score it automatically, or combine the two.
 
-**What determines a square’s color?** Each square reflects the day’s total score. With proportional scoring and a 6-hour goal, 4 hours and 30 minutes of work earn **0.75 points**. The daily limit is 1.5 points, including task bonuses.
+Reaching your daily work target earns 1 point, with a daily maximum of 1.5 points. You can allow for breaks each hour without changing the actual work time logged. Left-click a square to add points. You can also add or subtract points for habits you want to build or break. The charts below the calendar let you compare your average scores over time.
 
-Score each day yourself or let Mirror calculate points from your recorded work time. You can add points manually in either mode, except during a focus session.
-
-The charts show daily scores and weekly, monthly or yearly averages. The weekly ranking compares your current week with previous weeks.
+<sub>¹ In some apps, including ChatGPT, Mirror can use system accessibility features to read project names, conversation titles and titles of pages in built-in browsers. What it can read depends on the app layout and system permissions. Check the Look At Me timeline to see which titles are available.</sub>
 
 <p align="center">
-  <a href="images/en-US/home.jpg"><img src="images/en-US/home.jpg" width="1080" alt="Example · Dashboard"></a><br>
-  <sub>Example · Dashboard</sub>
+  <a href="images/en-US/home.webp"><img src="images/en-US/home.webp" width="1080" alt="Dashboard"></a><br>
+  <sub>Example of Mirror in use</sub>
 </p>
 
-## Schedule a focus session
+## Tasks and notes
 
-Set a start time, a duration and a rule for a single session or a weekly schedule. Mirror matches app names and window titles against your list of allowed keywords. If you select **Work time**, the timer advances only while you actively use an allowed window.
-
-| Example · Allowed keywords | Example · Scheduled focus |
-| :---: | :---: |
-| [![Example · Allowed keywords](images/en-US/rules.jpg)](images/en-US/rules.jpg) | [![Example · Scheduled focus](images/en-US/focus.jpg)](images/en-US/focus.jpg) |
-
-> **Test the rule for 5 minutes first.** Windows outside the allowed list may be minimized, and your browser may switch to a new tab. You can stop the trial at any time.
-
-You get 3 shields each month. Canceling a session costs **1 shield** before it starts and **2 shields** once it’s running. Emergency exit costs 1 shield and pauses the session for up to an hour, once per 24 hours.
-
-Closing the window or restarting your computer won’t cancel a session. Until it ends, you can’t change recording modes, uninstall Mirror or clear its data.
-
-## Look At Me and daily replay
-
-**Look At Me** is available in **Titles only** and **Screenshots** modes. Click the recording status on the home screen to open it. Access is disabled during focus sessions.
-
-**Overview** shows the percentage of recorded time spent working. It excludes time away and counts unclassified activity and time without keyboard or mouse input as leisure until you reclassify them.
+One-time and recurring tasks appear on the right of the home screen. To count repetitions, put `#` before a number, as in “Drink #8 glasses of water”. Right-click a square to open the day’s notes, write a diary entry, add images, mark a day off or adjust your score.
 
 <p align="center">
-  <a href="images/en-US/overview.jpg"><img src="images/en-US/overview.jpg" width="1080" alt="Example · Work accounted for 4 h 30 min of the 7 h 30 min recorded (60%)"></a><br>
-  <sub>Example · Work accounted for 4 h 30 min of the 7 h 30 min recorded (60%)</sub>
-</p>
-
-**Timeline** lets you search by app name or window title and correct work or leisure labels.
-
-<p align="center">
-  <a href="images/en-US/timeline.jpg"><img src="images/en-US/timeline.jpg" width="1080" alt="Example · A selection of timeline entries"></a><br>
-  <sub>Example · A selection of timeline entries</sub>
-</p>
-
-**Replay** uses saved screenshots. Click the date next to the play icon and select a day with screenshots.
-
-<p align="center">
-  <a href="images/en-US/replay.gif"><img src="images/en-US/replay.gif" width="690" alt="Example · Daily replay"></a><br>
-  <sub>Example · Daily replay</sub>
-</p>
-
-Video archiving is off on a fresh install. Enable it separately in Look At Me under Settings → Retention and archive.
-
-## Tasks, notes and diary
-
-**Tasks** · Add one-time or recurring tasks. For a recurring task, choose the date range and weekdays. Include a single number from 2 to 24 in the task name, using digits 0–9, to get one checkbox per repetition.
-
-**Notes** · Right-click a date to review tasks, manage recurring tasks, mark a day off or adjust the score. Write a diary entry and insert or paste images, then select **Save note**.
-
-<p align="center">
-  <a href="images/en-US/notes.jpg"><img src="images/en-US/notes.jpg" width="760" alt="Example · Notes and tasks for one day"></a><br>
+  <a href="images/en-US/notes.webp"><img src="images/en-US/notes.webp" width="300" alt="Example · Notes and tasks for one day"></a><br>
   <sub>Example · Notes and tasks for one day</sub>
 </p>
 
-**Diary** · Use the book icon beside the year controls to browse entries and images by date. If there’s no entry for the date you select, Mirror opens the nearest one.
+**Diary** · Click the book icon <img src="images/en-US/journal-icon.svg" width="18" height="18" alt="Diary"> next to the year controls to browse entries and images by date. If there’s no entry for the date you select, Mirror opens the nearest one.
 
 <p align="center">
-  <a href="images/en-US/journal.jpg"><img src="images/en-US/journal.jpg" width="460" alt="Example · Diary entries by date"></a><br>
+  <a href="images/en-US/journal.webp"><img src="images/en-US/journal.webp" width="300" alt="Example · Diary entries by date"></a><br>
   <sub>Example · Diary entries by date</sub>
+</p>
+
+## Scheduled focus sessions
+
+As with Cold Turkey, you can plan ahead while you’re thinking clearly and choose which apps and pages to allow. **Set up your focus rules first.** Focus uses an allowlist. Add keywords from the window titles you need, then use exclusions to block specific pages within that list. Adding an app name can allow the entire app. The built-in Bedtime commitment rule is the most restrictive.
+
+**Try the rule before scheduling a session.** Mirror may minimize windows you haven’t allowed. You can stop the trial at any time without spending a shield. Mirror itself stays accessible.
+
+Schedule a single session or a recurring one. **Work time** counts activity in allowed windows. **Screen-on time** counts time with the screen on and unlocked. **Elapsed time** ends at the scheduled time, even if you shut down your computer.
+
+**When scheduling, choose whether shields can cancel or end the session. You can’t change this after saving.** If allowed, canceling before the start costs 1 shield and ending early costs 2. Emergency exit costs 1 shield and pauses focus for up to 1 hour, once every 24 hours. If you set a cooling-off period, all three actions take effect only after it ends. Restrictions stay in place while you wait.
+
+You don’t need to buy shields. You get 3 each month, valid for that month only. Trade 4 medals for 1 shield that carries over.
+
+<p align="center">
+  <a href="images/en-US/rules.webp"><img src="images/en-US/rules.webp" width="380" alt="Example · Allowed keywords"></a>
+  <a href="images/en-US/focus.webp"><img src="images/en-US/focus.webp" width="380" alt="Example · Scheduled focus"></a><br>
+  <sub>Example · Allowed keywords / Scheduled focus</sub>
+</p>
+
+Closing the window or restarting your computer won’t cancel a session. Until it ends, you can’t change recording modes, uninstall Mirror or clear its data.
+
+## Look At Me and video replay
+
+In **Titles only** or **Screenshots** mode, click the recording status on the home screen to open **Look At Me**. It’s unavailable in **Fully manual** mode and during focus sessions.
+
+<p align="center">
+  <a href="images/en-US/overview.webp"><img src="images/en-US/overview.webp" width="1080" alt="Overview"></a>
+</p>
+
+**Timeline** lets you search by app name or window title and correct work or leisure labels. The classifier can learn from eligible corrections. It skips exceptions and entries with no keyboard or mouse activity. Work and leisure keywords match only the displayed title. You don’t need a rule for every entry.
+
+<p align="center">
+  <a href="images/en-US/timeline.webp"><img src="images/en-US/timeline.webp" width="1080" alt="Example · A selection of timeline entries"></a><br>
+  <sub>Example · A selection of timeline entries</sub>
+</p>
+
+**Replay** uses saved screenshots. Click the date next to the play icon and select a day with screenshots. Choose how long to keep screenshots or compress consecutive shots into a video to save space. Video archiving is off on a fresh install. Enable it separately in Look At Me under Settings → Retention and archive.
+
+<p align="center">
+  <a href="images/en-US/replay.webp"><img src="images/en-US/replay.webp" width="690" alt="Example · Daily replay"></a><br>
+  <sub>Example · Daily replay</sub>
 </p>
 
 ## Installation and privacy
 
-Open **Assets** on [GitHub](https://github.com/hejibin20/look_at_me-releases/releases/latest). Choose the installer with the filename ending shown below. Select a recording mode on first launch.
+Open **Assets** on [GitHub](https://github.com/hejibin20/look_at_me-releases/releases/latest) or the latest stable release on [Gitee](https://gitee.com/hejibin20/look_at_me-releases/releases). Choose the installer with the filename ending shown below. Select a recording mode on first launch.
 
 - **Windows x64** · `x64-setup.exe`
 - **Ubuntu amd64** · `linux-amd64.deb` · Ubuntu 24.04+ · glibc ≥ 2.39
 
-**Screenshots** · Records work time, window titles and screenshots for replay. Messages and notifications may appear in screenshots.
+* **Screenshots** · Records work time, window titles and screenshots for replay. Messages and notifications may appear in screenshots.
+* **Titles only** · Logs app names and window titles and tracks work time without taking screenshots.
+* **Fully manual** · Enter scores yourself. Mirror records no work time, window titles or screenshots.
 
-**Titles only** · Tracks work time using app names and window titles without taking screenshots.
+Recording is continuous by default. In **Settings → Scoring → Recording period**, you can set a date range. Recording stops after the end date and your history stays available. One-off, scheduled and daily focus sessions must fit within this period. Bedtime commitments and active blocking run independently.
 
-**Fully manual** · Enter scores yourself. Mirror records no work time, window titles or screenshots.
-
-To stop automatic recording, click the gear next to the recording status on the home screen and select **Fully manual**. On Ubuntu Wayland, screen capture also requires permission to share a screen.
+To stop automatic recording, click the gear beside the recording status and choose **Fully manual**. On Ubuntu with Wayland, screenshots require permission to share the screen. If prompts keep appearing, try **Titles only**.
 
 ### Privacy and background activity
 
-- **Tray icon** · Mirror keeps its icon in the system tray while it runs in the background. In automatic recording modes, closing the main window does not stop recording.
-- **Local storage** · Your calendar, journal, window titles, screenshots and archived videos stay on this computer.
-- **Updates** · To turn off automatic update checks and downloads, go to **Settings → App updates** and clear **Automatically check and download updates**. You can still check for updates manually.
+- **Tray icon** · Closing the main window doesn’t stop automatic recording. If the tray icon is unavailable, Mirror pauses title and screenshot capture.
+- **Local storage** · Your calendar, diary, titles, screenshots and videos stay on your device. To move them, export a backup and import it on the new computer. Save the monitoring history and media in a separate ZIP.
+- **Privacy & network** · Mirror sends no work records when checking for updates or verifying the time. Turn off automatic updates under **Settings → App updates**. Open **Privacy & network** to review recent connections or go offline. Some scoring and new focus sessions may have to wait for an online time check.
+- **Feedback** · Mirror forwards your text through FormSubmit only when you click **Send**. The service sees your IP address and keeps submissions for 30 days.
 
 ## Why I built Mirror
 
-GitHub’s contribution graph inspired me to build a similar calendar for my daily work. It was the first feature I built for Mirror. I’ve spent two years testing and refining it in daily use.
+GitHub’s contribution graph gave me the idea for Mirror. The calendar grid came first. Other influences include *Atomic Habits*, *Hooked*, *The Power of Habit*, Duolingo’s streaks, Cold Turkey and a timer lock I once bought.
 
-I enjoy reading about habits. *Atomic Habits*, *Hooked*, *The Power of Habit* and Duolingo’s learning streaks all influenced how Mirror shows progress over time.
+It’s easy to get distracted online, whether or not social platforms and apps are designed to be addictive. I’d like to spend more of my life offline, but I find it hard. I hope Mirror helps us do what we want to do and follow through on our plans.
 
-Whether or not social platforms are designed to be addictive, it’s easy to get sidetracked online and hard to stop. Blocking one site often just means browsing another.
+## Who Mirror is for
 
-My experience with Cold Turkey and similar tools led me to build scheduled focus around an allowlist. I can decide in advance, with a clear head, when to focus and which windows I’ll need. Once confirmed, a session is hard to cancel on impulse.
+1. People preparing for civil service exams or entrance exams for high school, university or graduate school.
+2. People who like making plans.
+3. People who need time away from the internet or video games.
+4. People looking for a different way to live.
 
-I think it’s still worth the effort to understand things for ourselves. We don’t need to study every subject in depth, but even when AI supplies the answer, we need time to read it carefully and without distractions.
-
-## Contact
+## Contact and feedback
 
 [hejibin20@mails.ucas.ac.cn](mailto:hejibin20@mails.ucas.ac.cn) · [Report an issue](https://github.com/hejibin20/look_at_me-releases/issues/new)
 
-For bug reports, include your Mirror version, operating system and steps to reproduce the issue. Remove private information from screenshots and logs before sharing them.
+You can send feedback from **Settings → Feedback**. For bugs, your Mirror version, operating system and steps to reproduce the problem help. Remove personal information before sharing screenshots or logs.
 
 ## 版权与使用许可 · Copyright and use
 
 © 2026 hejibin20. All rights reserved.
 
-Mirror 是闭源软件。你可以出于个人需要在自己的设备上下载安装和使用，也欢迎分享[GitHub 官方下载页](https://github.com/hejibin20/look_at_me-releases/releases)。除法律允许的情形外，未经授权，不得复制、修改或重新分发 Mirror 的专有代码和原创美术资源。
+Mirror 是闭源软件。你可以出于个人需要在自己的设备上下载安装和使用，也欢迎分享[GitHub 官方下载页](https://github.com/hejibin20/look_at_me-releases/releases)或 [Gitee 官方下载页](https://gitee.com/hejibin20/look_at_me-releases/releases)。除法律允许的情形外，未经授权，不得复制、修改或重新分发 Mirror 的专有代码和原创美术资源。
 
 本声明适用于 Mirror 已发布及未来发布的各个版本中著作权人依法享有权利的内容。各版本已有的授权及第三方组件许可不受影响。
 

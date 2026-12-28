@@ -5,135 +5,134 @@
 <h1 align="center">Mirror</h1>
 
 <p align="center">
-  <strong>Un calendrier d’activité inspiré de GitHub pour suivre votre travail</strong><br>
-  Chaque case représente une journée. À mesure que le score augmente, la couleur passe de l’orange et du jaune au vert puis au bleu.
+  <strong>Mirror suit votre temps d’écran et vos efforts quotidiens. L’application vous aide à limiter vos activités en ligne, à prendre des habitudes durables et à rester concentré pendant vos études, vos révisions ou vos recherches.</strong><br>
+  La couleur de chaque case du calendrier indique le score du jour. Vos données et vos notes vous permettent de faire le point sur votre façon de travailler.
 </p>
 
 <p align="center">
-  <a href="https://github.com/hejibin20/look_at_me-releases/releases/latest"><img src="../images/GitHub.svg" alt="Télécharger · GitHub" width="122"></a><br>
-  <sub>Windows x64 &nbsp; · &nbsp; Ubuntu amd64</sub>
+  <a href="https://github.com/hejibin20/look_at_me-releases/releases/latest"><img src="../images/GitHub.svg" alt="Télécharger · GitHub" width="122"></a>&nbsp;&nbsp;<a href="https://gitee.com/hejibin20/look_at_me-releases/releases"><img src="../images/Gitee.svg" alt="Télécharger · Gitee" width="122"></a><br>
+  <sub>Windows x64 · Ubuntu amd64<br>Sans inscription · Données sur votre appareil · Trois modes d’enregistrement</sub>
 </p>
 
 <p align="center">
-  <a href="../images/fr-FR/calendar.jpg"><img src="../images/fr-FR/calendar.jpg" width="1080" alt="Exemple · Calendrier de travail"></a><br>
-  <sub>Exemple · Calendrier de travail · Les captures présentent des données fictives.</sub>
+  <a href="../images/fr-FR/annual-report.png"><img src="../images/fr-FR/annual-report.png" width="500" alt="Bilan 2025 du développeur, avec 272 jours de points et une série de 62 jours consécutifs"></a><br>
+  <sub>Exemple de bilan annuel exporté depuis Mirror. Le rapport entre durée de travail et points dépend de vos réglages.</sub>
 </p>
 
 <p align="center">
-  <a href="#lire-le-calendrier-de-travail">Calendrier</a> &nbsp;·&nbsp; <a href="#planifier-une-séance-de-concentration">Concentration</a> &nbsp;·&nbsp; <a href="#look-at-me-et-relecture-de-la-journée">Suivi et relecture</a> &nbsp;·&nbsp; <a href="#tâches-notes-et-journal">Tâches et notes</a> &nbsp;·&nbsp; <a href="#installation-et-confidentialité">Installation</a> &nbsp;·&nbsp; <a href="#contact">Contact</a>
+  <a href="#calendrier-de-travail">Calendrier</a> &nbsp;·&nbsp; <a href="#liste-des-tâches-et-notes">Tâches et notes</a> &nbsp;·&nbsp; <a href="#séances-de-concentration-planifiées">Concentration</a> &nbsp;·&nbsp; <a href="#tableau-de-bord-look-at-me-et-relecture-vidéo">Suivi et relecture</a> &nbsp;·&nbsp; <a href="#installation-et-confidentialité">Installation</a> &nbsp;·&nbsp; <a href="#pourquoi-jai-créé-mirror">Origine du projet</a> &nbsp;·&nbsp; <a href="#à-qui-sadresse-mirror">Public visé</a> &nbsp;·&nbsp; <a href="#contact-et-commentaires">Contact</a>
 </p>
 
-## Lire le calendrier de travail
+## Calendrier de travail
 
-Mirror distingue le travail des loisirs à partir du nom des applications et du titre des fenêtres. Il comptabilise notamment le temps passé à rédiger des documents, à lire des articles ou à chercher des informations. Aucun compte GitHub ni aucune inscription ne sont nécessaires. Un mot de passe local est recommandé pour protéger vos données.
+Mirror représente vos efforts quotidiens par des cases de couleur, comme sur le graphique des contributions de GitHub. Quand le score augmente, les cases passent de l’orange et du jaune au vert et au bleu. Vous pouvez évaluer ce que vous avez accompli par rapport à vos prévisions ou laisser Mirror calculer votre temps de travail et votre score à partir des titres des fenêtres¹. Les deux méthodes se combinent.
 
-**Qu’est-ce qui détermine la couleur d’une case ?** C’est le total des points de la journée. Avec un objectif quotidien de 6 heures et un score proportionnel, 4 h 30 de travail rapportent **0,75 point**. Le plafond est de 1,5 point par jour, bonus de tâches compris.
+Avec le calcul automatique, atteindre votre objectif quotidien rapporte 1 point. Le plafond est de 1,5 point par jour. Vous pouvez prévoir une pause chaque heure sans modifier le temps de travail réellement enregistré. Un clic gauche sur une case ajoute des points. Vous pouvez aussi en ajouter ou en retirer selon les habitudes à prendre ou à perdre. Les graphiques sous le calendrier permettent de comparer vos scores moyens sur différentes périodes.
 
-Vous pouvez attribuer les points vous-même ou laisser Mirror les calculer à partir du temps de travail enregistré. Même en mode automatique, vous pouvez ajouter des points manuellement. Les ajustements manuels sont désactivés pendant les séances de concentration.
-
-Affichez vos scores par jour, semaine, mois ou année. Le classement hebdomadaire vous permet de comparer la semaine en cours aux précédentes.
+<sub>¹ Dans certaines applications comme ChatGPT, Mirror peut lire les noms de projets, les titres de conversations et ceux des pages du navigateur intégré via les fonctions d’accessibilité du système. Les titres disponibles dépendent de l’interface et des autorisations. Vérifiez-les dans la chronologie de Look At Me.</sub>
 
 <p align="center">
-  <a href="../images/fr-FR/home.jpg"><img src="../images/fr-FR/home.jpg" width="1080" alt="Exemple · Écran d’accueil"></a><br>
-  <sub>Exemple · Écran d’accueil</sub>
+  <a href="../images/fr-FR/home.webp"><img src="../images/fr-FR/home.webp" width="1080" alt="Écran d’accueil"></a><br>
+  <sub>Exemple d’utilisation</sub>
 </p>
 
-## Planifier une séance de concentration
+## Liste des tâches et notes
 
-Choisissez l’heure de début, la durée et la règle pour une séance ponctuelle ou hebdomadaire. Mirror recherche les mots-clés autorisés dans les noms des applications et les titres des fenêtres. Si vous choisissez le temps de travail, le compteur avance uniquement lorsque vous utilisez une fenêtre autorisée.
-
-| Exemple · Mots-clés autorisés | Exemple · Séance programmée |
-| :---: | :---: |
-| [![Exemple · Mots-clés autorisés](../images/fr-FR/rules.jpg)](../images/fr-FR/rules.jpg) | [![Exemple · Séance programmée](../images/fr-FR/focus.jpg)](../images/fr-FR/focus.jpg) |
-
-> **Testez la règle pendant 5 minutes.** Mirror peut réduire les autres fenêtres ou faire basculer le navigateur vers un nouvel onglet. Vous pouvez interrompre l’essai à tout moment.
-
-Vous recevez 3 boucliers par mois. Annuler une séance coûte **1 bouclier** avant son début et **2 boucliers** une fois qu’elle a commencé. La sortie d’urgence coûte 1 bouclier et suspend la séance pendant une heure au maximum, une fois par période de 24 h.
-
-Fermer la fenêtre ou redémarrer l’ordinateur n’annule pas la séance. Jusqu’à la fin de celle-ci, vous ne pouvez ni changer de mode d’enregistrement, ni désinstaller Mirror, ni effacer ses données.
-
-## Look At Me et relecture de la journée
-
-Les modes **Titres uniquement** et **Captures d’écran** donnent accès à **Look At Me**. Le mode manuel ne propose pas ce panneau. Cliquez sur l’indicateur d’enregistrement de l’écran d’accueil pour l’ouvrir. L’accès est bloqué pendant les séances de concentration.
-
-La **vue d’ensemble** indique la durée du travail et sa part dans le temps enregistré, hors absences. Les activités classées « Inconnu » ou « Saisie inactive » comptent comme loisirs tant que vous ne les reclassez pas.
+Les tâches ponctuelles et récurrentes apparaissent à droite de l’écran d’accueil. Pour compter les répétitions, placez `#` devant le nombre, comme dans « Boire #8 verres d’eau ». Un clic droit sur une case ouvre les notes du jour. Vous pouvez écrire dans votre journal, ajouter des images, indiquer un jour de repos ou ajuster le score.
 
 <p align="center">
-  <a href="../images/fr-FR/overview.jpg"><img src="../images/fr-FR/overview.jpg" width="1080" alt="Exemple · Sur les 7 h 30 comptabilisées, 4 h 30 ont été consacrées au travail (60 %)"></a><br>
-  <sub>Exemple · Sur les 7 h 30 comptabilisées, 4 h 30 ont été consacrées au travail (60 %)</sub>
-</p>
-
-La **chronologie** permet de rechercher une activité par application ou par titre de fenêtre et de corriger son classement en travail ou en loisir.
-
-<p align="center">
-  <a href="../images/fr-FR/timeline.jpg"><img src="../images/fr-FR/timeline.jpg" width="1080" alt="Exemple · Extrait de la chronologie"></a><br>
-  <sub>Exemple · Extrait de la chronologie</sub>
-</p>
-
-**Relecture** · Cliquez sur la date à côté du bouton de lecture et choisissez une journée pour laquelle des captures ont été enregistrées.
-
-<p align="center">
-  <a href="../images/fr-FR/replay.gif"><img src="../images/fr-FR/replay.gif" width="690" alt="Exemple · Relecture de la journée"></a><br>
-  <sub>Exemple · Relecture de la journée</sub>
-</p>
-
-L’archivage vidéo est désactivé à la première installation. Activez-le séparément dans « Réglages → Conservation et archivage » de Look At Me.
-
-## Tâches, notes et journal
-
-**Liste de tâches** · Ajoutez une tâche ponctuelle ou définissez une période et les jours de la semaine où elle se répète. Si le titre contient un seul nombre entier de 2 à 24 écrit en chiffres, Mirror crée une case par répétition. Cochez une case à chaque fois.
-
-**Notes** · Faites un clic droit sur une date pour modifier les tâches du jour, gérer les tâches récurrentes, indiquer un jour de repos ou ajuster le score. Dans le journal, vous pouvez écrire, insérer des images ou les coller.
-
-<p align="center">
-  <a href="../images/fr-FR/notes.jpg"><img src="../images/fr-FR/notes.jpg" width="760" alt="Exemple · Notes et tâches du jour"></a><br>
+  <a href="../images/fr-FR/notes.webp"><img src="../images/fr-FR/notes.webp" width="300" alt="Exemple · Notes et tâches du jour"></a><br>
   <sub>Exemple · Notes et tâches du jour</sub>
 </p>
 
-**Journal** · Cliquez sur le livre à côté du sélecteur d’année pour parcourir vos textes et vos images dans l’ordre chronologique. Si vous n’avez rien écrit à la date choisie, Mirror ouvre l’entrée la plus proche.
+**Journal** · Cliquez sur l’icône du livre <img src="../images/fr-FR/journal-icon.svg" width="18" height="18" alt="Journal"> à côté du sélecteur d’année pour parcourir vos textes et vos images par date. Si vous n’avez rien écrit à la date choisie, Mirror ouvre l’entrée la plus proche.
 
 <p align="center">
-  <a href="../images/fr-FR/journal.jpg"><img src="../images/fr-FR/journal.jpg" width="460" alt="Exemple · Journal par date"></a><br>
+  <a href="../images/fr-FR/journal.webp"><img src="../images/fr-FR/journal.webp" width="300" alt="Exemple · Journal par date"></a><br>
   <sub>Exemple · Journal par date</sub>
+</p>
+
+## Séances de concentration planifiées
+
+Comme avec Cold Turkey, vous choisissez à tête reposée les applications et les pages que vous pourrez utiliser plus tard. **Définissez d’abord vos règles de concentration.** Ajoutez à la liste des autorisations des mots-clés tirés des titres des fenêtres utiles. Les mots-clés d’exclusion bloquent certaines pages de cette sélection. Ajouter le nom d’une application peut en autoriser tout le contenu. « Engagement à se coucher tôt » est la règle intégrée la plus stricte.
+
+**Testez la règle avant de planifier une séance.** Mirror peut réduire les fenêtres non autorisées. Vous pouvez arrêter l’essai à tout moment sans dépenser de bouclier. Mirror reste accessible.
+
+Les séances peuvent être ponctuelles ou récurrentes. Le **Temps de travail** compte l’activité dans les fenêtres autorisées. Le **Temps écran allumé** compte tant que l’écran reste allumé et déverrouillé. En mode **Temps écoulé**, la séance finit à l’heure prévue, même si vous éteignez l’ordinateur.
+
+**À la création, choisissez si les boucliers permettent d’annuler ou de quitter la séance. Ce choix est définitif une fois enregistré.** Si vous l’autorisez, annuler avant le début coûte 1 bouclier et terminer plus tôt en coûte 2. La sortie d’urgence coûte 1 bouclier et suspend la séance pendant 1 heure maximum, une fois toutes les 24 heures. Si vous activez un délai de réflexion, les restrictions restent en vigueur jusqu’à son terme dans les trois cas.
+
+Aucun achat nécessaire. Vous recevez chaque mois 3 boucliers valables jusqu’à la fin du mois. Vous pouvez aussi échanger 4 médailles contre 1 bouclier que vous conservez d’un mois sur l’autre.
+
+<p align="center">
+  <a href="../images/fr-FR/rules.webp"><img src="../images/fr-FR/rules.webp" width="380" alt="Exemple · Mots-clés autorisés"></a>
+  <a href="../images/fr-FR/focus.webp"><img src="../images/fr-FR/focus.webp" width="380" alt="Exemple · Séance programmée"></a><br>
+  <sub>Exemple · Mots-clés autorisés / Séance programmée</sub>
+</p>
+
+Fermer la fenêtre ou redémarrer l’ordinateur n’annule pas la séance. Jusqu’à la fin de celle-ci, vous ne pouvez ni changer de mode d’enregistrement, ni désinstaller Mirror, ni effacer ses données.
+
+## Tableau de bord Look At Me et relecture vidéo
+
+En mode **Titres uniquement** ou **Captures d’écran**, cliquez sur l’indicateur d’enregistrement de l’écran d’accueil pour ouvrir **Look At Me**. Ce panneau est indisponible en mode **Scores manuels** et pendant les séances de concentration.
+
+<p align="center">
+  <a href="../images/fr-FR/overview.webp"><img src="../images/fr-FR/overview.webp" width="1080" alt="Vue d’ensemble"></a>
+</p>
+
+La **chronologie** permet de rechercher une activité par application ou par titre de fenêtre et de corriger son classement en travail ou en loisir. Le modèle peut apprendre de vos corrections. Les exceptions et les périodes sans activité du clavier ni de la souris sont exclues de l’apprentissage. Les mots-clés de travail et de loisir s’appliquent uniquement au titre affiché. Inutile de créer une règle par entrée.
+
+<p align="center">
+  <a href="../images/fr-FR/timeline.webp"><img src="../images/fr-FR/timeline.webp" width="1080" alt="Exemple · Extrait de la chronologie"></a><br>
+  <sub>Exemple · Extrait de la chronologie</sub>
+</p>
+
+**Relecture** · Cliquez sur la date à côté du bouton de lecture et choisissez une journée pour laquelle des captures ont été enregistrées. Choisissez combien de jours conserver les captures ou compressez les images successives en vidéo pour économiser de l’espace. L’archivage vidéo est désactivé à la première installation. Activez-le séparément dans « Réglages → Conservation et archivage » de Look At Me.
+
+<p align="center">
+  <a href="../images/fr-FR/replay.webp"><img src="../images/fr-FR/replay.webp" width="690" alt="Exemple · Relecture de la journée"></a><br>
+  <sub>Exemple · Relecture de la journée</sub>
 </p>
 
 ## Installation et confidentialité
 
-Ouvrez la section **Assets** sur [GitHub](https://github.com/hejibin20/look_at_me-releases/releases/latest). Choisissez le fichier dont le nom se termine comme indiqué ci-dessous. Au premier lancement, sélectionnez un mode d’enregistrement.
+Ouvrez la section **Assets** sur [GitHub](https://github.com/hejibin20/look_at_me-releases/releases/latest) ou la dernière version stable sur [Gitee](https://gitee.com/hejibin20/look_at_me-releases/releases). Choisissez le fichier dont le nom se termine comme indiqué ci-dessous. Au premier lancement, sélectionnez un mode d’enregistrement.
 
 - **Windows x64** · `x64-setup.exe`
 - **Ubuntu amd64** · `linux-amd64.deb` · Ubuntu 24.04+ · glibc ≥ 2.39
 
-**Captures d’écran** · Mirror enregistre le temps de travail, les titres des fenêtres et les captures d’écran nécessaires à la relecture. Des messages et des notifications peuvent y figurer.
+* **Captures d’écran** · Mirror enregistre le temps de travail, les titres des fenêtres et les captures d’écran nécessaires à la relecture. Des messages et des notifications peuvent y figurer.
+* **Titres uniquement** · Enregistre le nom des applications et le titre des fenêtres et calcule le temps de travail sans capturer l’écran.
+* **Scores manuels** · Vous saisissez vos scores. Mirror n’enregistre ni temps de travail, ni titres, ni captures.
 
-**Titres uniquement** · Le calcul du temps de travail repose sur les noms des applications et les titres des fenêtres, sans capture d’écran.
+Par défaut, le suivi est continu. Choisissez les dates dans **Réglages → Points → Période de suivi**. Le suivi s’arrête à la fin du dernier jour et l’historique est conservé. Les séances de concentration manuelles, programmées et quotidiennes doivent se dérouler dans cette période. L’engagement à se coucher tôt et le blocage actif restent indépendants.
 
-**Scores manuels** · Vous saisissez vos scores. Mirror n’enregistre ni temps de travail, ni titres, ni captures.
-
-Pour arrêter l’enregistrement automatique, cliquez sur la roue dentée à côté de l’indicateur d’enregistrement sur l’écran d’accueil et choisissez **Scores manuels**. Sous Ubuntu avec Wayland, la capture d’écran nécessite aussi l’autorisation de partager l’écran.
+Pour arrêter l’enregistrement automatique, cliquez sur la roue dentée à côté de l’indicateur et choisissez **Scores manuels**. Sous Ubuntu avec Wayland, la capture nécessite l’autorisation de partager l’écran. Si la demande se répète, essayez **Titres uniquement**.
 
 ### Confidentialité et fonctionnement en arrière-plan
 
-- **Icône de notification** · L’icône de Mirror reste visible dans la zone de notification tant que l’application fonctionne en arrière-plan. En mode automatique, l’enregistrement continue après la fermeture de la fenêtre principale.
-- **Stockage local** · Le calendrier, le journal, les titres des fenêtres, les captures d’écran et les vidéos archivées restent sur cet ordinateur.
-- **Mises à jour** · Dans **Réglages → Mises à jour**, décochez **Rechercher et télécharger automatiquement** pour désactiver la recherche et le téléchargement automatiques. Vous pouvez toujours rechercher les mises à jour manuellement.
+- **Icône de notification** · Fermer la fenêtre principale n’arrête pas l’enregistrement automatique. Si l’icône ne peut pas s’afficher, Mirror suspend la collecte des titres et les captures d’écran.
+- **Stockage local** · Calendrier, journal, titres, captures et vidéos restent sur votre appareil. Pour changer d’ordinateur, exportez une sauvegarde, puis importez-la sur le nouveau. Enregistrez l’historique d’activité et les médias dans un ZIP séparé.
+- **Confidentialité et réseau** · Les vérifications de l’heure et des mises à jour ne transmettent pas vos données de travail. Vous pouvez désactiver les mises à jour automatiques dans **Réglages → Mises à jour**. Ouvrez **Confidentialité et réseau** pour consulter les connexions récentes ou passer hors ligne. Certains scores et les nouvelles séances peuvent alors rester en attente de la vérification de l’heure.
+- **Votre avis** · Votre texte ne passe par FormSubmit que si vous cliquez sur **Envoyer**. Ce service voit votre adresse IP et conserve les envois pendant 30 jours.
 
 ## Pourquoi j’ai créé Mirror
 
-Le graphique des contributions de GitHub m’a donné l’idée de représenter mon travail quotidien par des cases de couleur. Le calendrier a été la première fonction de Mirror. Depuis deux ans, je le teste et l’améliore en l’utilisant pour mon propre travail.
+Le graphique des contributions de GitHub m’a donné l’idée de départ. Le calendrier a été la première fonction de Mirror. Les livres *Atomic Habits*, *Hooked* et *The Power of Habit*, les séries de Duolingo, Cold Turkey et un cadenas à minuterie que j’avais acheté m’ont aussi inspiré.
 
-J’aime lire des livres sur les habitudes, notamment *Atomic Habits*, *Hooked* et *The Power of Habit*. Ces lectures et les séries de jours consécutifs sur Duolingo ont aussi inspiré la conception de Mirror.
+Il est facile de se laisser distraire en ligne, que les réseaux sociaux et les applications soient conçus ou non pour créer une dépendance. J’aimerais passer plus de temps loin d’internet, mais j’y arrive difficilement. J’espère que Mirror nous aidera à faire ce qui nous tient à cœur et à réaliser nos projets.
 
-Que les réseaux sociaux soient conçus ou non pour créer une dépendance, il est facile de se laisser distraire en ligne et difficile de s’arrêter. Bloquer un site revient souvent à en consulter un autre.
+## À qui s’adresse Mirror
 
-Après avoir utilisé Cold Turkey et d’autres outils, j’ai choisi de fonder les séances programmées de Mirror sur une liste de fenêtres autorisées. Je peux ainsi choisir à tête reposée mes horaires et les seules fenêtres dont j’aurai besoin, sans pouvoir tout annuler sur un coup de tête.
+1. Aux personnes qui préparent un examen ou un concours, par exemple pour entrer en troisième cycle, dans la fonction publique, au lycée ou à l’université.
+2. À celles qui aiment faire des projets et les planifier.
+3. À celles qui ont besoin de prendre leurs distances avec internet ou les jeux vidéo.
+4. À celles qui cherchent une nouvelle façon de vivre.
 
-Même avec l’IA, je trouve qu’il vaut la peine de prendre le temps de comprendre. Inutile de tout étudier à fond, mais pour saisir le sens d’une réponse de l’IA, il faut encore pouvoir la lire au calme, sans distraction.
-
-## Contact
+## Contact et commentaires
 
 [hejibin20@mails.ucas.ac.cn](mailto:hejibin20@mails.ucas.ac.cn) · [Signaler un problème](https://github.com/hejibin20/look_at_me-releases/issues/new)
 
-Pour signaler un problème, précisez la version de Mirror, le système d’exploitation et les étapes à suivre pour reproduire le problème. Masquez les données personnelles avant de partager des captures ou des journaux.
+Écrivez-moi dans **Réglages → Votre avis**. En cas de problème, précisez si possible la version de Mirror, votre système et les étapes pour le reproduire. Masquez les données personnelles avant de partager des captures ou des journaux.
 
 [Droits d’auteur et conditions d’utilisation](../README.md#版权与使用许可--copyright-and-use)

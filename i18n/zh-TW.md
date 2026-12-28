@@ -5,135 +5,134 @@
 <h1 align="center">Mirror</h1>
 
 <p align="center">
-  <strong>像 GitHub 貢獻圖一樣，用彩色方格記錄每天的工作狀態</strong><br>
-  一天一格。隨著分數提高，方格的顏色從橘黃轉為綠色、藍色。
+  <strong>一款記錄螢幕使用情況、追蹤工作投入、約束上網行為、培養長期習慣的個人應用程式，幫助你在學習、準備考試、做研究時減少分心、增強自律。</strong><br>
+  日曆方格記錄每天的工作，顏色代表當天的分數。透過資料和筆記，回顧自己的工作狀態。
 </p>
 
 <p align="center">
-  <a href="https://github.com/hejibin20/look_at_me-releases/releases/latest"><img src="../images/GitHub.svg" alt="下載 · GitHub" width="122"></a><br>
-  <sub>Windows x64 &nbsp; · &nbsp; Ubuntu amd64</sub>
+  <a href="https://github.com/hejibin20/look_at_me-releases/releases/latest"><img src="../images/GitHub.svg" alt="下載 · GitHub" width="122"></a>&nbsp;&nbsp;<a href="https://gitee.com/hejibin20/look_at_me-releases/releases"><img src="../images/Gitee.svg" alt="下載 · Gitee" width="122"></a><br>
+  <sub>Windows x64 · Ubuntu amd64<br>免註冊 · 記錄保存在本機 · 三種記錄模式可選</sub>
 </p>
 
 <p align="center">
-  <a href="../images/zh-TW/calendar.jpg"><img src="../images/zh-TW/calendar.jpg" width="1080" alt="示意圖 · 工作日曆"></a><br>
-  <sub>示意圖 · 工作日曆 · 本頁畫面使用模擬資料。</sub>
+  <a href="../images/zh-TW/annual-report.png"><img src="../images/zh-TW/annual-report.png" width="500" alt="2025 年度工作報告，全年 272 天有得分，最長連續 62 天"></a><br>
+  <sub>直接從 Mirror 匯出的年度工作報告範例。工時與分數的關係取決於個人計分設定。</sub>
 </p>
 
 <p align="center">
-  <a href="#工作日曆">工作日曆</a> &nbsp;·&nbsp; <a href="#預約專注時段">預約專注</a> &nbsp;·&nbsp; <a href="#look-at-me-與影片回放">管理介面與回放</a> &nbsp;·&nbsp; <a href="#任務清單與心得筆記">任務與筆記</a> &nbsp;·&nbsp; <a href="#安裝與隱私">安裝</a> &nbsp;·&nbsp; <a href="#聯絡與回報">聯絡與回報</a>
+  <a href="#工作日曆">工作日曆</a> &nbsp;·&nbsp; <a href="#任務清單與心得筆記">任務與筆記</a> &nbsp;·&nbsp; <a href="#專注預約">專注預約</a> &nbsp;·&nbsp; <a href="#look-at-me-管理介面與影片回放">管理介面與回放</a> &nbsp;·&nbsp; <a href="#安裝與隱私">安裝</a> &nbsp;·&nbsp; <a href="#開發初衷">開發初衷</a> &nbsp;·&nbsp; <a href="#適合以下使用者">適用對象</a> &nbsp;·&nbsp; <a href="#聯絡與回饋">聯絡與回饋</a>
 </p>
 
 ## 工作日曆
 
-Mirror 根據應用程式名稱和視窗標題區分工作與休閒，自動統計工時。撰寫文件、閱讀論文、查找資料所花的時間都能記錄下來。使用 Mirror 不需要 GitHub 帳號，也不必註冊。建議設定本機密碼，保護個人紀錄。
+Mirror 用類似 GitHub 貢獻圖的彩色方格記錄每天的工作投入。分數越高，方格的顏色就從橙黃轉為綠色、藍色。你可以依計畫完成情況手動計分，也可以讓 Mirror 根據視窗標題¹ 統計工時、自動計分。兩種方式可以並用。
 
-**方格的顏色怎麼算？** 每個方格的顏色取決於當天的總分。採用比例計分時，若每日目標為 6 小時，工作 4 小時 30 分鐘可得 **0.75 分**。加上任務獎勵，每天最多可得 1.5 分。
+自動計分時，達到每日理想工作時間得 1 分，每天最高 1.5 分。可以為每小時預留休息時間，實際工時仍照常記錄。用滑鼠左鍵點選方格可手動加分。也可以為想培養或戒掉的習慣額外加減分。在首頁下方的圖表查看不同時期的平均分數，和過去的自己比較。
 
-你可以自行評分，也可以讓 Mirror 在背景依工時自動計分。開啟自動計分後，仍可手動加分。專注期間無法手動調整分數。
-
-你可以按日、週、月或年查看分數變化，也可以在每週排行榜比較自己這週和過去各週的表現。
+<sub>¹ 在 ChatGPT 等部分應用程式中，Mirror 可透過系統輔助功能辨識專案名稱、對話標題和內建瀏覽器的網頁標題。辨識範圍取決於介面配置與系統權限，可在 Look At Me 時間線核對。</sub>
 
 <p align="center">
-  <a href="../images/zh-TW/home.jpg"><img src="../images/zh-TW/home.jpg" width="1080" alt="示意圖 · Mirror 首頁"></a><br>
-  <sub>示意圖 · Mirror 首頁</sub>
+  <a href="../images/zh-TW/home.webp"><img src="../images/zh-TW/home.webp" width="1080" alt="Mirror 首頁"></a><br>
+  <sub>使用示意圖</sub>
 </p>
-
-## 預約專注時段
-
-先用應用程式名稱或視窗標題中的關鍵字設定允許規則，再選擇開始時間和時長。可以只預約一次，也可以每週重複。選擇「工作時間」後，只有實際操作允許的視窗才會計時。
-
-| 示意圖 · 允許的關鍵字 | 示意圖 · 預約專注 |
-| :---: | :---: |
-| [![示意圖 · 允許的關鍵字](../images/zh-TW/rules.jpg)](../images/zh-TW/rules.jpg) | [![示意圖 · 預約專注](../images/zh-TW/focus.jpg)](../images/zh-TW/focus.jpg) |
-
-> **建議先試用 5 分鐘。** 未允許的視窗可能會縮到最小，瀏覽器也可能切換到新分頁。試用可隨時結束。
-
-每月可獲得 3 個護身符。取消預約需用 **1 個**，提前結束專注需用 **2 個**。「緊急退出」需用 1 個，最多暫停 1 小時，每 24 小時限一次。
-
-關閉視窗或重新啟動電腦不會取消專注。專注結束前無法切換記錄模式、解除安裝 Mirror 或清除資料。
-
-## Look At Me 與影片回放
-
-只有「僅記錄標題」與「截圖模式」提供 **Look At Me** 管理介面。點選首頁的記錄狀態即可開啟。專注期間無法開啟此介面。
-
-**概覽** 顯示工作時數和利用率。利用率是工作時間占總記錄時間的比例，不含離開電腦的時間。「未知」和「鼠鍵未動」在重新分類前以休閒計算。
-
-<p align="center">
-  <a href="../images/zh-TW/overview.jpg"><img src="../images/zh-TW/overview.jpg" width="1080" alt="示意圖 · 統計時間共 7 小時 30 分鐘，其中工作 4 小時 30 分鐘，利用率為 60%"></a><br>
-  <sub>示意圖 · 統計時間共 7 小時 30 分鐘，其中工作 4 小時 30 分鐘，利用率為 60%</sub>
-</p>
-
-**時間線** 可依應用程式名稱或視窗標題搜尋紀錄，並手動修正工作與休閒分類。
-
-<p align="center">
-  <a href="../images/zh-TW/timeline.jpg"><img src="../images/zh-TW/timeline.jpg" width="1080" alt="示意圖 · 時間線節錄與分類"></a><br>
-  <sub>示意圖 · 時間線節錄與分類</sub>
-</p>
-
-**影片回放** 需要已儲存的截圖。點選時間線上方播放圖示旁的日期，選擇有截圖的一天即可回放。
-
-<p align="center">
-  <a href="../images/zh-TW/replay.gif"><img src="../images/zh-TW/replay.gif" width="690" alt="示意圖 · 影片回放"></a><br>
-  <sub>示意圖 · 影片回放</sub>
-</p>
-
-新安裝預設關閉影片封存。可在 Look At Me 的「設定 → 保留與封存」單獨開啟。
 
 ## 任務清單與心得筆記
 
-**任務清單** · 可新增單次待辦事項，或為定期任務設定起訖日期和每週執行日。任務名稱中只有一個以半形阿拉伯數字表示的整數（2～24）時，Mirror 會自動建立計次任務並產生對應數量的方格，每完成一次就勾一格。
-
-**心得筆記** · 在日曆的日期上按右鍵，即可檢視及編輯當天的任務、管理定期任務、設定假日或調整當日分數。可在日記區寫下心得、插入或貼上圖片，再儲存筆記。
+單日和定期任務都顯示在首頁右側。計次任務在數字前加 `#`，例如「喝水#8杯」。在日曆方格按滑鼠右鍵，開啟當天的心得筆記，寫日記、插入圖片、設定假日或調整分數。
 
 <p align="center">
-  <a href="../images/zh-TW/notes.jpg"><img src="../images/zh-TW/notes.jpg" width="760" alt="示意圖 · 心得筆記與當日任務"></a><br>
+  <a href="../images/zh-TW/notes.webp"><img src="../images/zh-TW/notes.webp" width="300" alt="示意圖 · 心得筆記與當日任務"></a><br>
   <sub>示意圖 · 心得筆記與當日任務</sub>
 </p>
 
-**日記合輯** · 點選年份切換按鈕旁的書本圖示，依日期瀏覽日記和圖片。如果所選日期沒有日記，會跳到最接近的一篇。
+**日記合輯** · 點選年份切換按鈕旁的書本圖示 <img src="../images/zh-TW/journal-icon.svg" width="18" height="18" alt="日記">，依日期瀏覽日記和圖片。如果所選日期沒有日記，會跳到最接近的一篇。
 
 <p align="center">
-  <a href="../images/zh-TW/journal.jpg"><img src="../images/zh-TW/journal.jpg" width="460" alt="示意圖 · 日記合輯"></a><br>
+  <a href="../images/zh-TW/journal.webp"><img src="../images/zh-TW/journal.webp" width="300" alt="示意圖 · 日記合輯"></a><br>
   <sub>示意圖 · 日記合輯</sub>
+</p>
+
+## 專注預約
+
+和 Cold Turkey 類似，專注預約讓你趁頭腦清醒時先決定之後能用哪些應用程式和網頁。 **先設定常用的專注規則。** 專注採用白名單。從視窗標題選取關鍵字，允許需要的頁面，再用排除關鍵字限制其中的部分頁面。填寫應用程式名稱可能會開放整個應用程式。內建的「早睡約定」是限制最嚴格的規則。
+
+**預約前建議先試用。** 未獲允許的視窗可能會縮到最小。試用隨時可停止，不消耗護身符，Mirror 本身不受限制。
+
+可單次或定期預約。「工作時間」只累計在允許的視窗內活動的時間。「亮屏時間」只計螢幕開啟且未鎖定的時間。「自然時間」按原定時間結束，關機也不順延。
+
+**建立預約時決定是否允許用護身符退出或取消，儲存後無法變更。** 若允許，取消預約用 1 個，提前結束用 2 個。緊急退出用 1 個，每 24 小時限 1 次，最多暫停 1 小時。啟用冷靜期後，以上操作都要等冷靜期結束才生效，等待期間限制仍然有效。
+
+護身符不必購買。每月贈送 3 個，當月有效。每 4 枚勳章可兌換 1 個，兌換所得可跨月保留。
+
+<p align="center">
+  <a href="../images/zh-TW/rules.webp"><img src="../images/zh-TW/rules.webp" width="380" alt="示意圖 · 允許的關鍵字"></a>
+  <a href="../images/zh-TW/focus.webp"><img src="../images/zh-TW/focus.webp" width="380" alt="示意圖 · 預約專注"></a><br>
+  <sub>示意圖 · 允許的關鍵字 / 預約專注</sub>
+</p>
+
+關閉視窗或重新啟動電腦不會取消專注。專注結束前無法切換記錄模式、解除安裝 Mirror 或清除資料。
+
+## Look At Me 管理介面與影片回放
+
+在「僅記錄標題」或「截圖模式」下，點選首頁記錄狀態即可開啟 **Look At Me**。完全手動計分或專注期間無法開啟。
+
+<p align="center">
+  <a href="../images/zh-TW/overview.webp"><img src="../images/zh-TW/overview.webp" width="1080" alt="概覽"></a>
+</p>
+
+**時間線** 可依應用程式名稱或視窗標題搜尋紀錄，並手動修正工作與休閒分類。小型分類器可從符合條件的標註中學習，特例和滑鼠鍵盤未操作的紀錄不參與學習。工作和休閒關鍵字只比對畫面標題，不必為每筆記錄設定規則。
+
+<p align="center">
+  <a href="../images/zh-TW/timeline.webp"><img src="../images/zh-TW/timeline.webp" width="1080" alt="示意圖 · 時間線節錄與分類"></a><br>
+  <sub>示意圖 · 時間線節錄與分類</sub>
+</p>
+
+**影片回放** 需要已儲存的截圖。點選時間線上方播放圖示旁的日期，選擇有截圖的一天即可回放。可設定截圖保留天數，也可將連續截圖壓縮成影片，節省空間。新安裝預設關閉影片封存。可在 Look At Me 的「設定 → 保留與封存」單獨開啟。
+
+<p align="center">
+  <a href="../images/zh-TW/replay.webp"><img src="../images/zh-TW/replay.webp" width="690" alt="示意圖 · 影片回放"></a><br>
+  <sub>示意圖 · 影片回放</sub>
 </p>
 
 ## 安裝與隱私
 
-在 [GitHub](https://github.com/hejibin20/look_at_me-releases/releases/latest) 的 **Assets** 中，依檔名結尾選擇安裝檔。首次啟動時請選擇記錄模式。
+在 [GitHub](https://github.com/hejibin20/look_at_me-releases/releases/latest) 的 **Assets** 或 [Gitee](https://gitee.com/hejibin20/look_at_me-releases/releases) 最新正式版的附件中，依檔名結尾選擇安裝檔。首次啟動時請選擇記錄模式。
 
 - **Windows x64** · `x64-setup.exe`
 - **Ubuntu amd64** · `linux-amd64.deb` · Ubuntu 24.04+ · glibc ≥ 2.39
 
-**截圖模式** · 自動統計工時、記錄視窗標題並儲存截圖供回放。聊天內容和通知也可能出現在截圖中。
+* **截圖模式** · 自動統計工時、記錄視窗標題並儲存截圖供回放。聊天內容和通知也可能出現在截圖中。
+* **僅記錄標題** · 記錄應用程式名稱和視窗標題，自動統計工時，不擷取畫面。
+* **完全手動計分** · 自行評分，不記錄工時、視窗標題或截圖。
 
-**僅記錄標題** · 根據應用程式名稱和視窗標題統計工時，不擷取畫面。
+預設持續記錄。可在「設定 → 計分 → 記錄期間」指定起訖日期。截止日當天仍會記錄，之後自動停止，歷史紀錄會保留。一般專注、預約和每日自動專注須在記錄期間內完成。早睡約定和主動封鎖不受影響。
 
-**完全手動計分** · 自行評分，不記錄工時、視窗標題或截圖。
-
-若要停止自動記錄，請點選首頁記錄狀態旁的齒輪，選擇「完全手動計分」。在 Ubuntu Wayland 下擷取畫面，還需在系統對話框中允許分享螢幕。
+要停止自動記錄，點選首頁記錄狀態旁的齒輪，選擇「完全手動計分」。Ubuntu Wayland 截圖需要系統授權，若反覆提示，可改用「僅記錄標題」。
 
 ### 隱私與背景執行
 
-- **系統匣圖示** · Mirror 在背景執行時，系統匣會持續顯示應用程式圖示。使用自動記錄模式時，關閉主視窗後仍會繼續記錄。
-- **本機儲存** · 日曆、日記、視窗標題、螢幕截圖和封存影片都儲存在本機。
-- **更新設定** · 在「設定 → 應用程式更新」中取消勾選「自動檢查並下載更新」，即可關閉自動檢查與下載。之後仍可手動檢查更新。
+- **系統匣圖示** · 自動記錄時會顯示系統匣圖示，關閉主視窗後仍會繼續記錄。系統匣圖示無法顯示時，Mirror 暫停記錄標題和擷取畫面。
+- **本機儲存** · 日曆、日記、標題、截圖和影片都保存在本機。換電腦時可匯出備份，再到新電腦匯入。監測記錄和媒體需另存為 ZIP。
+- **隱私與網路** · 更新和校時請求不含工作記錄。可在「設定 → 應用程式更新」關閉自動更新，進入「隱私與網路」查看連線紀錄或啟用離線模式。離線時，部分計分結算和新增專注可能需等待校時。
+- **意見回饋** · 只有點選「送出」才會透過 FormSubmit 轉寄填寫的文字。該服務可看到 IP 位址，並保留提交紀錄 30 天。
 
 ## 開發初衷
 
-最初的靈感來自 GitHub 貢獻圖。我也想用方格和顏色記錄自己每天的工作狀態。方格日曆是 Mirror 最早開發的功能，這兩年來我一直在日常工作中測試和改進它。
+GitHub 貢獻圖給了我最初的靈感。方格日曆是 Mirror 最早的功能。《Atomic Habits》、《Hooked》、《The Power of Habit》、多鄰國（Duolingo）的連續學習紀錄、Cold Turkey 和我買過的一把定時鎖也給了我啟發。
 
-我喜歡讀《Atomic Habits》、《Hooked》和《The Power of Habit》等書。這些書和 Duolingo 的連續學習紀錄也給了我設計上的靈感。
+無論社群平台和應用程式是否刻意設計讓人上癮的機制，上網時都很容易分心。從網路中抽離，是我嚮往卻難以實現的生活方式。我希望 Mirror 能幫助我們做自己想做、計畫做的事。
 
-無論社群平台是否刻意讓人上癮，上網時都很容易分心，甚至停不下來。把一個網站列入黑名單，往往只是換個網站繼續看。
+## 適合以下使用者
 
-用過 Cold Turkey 等工具後，我在 Mirror 裡把專注預約和白名單結合起來。趁思緒清晰時排好專注時段，只開放需要的視窗。預約一旦確認，就不能隨意取消。
+1. 正在準備考試的人，例如研究所入學考試、公務人員考試、高中或大學入學考試等。
+2. 喜歡訂計畫的人。
+3. 需要遠離網路或遊戲的人。
+4. 追求新生活方式的人。
 
-我認為，即使有了 AI，花時間弄懂一個問題依然值得。我們不必事事深究，但要真正理解 AI 給出的答案，也得靜下心來讀。
-
-## 聯絡與回報
+## 聯絡與回饋
 
 [hejibin20@mails.ucas.ac.cn](mailto:hejibin20@mails.ucas.ac.cn) · [回報問題](https://github.com/hejibin20/look_at_me-releases/issues/new)
 
-回報問題時，請註明 Mirror 版本、作業系統及重現問題的步驟。分享螢幕截圖或記錄檔前，請先遮蔽個人資料。
+歡迎到「設定 → 意見回饋」留言。遇到問題時，若能附上 Mirror 版本、作業系統和重現步驟，會很有幫助。分享截圖或記錄檔前，請隱去個人資訊。
 
 [版權與使用授權](../README.md#版权与使用许可--copyright-and-use)

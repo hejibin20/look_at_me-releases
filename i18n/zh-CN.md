@@ -5,135 +5,134 @@
 <h1 align="center">Mirror</h1>
 
 <p align="center">
-  <strong>像 GitHub 贡献图一样，用彩色格子记录每天的工作状态</strong><br>
-  一天一格。随着分数升高，格子从橙黄变成绿色、蓝色。
+  <strong>一个记录屏幕使用、跟踪工作投入、约束网络行为、培养长期习惯的个人应用，帮助你在学习、备考、科研时减少分心、增强自律。</strong><br>
+  日历格子记录每天的工作，颜色代表当天的得分。通过数据和笔记，回顾自己的工作状态。
 </p>
 
 <p align="center">
-  <a href="https://github.com/hejibin20/look_at_me-releases/releases/latest"><img src="../images/GitHub.svg" alt="下载 · GitHub" width="122"></a><br>
-  <sub>Windows x64 &nbsp; · &nbsp; Ubuntu amd64</sub>
+  <a href="https://github.com/hejibin20/look_at_me-releases/releases/latest"><img src="../images/GitHub.svg" alt="下载 · GitHub" width="122"></a>&nbsp;&nbsp;<a href="https://gitee.com/hejibin20/look_at_me-releases/releases"><img src="../images/Gitee.svg" alt="下载 · Gitee" width="122"></a><br>
+  <sub>Windows x64 · Ubuntu amd64<br>无需注册 · 记录保存在本机 · 三种记录模式可选</sub>
 </p>
 
 <p align="center">
-  <a href="../images/zh-CN/calendar.jpg"><img src="../images/zh-CN/calendar.jpg" width="1080" alt="示意图 · 工作日历"></a><br>
-  <sub>示意图 · 工作日历 · 本页界面使用模拟数据。</sub>
+  <a href="../images/zh-CN/annual-report.png"><img src="../images/zh-CN/annual-report.png" width="500" alt="2025 年度工作报告，全年 272 天有得分，最长连续 62 天"></a><br>
+  <sub>从 Mirror 直接导出的年度工作报告示意图。工时与分数的关系取决于个人计分设置。</sub>
 </p>
 
 <p align="center">
-  <a href="#工作日历">工作日历</a> &nbsp;·&nbsp; <a href="#专注预约">专注预约</a> &nbsp;·&nbsp; <a href="#look-at-me-后台与视频回放">后台与回放</a> &nbsp;·&nbsp; <a href="#任务清单与心得笔记">任务与笔记</a> &nbsp;·&nbsp; <a href="#安装与隐私">安装</a> &nbsp;·&nbsp; <a href="#联系与反馈">联系与反馈</a>
+  <a href="#工作日历">工作日历</a> &nbsp;·&nbsp; <a href="#任务清单与心得笔记">任务与笔记</a> &nbsp;·&nbsp; <a href="#专注预约">专注预约</a> &nbsp;·&nbsp; <a href="#look-at-me-后台与视频回放">后台与回放</a> &nbsp;·&nbsp; <a href="#安装与隐私">安装</a> &nbsp;·&nbsp; <a href="#开发初衷">开发初衷</a> &nbsp;·&nbsp; <a href="#适合以下用户使用">适合以下用户使用</a> &nbsp;·&nbsp; <a href="#联系与反馈">联系与反馈</a>
 </p>
 
 ## 工作日历
 
-Mirror 根据应用名和窗口标题区分工作与休闲，自动统计工时。写文档、读论文、查资料花的时间都能计入。使用 Mirror 无需 GitHub 账号，也不用注册。建议设置本机密码，保护个人记录。
+Mirror用类似 GitHub 贡献图的彩色格子记录每天的工作投入。随着得分升高，格子从橙黄变成绿色、蓝色。你可以按计划完成情况手动打分，也可以让 Mirror 根据窗口标题¹ 统计工时、自动计分。两种方式可以同时使用。
 
-**格子的颜色怎么算？** 颜色取决于当天的总分。以每天工作 6 小时为目标，按比例计分，工作 4 小时 30 分钟可得 **0.75 分**。算上任务奖励，每天最多可得 1.5 分。
+自动计分时，达到每日理想工作时间得 1 分，每天最高 1.5 分。可以为每小时预留休息时间，实际工时仍按原样记录。左键点格子可手动加分。也可以为想培养或戒掉的习惯额外加减分。首页下方的图表可以查看不同阶段的平均分，和过去的自己比较。
 
-你可以完全手动打分，也可以让 Mirror 根据后台记录的工时自动计分。开启自动计分后仍可手动加分。专注期间不能手动改分。
-
-图表可切换显示日得分、周均分、月均分和年均分。「本周效率排行」比较的是自己本周和以往各周的表现。
+<sub>¹ 在 ChatGPT 等部分应用中，Mirror 可通过系统辅助功能识别项目名、对话名和内置网页标题。识别范围取决于应用布局和系统权限，可在 Look At Me 时间线核对。</sub>
 
 <p align="center">
-  <a href="../images/zh-CN/home.jpg"><img src="../images/zh-CN/home.jpg" width="1080" alt="示意图 · Mirror 首页"></a><br>
-  <sub>示意图 · Mirror 首页</sub>
+  <a href="../images/zh-CN/home.webp"><img src="../images/zh-CN/home.webp" width="1080" alt="Mirror 首页"></a><br>
+  <sub>此处为使用示意图</sub>
+</p>
+
+## 任务清单与心得笔记
+
+单日和定期任务都显示在首页右侧。计次任务在数字前加 `#`，例如「喝水#8杯」。右键点日历格子，打开当天的心得笔记，写日记、插入图片、设置假日或调整得分。
+
+<p align="center">
+  <a href="../images/zh-CN/notes.webp"><img src="../images/zh-CN/notes.webp" width="300" alt="示意图 · 心得笔记与当日任务"></a><br>
+  <sub>示意图 · 心得笔记与当日任务</sub>
+</p>
+
+**日记合辑** · 点击年份切换按钮旁的书本图标 <img src="../images/zh-CN/journal-icon.svg" width="18" height="18" alt="日记">，按日期浏览日记和图片。如果所选日期没有日记，会跳到离它最近的一篇。
+
+<p align="center">
+  <a href="../images/zh-CN/journal.webp"><img src="../images/zh-CN/journal.webp" width="300" alt="示意图 · 日记合辑"></a><br>
+  <sub>示意图 · 日记合辑</sub>
 </p>
 
 ## 专注预约
 
-先用应用名或窗口标题中的关键词设置放行规则，再选择开始时间和时长。专注可以只预约一次，也可以每周重复。选择「工作时间」计时后，只有在放行的窗口中保持活跃，计时才会继续。
+和 Cold Turkey 类似，专注预约让你趁头脑清醒时，先定好之后能用哪些应用和页面。 **先设置常用的专注规则。** 专注采用放行制。用窗口标题中的关键词放行需要的页面，再用排除词限制其中的部分页面。填应用名可能放行整个应用。内置的「早睡约定」是限制最严格的规则。
 
-| 示意图 · 放行关键词 | 示意图 · 专注预约 |
-| :---: | :---: |
-| [![示意图 · 放行关键词](../images/zh-CN/rules.jpg)](../images/zh-CN/rules.jpg) | [![示意图 · 专注预约](../images/zh-CN/focus.jpg)](../images/zh-CN/focus.jpg) |
+**预约前建议先试用。** 未放行的窗口可能被最小化。试用可随时停止，不消耗护身符，Mirror 本身不受限制。
 
-> **建议先试用 5 分钟。** 未放行的窗口可能被最小化，浏览器也可能切换到新标签页。试用可随时结束。
+可以单次或定期预约。按「工作时间」计时，只累计在放行窗口内活跃的时间。「亮屏时间」只计亮屏且未锁定的时间。「自然时间」到点结束，关机也不顺延。
 
-Mirror 每月赠送 3 个护身符。取消预约用 **1 个**，提前结束专注用 **2 个**。「紧急退出」用 1 个，最多暂停 1 小时，每 24 小时限一次。
+**创建预约时决定是否允许用护身符退出或撤销，保存后不能更改。** 若允许，取消预约用 1 个，提前结束用 2 个。紧急退出用 1 个，每 24 小时最多 1 次，最多暂停 1 小时。设置退出冷静期后，以上操作均在等待结束后生效，期间仍受限制。
+
+护身符无需购买。每月赠送 3 个，当月有效。每 4 枚勋章可兑换 1 个，兑换所得可跨月保留。
+
+<p align="center">
+  <a href="../images/zh-CN/rules.webp"><img src="../images/zh-CN/rules.webp" width="380" alt="示意图 · 放行关键词"></a>
+  <a href="../images/zh-CN/focus.webp"><img src="../images/zh-CN/focus.webp" width="380" alt="示意图 · 专注预约"></a><br>
+  <sub>示意图 · 放行关键词 / 专注预约</sub>
+</p>
 
 关闭窗口或重启电脑不会取消专注。专注结束前不能切换记录模式、卸载 Mirror 或清空数据。
 
 ## Look At Me 后台与视频回放
 
-在「只记录标题」或「截屏模式」下，点击首页的记录状态即可打开 **Look At Me**。完全手动打分模式下没有后台。专注期间无法打开后台。
-
-**概览** · 利用率是工作时长占统计时长的比例。「离开」不计入统计。「未知」和「鼠键未动」在你更改分类前按休闲计算。
+在「只记录标题」或「截屏模式」下，点击首页记录状态即可打开 **Look At Me**。完全手动打分模式下没有后台，专注期间也无法打开。
 
 <p align="center">
-  <a href="../images/zh-CN/overview.jpg"><img src="../images/zh-CN/overview.jpg" width="1080" alt="示意图 · 统计时长 7 小时 30 分钟，其中工作 4 小时 30 分钟，利用率为 60%"></a><br>
-  <sub>示意图 · 统计时长 7 小时 30 分钟，其中工作 4 小时 30 分钟，利用率为 60%</sub>
+  <a href="../images/zh-CN/overview.webp"><img src="../images/zh-CN/overview.webp" width="1080" alt="概览"></a>
 </p>
 
-**时间线** · 按应用名或窗口标题搜索记录，手动修正工作或休闲分类。
+**时间线** · 按应用名或窗口标题搜索记录，手动修正工作或休闲分类。小分类器可从符合条件的标注中学习，特例和鼠键未动记录不参与学习。工作和休闲关键词只匹配界面标题，不必为每条记录设置规则。
 
 <p align="center">
-  <a href="../images/zh-CN/timeline.jpg"><img src="../images/zh-CN/timeline.jpg" width="1080" alt="示意图 · 时间线节选与分类"></a><br>
+  <a href="../images/zh-CN/timeline.webp"><img src="../images/zh-CN/timeline.webp" width="1080" alt="示意图 · 时间线节选与分类"></a><br>
   <sub>示意图 · 时间线节选与分类</sub>
 </p>
 
-**视频回放** · 点击时间线上方播放图标旁的日期，选择有截图的一天即可回放。
+**视频回放** · 点击时间线上方播放图标旁的日期，选择有截图的一天即可回放。截图可设置保留天数，也可把连续截图压缩为视频，节省空间。新安装默认关闭视频归档。可在 Look At Me 的「设置 → 保留与归档」单独开启。
 
 <p align="center">
-  <a href="../images/zh-CN/replay.gif"><img src="../images/zh-CN/replay.gif" width="690" alt="示意图 · 视频回放"></a><br>
+  <a href="../images/zh-CN/replay.webp"><img src="../images/zh-CN/replay.webp" width="690" alt="示意图 · 视频回放"></a><br>
   <sub>示意图 · 视频回放</sub>
-</p>
-
-新安装默认关闭视频归档。可在 Look At Me 的「设置 → 保留与归档」单独开启。
-
-## 任务清单与心得笔记
-
-**任务清单** · 添加一次性待办，或为定期任务选择起止日期和每周执行日。在任务名里用半角阿拉伯数字写上次数（2～24），每完成一次就能勾选一个小方格。任务名中有多组数字时不会生成方格。
-
-**心得笔记** · 右键点击日历格子，可查看当天的任务、管理定期任务、设置假日或调整得分。在日记区写下心得，也可以插入或粘贴图片。完成后点击「保存笔记」。
-
-<p align="center">
-  <a href="../images/zh-CN/notes.jpg"><img src="../images/zh-CN/notes.jpg" width="760" alt="示意图 · 心得笔记与当日任务"></a><br>
-  <sub>示意图 · 心得笔记与当日任务</sub>
-</p>
-
-**日记合辑** · 点击年份切换按钮旁的书本图标，按日期浏览日记和图片。如果所选日期没有日记，会跳到离它最近的一篇。
-
-<p align="center">
-  <a href="../images/zh-CN/journal.jpg"><img src="../images/zh-CN/journal.jpg" width="460" alt="示意图 · 日记合辑"></a><br>
-  <sub>示意图 · 日记合辑</sub>
 </p>
 
 ## 安装与隐私
 
-在 [GitHub](https://github.com/hejibin20/look_at_me-releases/releases/latest) 的 **Assets** 中，按文件名末尾选择安装包。首次启动时选择记录模式。
+在 [GitHub](https://github.com/hejibin20/look_at_me-releases/releases/latest) 的 **Assets** 或 [Gitee](https://gitee.com/hejibin20/look_at_me-releases/releases) 的最新正式版中，按文件名末尾选择安装包。首次启动时选择记录模式。
 
 - **Windows x64** · `x64-setup.exe`
 - **Ubuntu amd64** · `linux-amd64.deb` · Ubuntu 24.04+ · glibc ≥ 2.39
 
-**截屏模式** · 自动统计工时，记录窗口标题并保存截图，支持回放。聊天内容和通知也可能出现在截图中。
+* **截屏模式** · 自动统计工时，记录窗口标题并保存截图，支持回放。聊天内容和通知也可能出现在截图中。
+* **只记录标题** · 记录应用名和界面标题，自动统计工时，不截屏。
+* **完全手动打分** · 自行打分，不记录工时、窗口标题或截图。
 
-**只记录标题** · 根据应用名和窗口标题统计工时，不截屏。
+默认持续记录。可在「设置 → 计分 → 记录期限」指定起止日期。截止日当天仍记录，之后自动停止，历史保留。普通专注、预约和每日自动专注须在记录期内完成。早睡约定和主动屏蔽不受影响。
 
-**完全手动打分** · 自行打分，不记录工时、窗口标题或截图。
-
-要停止自动记录，点首页记录状态旁的齿轮，选择「完全手动打分」。在 Ubuntu Wayland 下截屏，还需在系统弹窗中授权共享屏幕。
+要停止自动记录，点首页记录状态旁的齿轮，选择「完全手动打分」。Ubuntu Wayland 截屏需要系统授权，若反复提示，可改用「只记录标题」。
 
 ### 隐私与后台运行
 
-- **托盘图标** · Mirror 在后台运行时，系统托盘会始终显示应用图标。使用自动记录模式时，关闭主窗口后仍会继续记录。
-- **本机存储** · 日历、日记、窗口标题、截图和归档视频均保存在本机。
-- **更新设置** · 在「设置 → 应用更新」中取消勾选「自动检查并下载更新」，即可关闭自动检查和下载。之后仍可手动检查更新。
+- **托盘图标** · 自动记录时，托盘会显示 Mirror 图标。关闭主窗口后记录继续，图标不可用时暂停采集标题和截图。
+- **本机存储** · 日历、日记、标题、截图和视频保存在本机。换电脑时可导出备份，再到新电脑导入。后台记录、截图和视频需另存为监测 ZIP。
+- **隐私与网络** · 更新和校时请求不含工作记录。可在「设置 → 应用更新」关闭自动检查和下载，也可在「隐私与网络」查看联网记录或启用离线模式。离线时，部分计分结算和新建专注可能需等待校时。
+- **意见反馈** · 只有点击「发送」才会经 FormSubmit 转发填写的文字。该服务可见 IP 地址，保留提交记录 30 天。
 
 ## 开发初衷
 
-GitHub 贡献图给了我最初的启发。我也想用彩色格子记录自己每天的工作状态。格子日历是 Mirror 的第一个功能。过去两年，我在日常工作中不断测试和改进它。
+GitHub 贡献图给了我最初的灵感。格子日历是 Mirror 最早的功能。《掌控习惯》（Atomic Habits）、《上瘾》、《习惯的力量》、多邻国（Duolingo）的连续学习记录、Cold Turkey 和我买过的一把定时锁也给了我启发。
 
-我喜欢读《掌控习惯》（Atomic Habits）、《上瘾》和《习惯的力量》等书。这些书和多邻国（Duolingo）的连续学习记录也给了我设计灵感。
+无论社交平台和应用是否刻意设计让人上瘾的机制，上网时都很容易分心。从网络中抽离，是我向往却难以实现的生活方式。我希望 Mirror 能帮助我们做自己想做、计划做的事情。
 
-无论社交平台是否刻意让人上瘾，上网时都很容易分心，甚至停不下来。把一个网站加入黑名单，往往只是换个网站继续看。
+## 适合以下用户使用
 
-用过 Cold Turkey 等工具后，我在 Mirror 里把专注预约和白名单结合起来。趁头脑清醒时定好专注时段，只放行需要的窗口。预约一旦确认，就不能随意取消。
-
-我认为，即使有了 AI，花时间弄懂一个问题依然值得。我们不必事事深究，但要真正理解 AI 给出的答案，也得静下心来读。
+1. 正在准备考试的人，比如考研、考公、中考、高考等。
+2. 喜欢设定计划的人。
+3. 需要远离网络或者游戏的人。
+4. 追求一种新的生活方式的人。
 
 ## 联系与反馈
 
 [hejibin20@mails.ucas.ac.cn](mailto:hejibin20@mails.ucas.ac.cn) · [反馈问题](https://github.com/hejibin20/look_at_me-releases/issues/new)
 
-反馈问题时，请注明 Mirror 版本、操作系统和复现步骤。发送截图或日志前，请先隐去个人信息。
+欢迎在「设置 → 意见反馈」留言。遇到问题时，若能附上 Mirror 版本、操作系统和复现步骤，会很有帮助。分享截图或日志前，请隐去个人信息。
 
 [版权与使用许可](../README.md#版权与使用许可--copyright-and-use)
