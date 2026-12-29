@@ -1,3 +1,5 @@
+> 다운로드, 문제 신고, 커뮤니티 토론은 [Effidots](https://github.com/hejibin20/Effidots)로 이전했습니다. 이 저장소에서는 이전 버전 사용자에게 계속 업데이트를 제공합니다.
+
 <p align="center">
   <a href="../../">English</a> · <a href="../简体中文/">简体中文</a> · <a href="../繁體中文/">繁體中文</a> · <a href="../日本語/">日本語</a> · <strong>한국어</strong> · <a href="../Español/">Español</a> · <a href="../Français/">Français</a> · <a href="../Português/">Português (Brasil)</a>
 </p>
@@ -11,7 +13,7 @@
 
 <p align="center">
   <a href="https://github.com/hejibin20/Effidots/releases/latest"><img src="../../images/GitHub.svg" alt="다운로드 · GitHub" width="122"></a>&nbsp;&nbsp;<a href="https://gitee.com/hejibin20/look_at_me-releases/releases"><img src="../../images/Gitee.svg" alt="다운로드 · Gitee" width="122"></a><br>
-  <sub>Windows x64 · Ubuntu 22.04+ amd64 · <a href="https://hejibin20.github.io/Effidots/ko-KR/">Effidots 공식 사이트</a> · <a href="https://github.com/hejibin20/look_at_me-releases/discussions">커뮤니티</a><br>가입 불필요 · 기록은 기기에 저장 · 세 가지 기록 모드 중 선택 가능</sub>
+  <sub>Windows x64 · Ubuntu 22.04+ amd64 · <a href="https://hejibin20.github.io/Effidots/ko-KR/">Effidots 공식 사이트</a> · <a href="https://github.com/hejibin20/Effidots/discussions">커뮤니티</a><br>가입 불필요 · 기록은 기기에 저장 · 세 가지 기록 모드 중 선택 가능</sub>
 </p>
 
 <p align="center">
@@ -132,7 +134,7 @@ Cold Turkey처럼 차분하게 판단할 수 있을 때 나중에 사용할 앱�
 
 ## 문의 및 의견 보내기
 
-[hejibin20@mails.ucas.ac.cn](mailto:hejibin20@mails.ucas.ac.cn) · [문제 신고](https://github.com/hejibin20/look_at_me-releases/issues/new) · [커뮤니티](https://github.com/hejibin20/look_at_me-releases/discussions)
+[hejibin20@mails.ucas.ac.cn](mailto:hejibin20@mails.ucas.ac.cn) · [문제 신고](https://github.com/hejibin20/Effidots/issues/new) · [커뮤니티](https://github.com/hejibin20/Effidots/discussions)
 
 ‘설정 → 의견 보내기’에서 의견을 보내 주세요. 문제를 알려 주실 때 Effidots 버전, 운영체제, 재현 방법을 적어 주시면 도움이 됩니다. 스크린샷이나 로그를 공유하기 전에 개인 정보를 가려 주세요.
 

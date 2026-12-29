@@ -81,7 +81,7 @@ async function resolveRelease() {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(),6000);
   try {
-    const repo = 'hejibin20/look_at_me-releases';
+    const repo = 'hejibin20/Effidots';
     const response = await fetch('https://api.github.com/repos/' + repo + '/releases/latest', {
       credentials:'omit',referrerPolicy:'no-referrer',signal:controller.signal
     });

@@ -1,3 +1,5 @@
+> 下載、問題回報和社群討論已移至 [Effidots](https://github.com/hejibin20/Effidots)。此儲存庫仍為舊版應用程式提供更新。
+
 <p align="center">
   <a href="../../">English</a> · <a href="../简体中文/">简体中文</a> · <strong>繁體中文</strong> · <a href="../日本語/">日本語</a> · <a href="../한국어/">한국어</a> · <a href="../Español/">Español</a> · <a href="../Français/">Français</a> · <a href="../Português/">Português (Brasil)</a>
 </p>
@@ -11,7 +13,7 @@
 
 <p align="center">
   <a href="https://github.com/hejibin20/Effidots/releases/latest"><img src="../../images/GitHub.svg" alt="下載 · GitHub" width="122"></a>&nbsp;&nbsp;<a href="https://gitee.com/hejibin20/look_at_me-releases/releases"><img src="../../images/Gitee.svg" alt="下載 · Gitee" width="122"></a><br>
-  <sub>Windows x64 · Ubuntu 22.04+ amd64 · <a href="https://hejibin20.github.io/Effidots/zh-TW/">Effidots 官網</a> · <a href="https://github.com/hejibin20/look_at_me-releases/discussions">社群討論</a><br>免註冊 · 記錄保存在本機 · 三種記錄模式可選</sub>
+  <sub>Windows x64 · Ubuntu 22.04+ amd64 · <a href="https://hejibin20.github.io/Effidots/zh-TW/">Effidots 官網</a> · <a href="https://github.com/hejibin20/Effidots/discussions">社群討論</a><br>免註冊 · 記錄保存在本機 · 三種記錄模式可選</sub>
 </p>
 
 <p align="center">
@@ -132,7 +134,7 @@ GitHub 貢獻圖給了我最初的靈感。方格日曆是 Effidots 最早的功
 
 ## 聯絡與回饋
 
-[hejibin20@mails.ucas.ac.cn](mailto:hejibin20@mails.ucas.ac.cn) · [回報問題](https://github.com/hejibin20/look_at_me-releases/issues/new) · [社群討論](https://github.com/hejibin20/look_at_me-releases/discussions)
+[hejibin20@mails.ucas.ac.cn](mailto:hejibin20@mails.ucas.ac.cn) · [回報問題](https://github.com/hejibin20/Effidots/issues/new) · [社群討論](https://github.com/hejibin20/Effidots/discussions)
 
 歡迎到「設定 → 意見回饋」留言。遇到問題時，若能附上 Effidots 版本、作業系統和重現步驟，會很有幫助。分享截圖或記錄檔前，請隱去個人資訊。
 

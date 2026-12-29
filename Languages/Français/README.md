@@ -1,3 +1,5 @@
+> Les téléchargements, les signalements de bugs et les discussions sont désormais sur [Effidots](https://github.com/hejibin20/Effidots). Ce dépôt continue de fournir les mises à jour des anciennes versions.
+
 <p align="center">
   <a href="../../">English</a> · <a href="../简体中文/">简体中文</a> · <a href="../繁體中文/">繁體中文</a> · <a href="../日本語/">日本語</a> · <a href="../한국어/">한국어</a> · <a href="../Español/">Español</a> · <strong>Français</strong> · <a href="../Português/">Português (Brasil)</a>
 </p>
@@ -11,7 +13,7 @@
 
 <p align="center">
   <a href="https://github.com/hejibin20/Effidots/releases/latest"><img src="../../images/GitHub.svg" alt="Télécharger · GitHub" width="122"></a>&nbsp;&nbsp;<a href="https://gitee.com/hejibin20/look_at_me-releases/releases"><img src="../../images/Gitee.svg" alt="Télécharger · Gitee" width="122"></a><br>
-  <sub>Windows x64 · Ubuntu 22.04+ amd64 · <a href="https://hejibin20.github.io/Effidots/fr-FR/">Site officiel d’Effidots</a> · <a href="https://github.com/hejibin20/look_at_me-releases/discussions">Communauté</a><br>Sans inscription · Données sur votre appareil · Trois modes d’enregistrement</sub>
+  <sub>Windows x64 · Ubuntu 22.04+ amd64 · <a href="https://hejibin20.github.io/Effidots/fr-FR/">Site officiel d’Effidots</a> · <a href="https://github.com/hejibin20/Effidots/discussions">Communauté</a><br>Sans inscription · Données sur votre appareil · Trois modes d’enregistrement</sub>
 </p>
 
 <p align="center">
@@ -132,7 +134,7 @@ Il est facile de se laisser distraire en ligne, que les réseaux sociaux et les 
 
 ## Contact et commentaires
 
-[hejibin20@mails.ucas.ac.cn](mailto:hejibin20@mails.ucas.ac.cn) · [Signaler un problème](https://github.com/hejibin20/look_at_me-releases/issues/new) · [Communauté](https://github.com/hejibin20/look_at_me-releases/discussions)
+[hejibin20@mails.ucas.ac.cn](mailto:hejibin20@mails.ucas.ac.cn) · [Signaler un problème](https://github.com/hejibin20/Effidots/issues/new) · [Communauté](https://github.com/hejibin20/Effidots/discussions)
 
 Écrivez-moi dans **Réglages → Votre avis**. En cas de problème, précisez si possible la version d’Effidots, votre système et les étapes pour le reproduire. Masquez les données personnelles avant de partager des captures ou des journaux.
 

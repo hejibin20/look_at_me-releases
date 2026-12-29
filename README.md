@@ -1,3 +1,5 @@
+> Downloads, issues and discussions have moved to [Effidots](https://github.com/hejibin20/Effidots). This repository still provides updates for older versions.
+
 <p align="center">
   <strong>English</strong> · <a href="Languages/简体中文/">简体中文</a> · <a href="Languages/繁體中文/">繁體中文</a> · <a href="Languages/日本語/">日本語</a> · <a href="Languages/한국어/">한국어</a> · <a href="Languages/Español/">Español</a> · <a href="Languages/Français/">Français</a> · <a href="Languages/Português/">Português (Brasil)</a>
 </p>
@@ -11,7 +13,7 @@
 
 <p align="center">
   <a href="https://github.com/hejibin20/Effidots/releases/latest"><img src="images/GitHub.svg" alt="Download · GitHub" width="122"></a>&nbsp;&nbsp;<a href="https://gitee.com/hejibin20/look_at_me-releases/releases"><img src="images/Gitee.svg" alt="Download · Gitee" width="122"></a><br>
-  <sub>Windows x64 · Ubuntu 22.04+ amd64 · <a href="https://hejibin20.github.io/Effidots/">Effidots website</a> · <a href="https://github.com/hejibin20/look_at_me-releases/discussions">Discussions</a><br>No sign-up · Records stay on your device · Three recording modes</sub>
+  <sub>Windows x64 · Ubuntu 22.04+ amd64 · <a href="https://hejibin20.github.io/Effidots/">Effidots website</a> · <a href="https://github.com/hejibin20/Effidots/discussions">Discussions</a><br>No sign-up · Records stay on your device · Three recording modes</sub>
 </p>
 
 <p align="center">
@@ -132,7 +134,7 @@ It’s easy to get distracted online, whether or not social platforms and apps a
 
 ## Contact and feedback
 
-[hejibin20@mails.ucas.ac.cn](mailto:hejibin20@mails.ucas.ac.cn) · [Report an issue](https://github.com/hejibin20/look_at_me-releases/issues/new) · [Discussions](https://github.com/hejibin20/look_at_me-releases/discussions)
+[hejibin20@mails.ucas.ac.cn](mailto:hejibin20@mails.ucas.ac.cn) · [Report an issue](https://github.com/hejibin20/Effidots/issues/new) · [Discussions](https://github.com/hejibin20/Effidots/discussions)
 
 You can send feedback from **Settings → Feedback**. For bugs, your Effidots version, operating system and steps to reproduce the problem help. Remove personal information before sharing screenshots or logs.
 
