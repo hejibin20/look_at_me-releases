@@ -90,13 +90,17 @@ async function resolveRelease() {
     if (!/^v\d+\.\d+\.\d+$/.test(release.tag_name) || release.draft || release.prerelease) return;
     const tag = release.tag_name;
     const n = tag.slice(1);
-    const files = {windows:'Mirror_'+n+'_x64-setup.exe',ubuntu:'Mirror-'+n+'-linux-amd64.deb'};
-    for (const [os, file] of Object.entries(files)) {
+    const suffixes = {windows:'_'+n+'_x64-setup.exe',ubuntu:'-'+n+'-linux-amd64.deb'};
+    for (const [os, suffix] of Object.entries(suffixes)) {
       const installer = downloads.querySelector('[data-os='+os+']');
       if (!installer) continue;
-      const link = 'https://github.com/' + repo + '/releases/download/' + tag + '/' + file;
-      if (release.assets.some(a => a.name === file && a.browser_download_url === link && a.state === 'uploaded' && a.size > 0)) {
-        installer.href = link;
+      for (const brand of ['Effidots', 'Mirror']) {
+        const file = brand + suffix;
+        const link = 'https://github.com/' + repo + '/releases/download/' + tag + '/' + file;
+        if (release.assets.some(a => a.name === file && a.browser_download_url === link && a.state === 'uploaded' && a.size > 0)) {
+          installer.href = link;
+          break;
+        }
       }
     }
     document.getElementById('version').textContent = tag;

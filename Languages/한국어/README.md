@@ -2,34 +2,34 @@
   <a href="../../">English</a> · <a href="../简体中文/">简体中文</a> · <a href="../繁體中文/">繁體中文</a> · <a href="../日本語/">日本語</a> · <strong>한국어</strong> · <a href="../Español/">Español</a> · <a href="../Français/">Français</a> · <a href="../Português/">Português (Brasil)</a>
 </p>
 
-<h1 align="center">Mirror</h1>
-
+<h1 align="center">Effidots</h1>
+<p align="center"><sub>이전 이름 Mirror</sub></p>
 <p align="center">
-  <strong>Mirror는 화면 사용 시간과 매일의 작업량을 기록하고 인터넷 사용에 제한을 두어 꾸준한 습관을 기르는 개인용 앱입니다. 공부나 시험 준비, 연구에 집중할 수 있도록 돕습니다.</strong><br>
-  달력의 각 칸은 그날의 점수를 색으로 보여 줍니다. 데이터와 메모를 바탕으로 자신의 작업 패턴을 돌아볼 수 있습니다.
+  <strong>Effidots는 화면 사용 시간과 매일의 작업량을 기록하고 인터넷 사용에 제한을 두어 꾸준한 습관을 기르는 개인용 앱입니다. 공부나 시험 준비, 연구에 집중할 수 있도록 돕습니다.</strong><br>
+  칸의 색은 그날의 점수를 나타냅니다. 날짜를 마우스 오른쪽 버튼으로 클릭해 사진과 함께 일기를 쓰거나 내일 할 일을 정할 수 있습니다. 집중 모드를 예약할 때 허용한 창에서 작업한 시간만 집계하도록 설정할 수 있습니다.
 </p>
 
 <p align="center">
-  <a href="https://github.com/hejibin20/look_at_me-releases/releases/latest"><img src="../../images/GitHub.svg" alt="다운로드 · GitHub" width="122"></a>&nbsp;&nbsp;<a href="https://gitee.com/hejibin20/look_at_me-releases/releases"><img src="../../images/Gitee.svg" alt="다운로드 · Gitee" width="122"></a><br>
-  <sub>Windows x64 · Ubuntu amd64 · <a href="https://hejibin20.github.io/look_at_me-releases/ko-KR/">Mirror 공식 사이트</a> · <a href="https://github.com/hejibin20/look_at_me-releases/discussions">커뮤니티</a><br>가입 불필요 · 기록은 기기에 저장 · 세 가지 기록 모드 중 선택 가능</sub>
+  <a href="https://github.com/hejibin20/Effidots/releases/latest"><img src="../../images/GitHub.svg" alt="다운로드 · GitHub" width="122"></a>&nbsp;&nbsp;<a href="https://gitee.com/hejibin20/look_at_me-releases/releases"><img src="../../images/Gitee.svg" alt="다운로드 · Gitee" width="122"></a><br>
+  <sub>Windows x64 · Ubuntu 22.04+ amd64 · <a href="https://hejibin20.github.io/Effidots/ko-KR/">Effidots 공식 사이트</a> · <a href="https://github.com/hejibin20/look_at_me-releases/discussions">커뮤니티</a><br>가입 불필요 · 기록은 기기에 저장 · 세 가지 기록 모드 중 선택 가능</sub>
 </p>
 
 <p align="center">
   <a href="../../images/ko-KR/annual-report.png"><img src="../../images/ko-KR/annual-report.png" width="500" alt="2025년 연간 활동 보고서. 점수를 얻은 날은 272일, 최장 연속 기록은 62일입니다."></a><br>
-  <sub>Mirror에서 직접 내보낸 연간 작업 보고서 예시입니다. 작업 시간에 따른 점수는 개인 설정에 따라 달라집니다.</sub>
+  <sub>Effidots에서 직접 내보낸 연간 작업 보고서 예시입니다. 작업 시간에 따른 점수는 개인 설정에 따라 달라집니다.</sub>
 </p>
 
 <p align="center">
-  <a href="#작업-달력">작업 달력</a> &nbsp;·&nbsp; <a href="#할-일-목록과-하루-메모">할 일과 메모</a> &nbsp;·&nbsp; <a href="#집중-예약">집중 예약</a> &nbsp;·&nbsp; <a href="#look-at-me와-동영상-다시-보기">기록과 다시 보기</a> &nbsp;·&nbsp; <a href="#설치-및-개인정보-보호">설치</a> &nbsp;·&nbsp; <a href="#개발-동기">개발 동기</a> &nbsp;·&nbsp; <a href="#이런-분께-추천합니다">추천 대상</a> &nbsp;·&nbsp; <a href="#문의-및-의견-보내기">문의 및 의견</a>
+  <a href="#작업-달력">작업 달력</a> &nbsp;·&nbsp; <a href="#할-일-목록과-하루-메모">할 일과 메모</a> &nbsp;·&nbsp; <a href="#집중-예약">집중 예약</a> &nbsp;·&nbsp; <a href="#effidots-timeline와-동영상-다시-보기">기록과 다시 보기</a> &nbsp;·&nbsp; <a href="#설치-및-개인정보-보호">설치</a> &nbsp;·&nbsp; <a href="#개발-동기">개발 동기</a> &nbsp;·&nbsp; <a href="#이런-분께-추천합니다">추천 대상</a> &nbsp;·&nbsp; <a href="#문의-및-의견-보내기">문의 및 의견</a>
 </p>
 
 ## 작업 달력
 
-Mirror는 GitHub 기여도 그래프처럼 매일 일에 들인 노력을 색깔이 있는 칸으로 기록합니다. 점수가 높아질수록 칸의 색이 주황색과 노란색에서 초록색과 파란색으로 바뀝니다. 계획을 실천한 정도에 따라 직접 점수를 매기거나 창 제목¹으로 집계한 작업 시간에 따라 자동으로 점수를 매길 수 있습니다. 두 방식을 함께 쓸 수도 있습니다.
+Effidots는 GitHub 기여도 그래프처럼 매일 일에 들인 노력을 색깔이 있는 칸으로 기록합니다. 점수가 높아질수록 칸의 색이 주황색과 노란색에서 초록색과 파란색으로 바뀝니다. 계획을 실천한 정도에 따라 직접 점수를 매기거나 창 제목¹으로 집계한 작업 시간에 따라 자동으로 점수를 매길 수 있습니다. 두 방식을 함께 쓸 수도 있습니다.
 
 자동 채점에서는 하루 목표 작업 시간을 채우면 1점, 하루 최대 1.5점을 받습니다. 매시간 쉴 시간을 미리 정해도 실제 작업 시간은 그대로 기록됩니다. 칸을 마우스 왼쪽 버튼으로 클릭하면 점수가 올라갑니다. 들이고 싶은 습관이나 고치고 싶은 습관에 따라 별도로 점수를 더하거나 뺄 수도 있습니다. 홈 화면 아래의 그래프에서 기간별 평균 점수를 과거의 자신과 비교할 수 있습니다.
 
-<sub>¹ ChatGPT 등 일부 앱에서는 시스템의 접근성 기능을 통해 프로젝트 이름, 대화 제목, 내장 브라우저의 페이지 제목도 읽을 수 있습니다. 앱의 화면 구성과 시스템 권한에 따라 인식 범위가 달라집니다. Look At Me 타임라인에서 확인할 수 있습니다.</sub>
+<sub>¹ ChatGPT 등 일부 앱에서는 시스템의 접근성 기능을 통해 프로젝트 이름, 대화 제목, 내장 브라우저의 페이지 제목도 읽을 수 있습니다. 앱의 화면 구성과 시스템 권한에 따라 인식 범위가 달라집니다. Effidots Timeline 타임라인에서 확인할 수 있습니다.</sub>
 
 <p align="center">
   <a href="../../images/ko-KR/home.webp"><img src="../../images/ko-KR/home.webp" width="1080" alt="홈 화면"></a><br>
@@ -56,7 +56,7 @@ Mirror는 GitHub 기여도 그래프처럼 매일 일에 들인 노력을 색깔
 
 Cold Turkey처럼 차분하게 판단할 수 있을 때 나중에 사용할 앱과 페이지를 미리 정해 둡니다. **먼저 자주 쓸 집중 규칙을 설정하세요.** 집중 모드는 허용 목록을 기준으로 작동합니다. 필요한 창의 제목에서 허용 키워드를 고르고, 그중 차단할 페이지가 있으면 제외 키워드를 추가하세요. 앱 이름을 넣으면 앱 전체가 허용될 수 있습니다. 기본 제공 규칙 중 ‘일찍 자기 약속’의 제한이 가장 엄격합니다.
 
-**예약 전에 규칙을 시험해 보세요.** 허용하지 않은 창은 최소화될 수 있습니다. 시험 사용은 언제든 부적 없이 중지할 수 있으며 Mirror 자체는 제한되지 않습니다.
+**예약 전에 규칙을 시험해 보세요.** 허용하지 않은 창은 최소화될 수 있습니다. 시험 사용은 언제든 부적 없이 중지할 수 있으며 Effidots 자체는 제한되지 않습니다.
 
 한 번만 예약하거나 반복해서 예약할 수 있습니다. ‘작업 시간’은 허용한 창에서 활동하는 동안만, ‘화면 켜짐 시간’은 화면이 켜져 있고 잠겨 있지 않은 동안만 셉니다. ‘경과 시간’은 컴퓨터를 꺼도 예정된 시각에 끝납니다.
 
@@ -70,14 +70,15 @@ Cold Turkey처럼 차분하게 판단할 수 있을 때 나중에 사용할 앱�
   <sub>예시 화면 · 허용 키워드 / 집중 예약</sub>
 </p>
 
-창을 닫거나 컴퓨터를 다시 시작해도 집중은 유지됩니다. 집중이 끝날 때까지 기록 모드 변경, Mirror 제거, 데이터 초기화가 제한됩니다.
+창을 닫거나 컴퓨터를 다시 시작해도 집중은 유지됩니다. 집중이 끝날 때까지 기록 모드 변경, Effidots 제거, 데이터 초기화가 제한됩니다.
 
-## Look At Me와 동영상 다시 보기
+## Effidots Timeline와 동영상 다시 보기
 
-‘제목만 기록’이나 ‘화면 캡처’ 모드에서 홈 화면의 기록 상태를 누르면 **Look At Me**가 열립니다. ‘완전 수동 점수’ 모드나 집중 중에는 열 수 없습니다.
+‘제목만 기록’이나 ‘화면 캡처’ 모드에서 홈 화면의 기록 상태를 누르면 **Effidots Timeline**가 열립니다. ‘완전 수동 점수’ 모드나 집중 중에는 열 수 없습니다.
 
 <p align="center">
-  <a href="../../images/ko-KR/overview.webp"><img src="../../images/ko-KR/overview.webp" width="1080" alt="개요"></a>
+  <a href="../../images/ko-KR/overview.webp"><img src="../../images/ko-KR/overview.webp" width="1080" alt="개요"></a><br>
+  <sub>가동률은 전체 집계 시간 중 일한 비율을 보여 줍니다. 달력에서는 하루 목표 작업 시간을 기준으로 점수를 자동으로 계산합니다.</sub>
 </p>
 
 **타임라인**에서 앱 이름이나 창 제목으로 기록을 검색하고 업무와 여가 분류를 수정할 수 있습니다. 분류기는 조건에 맞는 수정 내역을 학습합니다. 예외로 표시한 기록과 마우스나 키보드 입력이 없었던 기록은 제외합니다. 작업과 여가 키워드는 표시된 제목에만 적용합니다. 모든 기록에 규칙을 만들 필요는 없습니다.
@@ -87,7 +88,7 @@ Cold Turkey처럼 차분하게 판단할 수 있을 때 나중에 사용할 앱�
   <sub>예시 화면 · 타임라인 일부</sub>
 </p>
 
-**다시 보기**에는 저장된 화면 캡처가 필요합니다. 타임라인 상단의 재생 아이콘 옆 날짜를 클릭하고 캡처가 있는 날을 선택하세요. 캡처 이미지의 보관 일수를 정하거나 연속으로 캡처한 화면을 동영상으로 압축해 저장 공간을 아낄 수 있습니다. 처음 설치할 때 영상 보관은 꺼져 있습니다. Look At Me의 ‘설정 → 보관 기간 및 아카이브’에서 켤 수 있습니다.
+**다시 보기**에는 저장된 화면 캡처가 필요합니다. 타임라인 상단의 재생 아이콘 옆 날짜를 클릭하고 캡처가 있는 날을 선택하세요. 캡처 이미지의 보관 일수를 정하거나 연속으로 캡처한 화면을 동영상으로 압축해 저장 공간을 아낄 수 있습니다. 처음 설치할 때 영상 보관은 꺼져 있습니다. Effidots Timeline의 ‘설정 → 보관 기간 및 아카이브’에서 켤 수 있습니다.
 
 <p align="center">
   <a href="../../images/ko-KR/replay.webp"><img src="../../images/ko-KR/replay.webp" width="690" alt="예시 화면 · 하루 다시 보기"></a><br>
@@ -96,10 +97,10 @@ Cold Turkey처럼 차분하게 판단할 수 있을 때 나중에 사용할 앱�
 
 ## 설치 및 개인정보 보호
 
-[GitHub](https://github.com/hejibin20/look_at_me-releases/releases/latest)의 **Assets** 또는 [Gitee](https://gitee.com/hejibin20/look_at_me-releases/releases)의 최신 정식 릴리스에서 아래와 같은 이름으로 끝나는 설치 파일을 선택하세요. 처음 실행할 때 기록 방식을 선택합니다.
+[GitHub](https://github.com/hejibin20/Effidots/releases/latest)의 **Assets** 또는 [Gitee](https://gitee.com/hejibin20/look_at_me-releases/releases)의 최신 정식 릴리스에서 아래와 같은 이름으로 끝나는 설치 파일을 선택하세요. 처음 실행할 때 기록 방식을 선택합니다.
 
 - **Windows x64** · `x64-setup.exe`
-- **Ubuntu amd64** · `linux-amd64.deb` · Ubuntu 24.04+ · glibc ≥ 2.39
+- **Ubuntu 22.04+ amd64** · `linux-amd64.deb` · glibc ≥ 2.35
 
 * **화면 캡처** · 작업 시간과 창 제목을 기록하고 다시 볼 수 있도록 화면을 저장합니다. 메시지나 알림도 찍힐 수 있습니다.
 * **제목만 기록** · 앱 이름과 창 제목을 기록하고 작업 시간을 자동으로 집계합니다. 화면은 캡처하지 않습니다.
@@ -118,9 +119,9 @@ Cold Turkey처럼 차분하게 판단할 수 있을 때 나중에 사용할 앱�
 
 ## 개발 동기
 
-처음 아이디어를 얻은 곳은 GitHub 기여도 그래프였습니다. 달력은 Mirror에서 가장 먼저 만든 기능입니다. 『Atomic Habits』, 『Hooked』, 『The Power of Habit』, 듀오링고(Duolingo)의 연속 학습 기록, Cold Turkey와 예전에 산 타이머 자물쇠에서도 영감을 받았습니다.
+처음 아이디어를 얻은 곳은 GitHub 기여도 그래프였습니다. 달력은 Effidots에서 가장 먼저 만든 기능입니다. 『Atomic Habits』, 『Hooked』, 『The Power of Habit』, 듀오링고(Duolingo)의 연속 학습 기록, Cold Turkey와 예전에 산 타이머 자물쇠에서도 영감을 받았습니다.
 
-소셜 미디어와 앱이 의도적으로 중독을 유도하는지와 관계없이, 인터넷을 쓰다 보면 쉽게 한눈을 팔게 됩니다. 인터넷에서 벗어난 삶을 꿈꾸지만 실천하기는 어렵습니다. Mirror가 우리가 하고 싶은 일과 계획한 일을 해내는 데 도움이 되길 바랍니다.
+소셜 미디어와 앱이 의도적으로 중독을 유도하는지와 관계없이, 인터넷을 쓰다 보면 쉽게 한눈을 팔게 됩니다. 인터넷에서 벗어난 삶을 꿈꾸지만 실천하기는 어렵습니다. Effidots가 우리가 하고 싶은 일과 계획한 일을 해내는 데 도움이 되길 바랍니다.
 
 ## 이런 분께 추천합니다
 
@@ -133,6 +134,6 @@ Cold Turkey처럼 차분하게 판단할 수 있을 때 나중에 사용할 앱�
 
 [hejibin20@mails.ucas.ac.cn](mailto:hejibin20@mails.ucas.ac.cn) · [문제 신고](https://github.com/hejibin20/look_at_me-releases/issues/new) · [커뮤니티](https://github.com/hejibin20/look_at_me-releases/discussions)
 
-‘설정 → 의견 보내기’에서 의견을 보내 주세요. 문제를 알려 주실 때 Mirror 버전, 운영체제, 재현 방법을 적어 주시면 도움이 됩니다. 스크린샷이나 로그를 공유하기 전에 개인 정보를 가려 주세요.
+‘설정 → 의견 보내기’에서 의견을 보내 주세요. 문제를 알려 주실 때 Effidots 버전, 운영체제, 재현 방법을 적어 주시면 도움이 됩니다. 스크린샷이나 로그를 공유하기 전에 개인 정보를 가려 주세요.
 
 [저작권 및 이용 조건](../../README.md#版权与使用许可--copyright-and-use)

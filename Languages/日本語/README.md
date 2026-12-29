@@ -2,34 +2,34 @@
   <a href="../../">English</a> · <a href="../简体中文/">简体中文</a> · <a href="../繁體中文/">繁體中文</a> · <strong>日本語</strong> · <a href="../한국어/">한국어</a> · <a href="../Español/">Español</a> · <a href="../Français/">Français</a> · <a href="../Português/">Português (Brasil)</a>
 </p>
 
-<h1 align="center">Mirror</h1>
-
+<h1 align="center">Effidots</h1>
+<p align="center"><sub>旧称 Mirror</sub></p>
 <p align="center">
-  <strong>Mirror は、パソコンの使用時間や毎日の作業を記録し、ネットの使い方に制限を設けて、習慣づくりを支える個人向けアプリです。勉強や試験対策、研究に集中したいときに役立ちます。</strong><br>
-  カレンダーのマスの色が、その日の点数を表します。データとメモをもとに、作業の調子を振り返れます。
+  <strong>Effidots は、パソコンの使用時間や毎日の作業を記録し、ネットの使い方に制限を設けて、習慣づくりを支える個人向けアプリです。勉強や試験対策、研究に集中したいときに役立ちます。</strong><br>
+  マスの色はその日の点数を表します。右クリックで写真付きの日記を書いたり、明日のタスクを登録したりできます。集中モードの予約時には、許可したウィンドウで作業した時間だけを計測することもできます。
 </p>
 
 <p align="center">
-  <a href="https://github.com/hejibin20/look_at_me-releases/releases/latest"><img src="../../images/GitHub.svg" alt="ダウンロード · GitHub" width="122"></a>&nbsp;&nbsp;<a href="https://gitee.com/hejibin20/look_at_me-releases/releases"><img src="../../images/Gitee.svg" alt="ダウンロード · Gitee" width="122"></a><br>
-  <sub>Windows x64 · Ubuntu amd64 · <a href="https://hejibin20.github.io/look_at_me-releases/ja-JP/">Mirror 公式サイト</a> · <a href="https://github.com/hejibin20/look_at_me-releases/discussions">ディスカッション</a><br>登録不要 · 記録は端末内に保存 · 選べる3つの記録モード</sub>
+  <a href="https://github.com/hejibin20/Effidots/releases/latest"><img src="../../images/GitHub.svg" alt="ダウンロード · GitHub" width="122"></a>&nbsp;&nbsp;<a href="https://gitee.com/hejibin20/look_at_me-releases/releases"><img src="../../images/Gitee.svg" alt="ダウンロード · Gitee" width="122"></a><br>
+  <sub>Windows x64 · Ubuntu 22.04+ amd64 · <a href="https://hejibin20.github.io/Effidots/ja-JP/">Effidots 公式サイト</a> · <a href="https://github.com/hejibin20/look_at_me-releases/discussions">ディスカッション</a><br>登録不要 · 記録は端末内に保存 · 選べる3つの記録モード</sub>
 </p>
 
 <p align="center">
   <a href="../../images/ja-JP/annual-report.png"><img src="../../images/ja-JP/annual-report.png" width="500" alt="2025年の年間活動レポート。得点のあった日は272日、最長連続日数は62日。"></a><br>
-  <sub>Mirror から直接書き出した年間作業レポートの例です。作業時間に対する点数は採点設定によって変わります。</sub>
+  <sub>Effidots から直接書き出した年間作業レポートの例です。作業時間に対する点数は採点設定によって変わります。</sub>
 </p>
 
 <p align="center">
-  <a href="#作業カレンダー">作業カレンダー</a> &nbsp;·&nbsp; <a href="#タスク一覧と振り返りメモ">タスクとメモ</a> &nbsp;·&nbsp; <a href="#集中時間の予約">集中の予約</a> &nbsp;·&nbsp; <a href="#look-at-me-と動画の再生">記録と再生</a> &nbsp;·&nbsp; <a href="#インストールとプライバシー">インストール</a> &nbsp;·&nbsp; <a href="#開発のきっかけ">開発のきっかけ</a> &nbsp;·&nbsp; <a href="#こんな方に">こんな方に</a> &nbsp;·&nbsp; <a href="#お問い合わせとフィードバック">お問い合わせ</a>
+  <a href="#作業カレンダー">作業カレンダー</a> &nbsp;·&nbsp; <a href="#タスク一覧と振り返りメモ">タスクとメモ</a> &nbsp;·&nbsp; <a href="#集中時間の予約">集中の予約</a> &nbsp;·&nbsp; <a href="#effidots-timeline-と動画の再生">記録と再生</a> &nbsp;·&nbsp; <a href="#インストールとプライバシー">インストール</a> &nbsp;·&nbsp; <a href="#開発のきっかけ">開発のきっかけ</a> &nbsp;·&nbsp; <a href="#こんな方に">こんな方に</a> &nbsp;·&nbsp; <a href="#お問い合わせとフィードバック">お問い合わせ</a>
 </p>
 
 ## 作業カレンダー
 
-Mirror は GitHub のコントリビューショングラフのように、毎日の仕事への取り組みを色のついたマスで記録します。点数が上がると、マスの色がオレンジや黄色から緑や青に変わります。計画の達成度に応じて自分で点数をつけることも、ウィンドウタイトル¹ から作業時間を集計して自動採点することもできます。併用もできます。
+Effidots は GitHub のコントリビューショングラフのように、毎日の仕事への取り組みを色のついたマスで記録します。点数が上がると、マスの色がオレンジや黄色から緑や青に変わります。計画の達成度に応じて自分で点数をつけることも、ウィンドウタイトル¹ から作業時間を集計して自動採点することもできます。併用もできます。
 
 自動採点では、1 日の理想の作業時間に達すると 1 点、上限は 1 日 1.5 点です。1 時間ごとに休憩時間を見込んでも、実際の作業時間はそのまま記録されます。マスを左クリックすると加点できます。身につけたい習慣ややめたい習慣に応じて、別途加点や減点もできます。ホーム画面下部のグラフで、期間ごとの平均点を過去の自分と比較できます。
 
-<sub>¹ ChatGPT など一部のアプリでは、システムのアクセシビリティ機能を使ってプロジェクト名、会話名、内蔵ブラウザーのページタイトルも読み取れます。読み取れる範囲はアプリの画面構成やシステムの権限によって異なります。Look At Me のタイムラインで確認できます。</sub>
+<sub>¹ ChatGPT など一部のアプリでは、システムのアクセシビリティ機能を使ってプロジェクト名、会話名、内蔵ブラウザーのページタイトルも読み取れます。読み取れる範囲はアプリの画面構成やシステムの権限によって異なります。Effidots Timeline のタイムラインで確認できます。</sub>
 
 <p align="center">
   <a href="../../images/ja-JP/home.webp"><img src="../../images/ja-JP/home.webp" width="1080" alt="ホーム画面"></a><br>
@@ -56,7 +56,7 @@ Mirror は GitHub のコントリビューショングラフのように、毎�
 
 Cold Turkey と同じように、冷静なうちに、後で使えるアプリやページを決めておけます。 **まず、普段使う集中ルールを設定してください。** 集中モードは許可リスト方式です。必要なウィンドウのタイトルから許可キーワードを選び、制限したいページには除外キーワードを追加します。アプリ名を入れると、アプリ全体が許可されることがあります。標準の「早寝の約束」が最も制限の厳しいルールです。
 
-**予約前にルールを試してみてください。** 許可していないウィンドウは最小化されることがあります。試用はいつでもお守りを使わずに終了できます。Mirror 自体は制限されません。
+**予約前にルールを試してみてください。** 許可していないウィンドウは最小化されることがあります。試用はいつでもお守りを使わずに終了できます。Effidots 自体は制限されません。
 
 単発と繰り返しの予約に対応しています。「作業時間」は許可したウィンドウで操作している間だけ、「画面点灯時間」は画面が点灯しロックされていない間だけ計測します。「経過時間」は電源を切っても予定どおりの時刻に終了します。
 
@@ -70,14 +70,15 @@ Cold Turkey と同じように、冷静なうちに、後で使えるアプリ�
   <sub>画面例 · 許可キーワード / 集中時間の予約</sub>
 </p>
 
-ウィンドウを閉じたり、パソコンを再起動したりしても集中は解除されません。終了するまで記録モードの変更、Mirror のアンインストール、データの消去はできません。
+ウィンドウを閉じたり、パソコンを再起動したりしても集中は解除されません。終了するまで記録モードの変更、Effidots のアンインストール、データの消去はできません。
 
-## Look At Me と動画の再生
+## Effidots Timeline と動画の再生
 
-「タイトルのみ」または「スクリーンショット」で、ホーム画面の記録状況をクリックすると **Look At Me** が開きます。「完全手動」や集中モード中は開けません。
+「タイトルのみ」または「スクリーンショット」で、ホーム画面の記録状況をクリックすると **Effidots Timeline** が開きます。「完全手動」や集中モード中は開けません。
 
 <p align="center">
-  <a href="../../images/ja-JP/overview.webp"><img src="../../images/ja-JP/overview.webp" width="1080" alt="概要"></a>
+  <a href="../../images/ja-JP/overview.webp"><img src="../../images/ja-JP/overview.webp" width="1080" alt="概要"></a><br>
+  <sub>稼働率は集計時間に占める作業時間の割合です。カレンダーの自動採点は、1 日の目標作業時間を基準にします。</sub>
 </p>
 
 **タイムライン** ではアプリ名やウィンドウのタイトルで検索し、作業と余暇の分類を修正できます。分類器は条件を満たす修正から学習します。例外やマウス・キーボードの操作がなかった記録は学習の対象外です。作業と余暇のキーワードは表示されたタイトルだけに照合します。すべての記録にルールを作る必要はありません。
@@ -87,7 +88,7 @@ Cold Turkey と同じように、冷静なうちに、後で使えるアプリ�
   <sub>画面例 · タイムラインの一部</sub>
 </p>
 
-**再生** には保存済みのスクリーンショットが必要です。タイムラインの再生アイコンの横にある日付をクリックし、画像のある日を選びます。スクリーンショットの保存日数を設定したり、連続した画像を動画に圧縮したりして、保存容量を節約できます。新規インストールでは動画保存はオフです。Look At Me の「設定 → 保存とアーカイブ」で有効にできます。
+**再生** には保存済みのスクリーンショットが必要です。タイムラインの再生アイコンの横にある日付をクリックし、画像のある日を選びます。スクリーンショットの保存日数を設定したり、連続した画像を動画に圧縮したりして、保存容量を節約できます。新規インストールでは動画保存はオフです。Effidots Timeline の「設定 → 保存とアーカイブ」で有効にできます。
 
 <p align="center">
   <a href="../../images/ja-JP/replay.webp"><img src="../../images/ja-JP/replay.webp" width="690" alt="画面例 · 1 日の再生"></a><br>
@@ -96,10 +97,10 @@ Cold Turkey と同じように、冷静なうちに、後で使えるアプリ�
 
 ## インストールとプライバシー
 
-[GitHub](https://github.com/hejibin20/look_at_me-releases/releases/latest) の **Assets** または [Gitee](https://gitee.com/hejibin20/look_at_me-releases/releases) の最新の正式版から、ファイル名の末尾を確認してインストーラーを選びます。初回起動時に記録モードを選択します。
+[GitHub](https://github.com/hejibin20/Effidots/releases/latest) の **Assets** または [Gitee](https://gitee.com/hejibin20/look_at_me-releases/releases) の最新の正式版から、ファイル名の末尾を確認してインストーラーを選びます。初回起動時に記録モードを選択します。
 
 - **Windows x64** · `x64-setup.exe`
-- **Ubuntu amd64** · `linux-amd64.deb` · Ubuntu 24.04+ · glibc ≥ 2.39
+- **Ubuntu 22.04+ amd64** · `linux-amd64.deb` · glibc ≥ 2.35
 
 * **スクリーンショット** · 作業時間、ウィンドウのタイトル、再生用の画面を記録します。メッセージや通知も写ることがあります。
 * **タイトルのみ** · アプリ名とウィンドウのタイトルを記録し、作業時間を自動集計します。画面は撮影しません。
@@ -118,9 +119,9 @@ Cold Turkey と同じように、冷静なうちに、後で使えるアプリ�
 
 ## 開発のきっかけ
 
-きっかけは GitHub のコントリビューショングラフでした。カレンダーは Mirror で最初に作った機能です。『Atomic Habits』『Hooked』『The Power of Habit』、Duolingo の連続学習日数、Cold Turkey、以前買ったタイマーロックからもヒントを得ました。
+きっかけは GitHub のコントリビューショングラフでした。カレンダーは Effidots で最初に作った機能です。『Atomic Habits』『Hooked』『The Power of Habit』、Duolingo の連続学習日数、Cold Turkey、以前買ったタイマーロックからもヒントを得ました。
 
-SNS やアプリが依存を招くように設計されているかどうかにかかわらず、ネットでは気が散りがちです。ネットから離れた暮らしに憧れていますが、実現は簡単ではありません。やりたいことや計画したことに取り組む助けに Mirror がなればと思います。
+SNS やアプリが依存を招くように設計されているかどうかにかかわらず、ネットでは気が散りがちです。ネットから離れた暮らしに憧れていますが、実現は簡単ではありません。やりたいことや計画したことに取り組む助けに Effidots がなればと思います。
 
 ## こんな方に
 
@@ -133,6 +134,6 @@ SNS やアプリが依存を招くように設計されているかどうかに�
 
 [hejibin20@mails.ucas.ac.cn](mailto:hejibin20@mails.ucas.ac.cn) · [問題を報告](https://github.com/hejibin20/look_at_me-releases/issues/new) · [ディスカッション](https://github.com/hejibin20/look_at_me-releases/discussions)
 
-「設定 → ご意見・ご要望」からご連絡ください。不具合の報告には Mirror のバージョン、OS、再現手順があると助かります。画面やログを共有する前に個人情報を隠してください。
+「設定 → ご意見・ご要望」からご連絡ください。不具合の報告には Effidots のバージョン、OS、再現手順があると助かります。画面やログを共有する前に個人情報を隠してください。
 
 [著作権と利用条件](../../README.md#版权与使用许可--copyright-and-use)
