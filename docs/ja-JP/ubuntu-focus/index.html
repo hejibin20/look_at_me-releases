@@ -2,21 +2,11 @@
 <html lang="ja-JP">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ubuntu の集中モード | Effidots</title>
-<meta name="description" content="作業に必要なウィンドウをあらかじめ選んでおきます。予約時刻になると、Effidots がウィンドウのタイトルを確認し、許可されていないウィンドウを最小化します。予約の前にルールを試してみてください。">
 <meta name="referrer" content="no-referrer">
-<meta name="theme-color" content="#ffffff">
+<meta http-equiv="refresh" content="0; url=https://hejibin20.github.io/Effidots/ja-JP/ubuntu-focus/">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Effidots — このページは移転しました。</title>
 <link rel="canonical" href="https://hejibin20.github.io/Effidots/ja-JP/ubuntu-focus/">
-<link rel="alternate" hreflang="en-US" href="https://hejibin20.github.io/Effidots/ubuntu-focus/">
-<link rel="alternate" hreflang="zh-CN" href="https://hejibin20.github.io/Effidots/zh-CN/ubuntu-focus/">
-<link rel="alternate" hreflang="zh-TW" href="https://hejibin20.github.io/Effidots/zh-TW/ubuntu-focus/">
-<link rel="alternate" hreflang="ja-JP" href="https://hejibin20.github.io/Effidots/ja-JP/ubuntu-focus/">
-<link rel="alternate" hreflang="ko-KR" href="https://hejibin20.github.io/Effidots/ko-KR/ubuntu-focus/">
-<link rel="alternate" hreflang="es-ES" href="https://hejibin20.github.io/Effidots/es-ES/ubuntu-focus/">
-<link rel="alternate" hreflang="fr-FR" href="https://hejibin20.github.io/Effidots/fr-FR/ubuntu-focus/">
-<link rel="alternate" hreflang="pt-BR" href="https://hejibin20.github.io/Effidots/pt-BR/ubuntu-focus/">
-<link rel="alternate" hreflang="x-default" href="https://hejibin20.github.io/Effidots/ubuntu-focus/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Effidots">
 <meta property="og:locale" content="ja_JP">
@@ -31,51 +21,16 @@
 <meta name="twitter:title" content="Ubuntu の集中モード | Effidots">
 <meta name="twitter:description" content="作業に必要なウィンドウをあらかじめ選んでおきます。予約時刻になると、Effidots がウィンドウのタイトルを確認し、許可されていないウィンドウを最小化します。予約の前にルールを試してみてください。">
 <meta name="twitter:image" content="https://hejibin20.github.io/Effidots/assets/ja-JP/focus.webp">
-<link rel="icon" type="image/png" href="../../assets/mirror.png">
-<link rel="stylesheet" href="../../assets/site.css">
-<link rel="stylesheet" href="../../assets/ubuntu-focus.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Ubuntu の集中モード | Effidots", "url": "https://hejibin20.github.io/Effidots/ja-JP/ubuntu-focus/", "description": "作業に必要なウィンドウをあらかじめ選んでおきます。予約時刻になると、Effidots がウィンドウのタイトルを確認し、許可されていないウィンドウを最小化します。予約の前にルールを試してみてください。", "inLanguage": "ja-JP", "image": "https://hejibin20.github.io/Effidots/assets/ja-JP/focus.webp", "isPartOf": {"@type": "WebSite", "name": "Effidots", "url": "https://hejibin20.github.io/Effidots/"}, "about": {"@type": "SoftwareApplication", "name": "Effidots", "alternateName": "Mirror", "url": "https://hejibin20.github.io/Effidots/ja-JP/", "operatingSystem": "Ubuntu 22.04+ amd64", "applicationCategory": "ProductivityApplication", "softwareRequirements": "Ubuntu 22.04+ amd64 · glibc ≥ 2.35", "screenshot": "https://hejibin20.github.io/Effidots/assets/ja-JP/focus.webp", "downloadUrl": "https://github.com/hejibin20/Effidots/releases/latest"}}</script>
-<script defer src="../../assets/site.js?v=3"></script>
+<style>
+body { margin: 12vh auto; max-width: 38rem; padding: 0 1.5rem; color: #112c4b; font: 1rem/1.6 system-ui,sans-serif; }
+h1 { margin: 0; font-size: 1.5rem; }
+a { color: #00695f; text-underline-offset: .2em; overflow-wrap: anywhere; }
+</style>
 </head>
-<body class="cjk">
-<header class="bar">
-<div class="wrap navigation">
-<a class="brand" href="../"><img class="logo" width="42" height="42" src="../../assets/mirror.png" alt="">Effidots</a>
-<nav class="mainnav"><a href="../#calendar">作業カレンダー</a><a href="#timing">集中時間の予約</a><a href="../#privacy">プライバシー</a><a class="community" href="https://github.com/hejibin20/Effidots/discussions">ディスカッション</a><a href="https://github.com/hejibin20/Effidots/tree/main/Languages/%E6%97%A5%E6%9C%AC%E8%AA%9E">使い方 <svg viewBox="0 0 24 24" aria-hidden="true" class="i" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a></nav>
-<div class="right"><details class="lang"><summary aria-label="言語を選択 · 日本語"><svg viewBox="0 0 24 24" aria-hidden="true" class="i" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg><span>日本語</span><svg viewBox="0 0 24 24" aria-hidden="true" class="i" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="picker"><a href="../../ubuntu-focus/" lang="en-US" hreflang="en-US">English</a><a href="../../zh-CN/ubuntu-focus/" lang="zh-CN" hreflang="zh-CN">简体中文</a><a href="../../zh-TW/ubuntu-focus/" lang="zh-TW" hreflang="zh-TW">繁體中文</a><a href="../../ja-JP/ubuntu-focus/" lang="ja-JP" hreflang="ja-JP" aria-current="page">日本語<svg viewBox="0 0 24 24" aria-hidden="true" class="i" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m5 12 4 4L19 6"/></svg></a><a href="../../ko-KR/ubuntu-focus/" lang="ko-KR" hreflang="ko-KR">한국어</a><a href="../../es-ES/ubuntu-focus/" lang="es-ES" hreflang="es-ES">Español</a><a href="../../fr-FR/ubuntu-focus/" lang="fr-FR" hreflang="fr-FR">Français</a><a href="../../pt-BR/ubuntu-focus/" lang="pt-BR" hreflang="pt-BR">Português</a></div></details>
-<a class="btn navbtn" href="#download">ダウンロード<svg viewBox="0 0 24 24" aria-hidden="true" class="i" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg></a></div>
-</div></header>
-<main id="top">
-<section class="hero"><div class="wrap intro">
-<div class="pitch">
-<h1>Ubuntu で集中時間を予約する</h1>
-<p>作業に必要なウィンドウをあらかじめ選んでおきます。予約時刻になると、Effidots がウィンドウのタイトルを確認し、許可されていないウィンドウを最小化します。予約の前にルールを試してみてください。</p>
-<div class="actions"><a class="btn primary" href="#download"><svg viewBox="0 0 24 24" aria-hidden="true" class="i" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg>Ubuntu 版をダウンロード</a><a class="btn secondary" href="#example">設定例を見る<svg viewBox="0 0 24 24" aria-hidden="true" class="i" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div>
-<div class="systems">Ubuntu 22.04+ amd64 <span>·</span> X11 / GNOME Wayland</div>
-<div class="systems"><a href="https://hejibin20.github.io/Effidots/ja-JP/ubuntu-focus/">Effidots の新サイト ↗</a></div>
-</div>
-<figure class="focuspic"><a class="enlarge" href="../../assets/ja-JP/focus.webp" aria-label="拡大表示 · 画面例 · 集中時間の予約"><img src="../../assets/ja-JP/focus.webp" width="1120" height="1283" alt="画面例 · 集中時間の予約" fetchpriority="high"><span class="expand"><svg viewBox="0 0 24 24" aria-hidden="true" class="i" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5M9 20H4v-5"/></svg></span></a><figcaption>画面例 · 集中時間の予約</figcaption></figure>
-</div></section>
-<div class="promise"><div class="wrap"><svg viewBox="0 0 24 24" aria-hidden="true" class="i" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M12 2 4 5v7c0 5 5 9 8 10 3-1 8-5 8-10V5zM8.5 12l2.5 2.5 4.5-5"/></svg><span>3つの記録モード · 登録不要 · 記録は端末内に保存</span></div></div>
-<section class="wrap example" id="example">
-<div class="text"><h2>同じルールで 3 つのウィンドウを判定</h2><p>「保存済みルール」で「許可する語」に「Thesis Draft」と「arXiv」を、「除外する語」に「YouTube」を追加します。保存後に「ルールを試す」を選び、必要なウィンドウを一つずつ開きます。試用はいつでも終了できます。</p><p class="tip">文書やページのタイトルからキーワードを選びましょう。「Firefox」を許可すると、タイトルに「Firefox」が含まれるタブがすべて許可されることがあります。</p></div>
-<ul class="results"><li><div><strong lang="en"><mark>Thesis Draft</mark>.odt — LibreOffice Writer</strong><p>文書のタイトルに許可した語が含まれています。</p></div><span class="verdict"><svg viewBox="0 0 24 24" aria-hidden="true" class="i" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m5 12 4 4L19 6"/></svg>許可</span></li><li><div><strong lang="en"><mark>arXiv</mark> — Mozilla Firefox</strong><p>ページのタイトルに許可した語が含まれています。</p></div><span class="verdict"><svg viewBox="0 0 24 24" aria-hidden="true" class="i" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m5 12 4 4L19 6"/></svg>許可</span></li><li><div><strong lang="en"><mark>arXiv</mark> – <mark class="excluded">YouTube</mark> — Mozilla Firefox</strong><p>除外する語が優先されるため、タイトルに「arXiv」が含まれていてもブロックされます。</p></div><span class="verdict"><svg viewBox="0 0 24 24" aria-hidden="true" class="i" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 6l12 12M6 18 18 6"/></svg>ブロック</span></li></ul>
-</section>
-<section id="timing"><div class="wrap timing">
-<h2>1 時間をどう数える？</h2><p>1 回だけ予約することも、月曜から金曜まで毎日繰り返すこともできます。09:00 から 1 時間の予約でも、計測方式によって終了時刻が変わります。</p>
-<dl><div><dt><svg viewBox="0 0 24 24" aria-hidden="true" class="i" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>経過時間</dt><dd>パソコンをスリープさせたり電源を切ったりしても、10:00 に終了します。</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true" class="i" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>画面点灯時間</dt><dd>画面が点灯し、ロックされていない時間が合計 1 時間になると終了します。</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true" class="i" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>作業時間</dt><dd>許可されたウィンドウでの操作時間が合計 1 時間になると終了します。自動採点が必要です。</dd></div></dl>
-<aside><strong>保存する前に</strong><p>お守りを使った緊急終了や予約の取り消しを許可するかどうかを選びます。保存後は変更できません。パソコンを再起動しても、進行中の集中モードは解除されません。</p></aside>
-</div></section>
-<section class="wrap faq"><h2>Ubuntu で Effidots を使う</h2>
-<details class="explain"><summary>Wayland に対応していますか？<svg viewBox="0 0 24 24" aria-hidden="true" class="i" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>集中モードは X11 と Wayland 上の GNOME に対応しています。GNOME で Wayland を使う場合は、Effidots の GNOME Shell 拡張機能が必要です。インストール後にログインし直す必要がある場合があります。ほかの Wayland デスクトップ環境では集中モードを利用できません。</p></details><details class="explain"><summary>スクリーンショットの撮影は必須ですか？<svg viewBox="0 0 24 24" aria-hidden="true" class="i" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>いいえ。「タイトルのみ」を選ぶと、画面を撮影せずに作業時間を記録できます。集中モードを始める前に、Effidots Timeline のタイムラインで Effidots が認識したタイトルを確認できます。記録はお使いのパソコンに保存されます。</p></details><details class="explain"><summary>Ubuntu で Cold Turkey の代わりに使えますか？<svg viewBox="0 0 24 24" aria-hidden="true" class="i" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>時間帯ごとに使えるウィンドウを予約したい場合は、代わりに使えます。Effidots はウィンドウのタイトルを確認し、読み取れる URL も除外キーワードと照合します。ネットワーク通信はフィルタリングしません。まずは普段使うアプリやページでルールを試してください。</p></details>
-<a class="more" href="../">Effidots について <svg viewBox="0 0 24 24" aria-hidden="true" class="i" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></section>
-<section id="download"><div class="wrap download"><h2>Ubuntu 版をダウンロード</h2>
-<div class="installers"><a class="btn primary installer" href="https://github.com/hejibin20/Effidots/releases/latest" data-os="ubuntu"><svg viewBox="0 0 24 24" aria-hidden="true" class="i" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg><span>Ubuntu 22.04+ <small>.deb</small></span></a></div>
-<p class="req">Ubuntu 22.04+ amd64 · glibc ≥ 2.35</p>
-<div class="mirrors"><a href="https://github.com/hejibin20/Effidots/releases/latest">GitHub <span id="version">リリースノート</span> <svg viewBox="0 0 24 24" aria-hidden="true" class="i" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a><a href="https://gitee.com/hejibin20/look_at_me-releases/releases">Gitee <svg viewBox="0 0 24 24" aria-hidden="true" class="i" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a></div>
-</div></section>
+<body>
+<main>
+<h1>Effidots</h1>
+<p>このページは移転しました。 <a href="https://hejibin20.github.io/Effidots/ja-JP/ubuntu-focus/">新しいページを開く</a></p>
 </main>
-<footer class="wrap footer"><a class="brand" href="../"><img class="logo" width="42" height="42" src="../../assets/mirror.png" alt="">Effidots</a>
-<nav><a href="https://github.com/hejibin20/Effidots/tree/main/Languages/%E6%97%A5%E6%9C%AC%E8%AA%9E">使い方</a><a href="https://github.com/hejibin20/Effidots/discussions">ディスカッション</a><a href="https://github.com/hejibin20/Effidots/issues/new">ご意見・ご要望</a><a href="https://github.com/hejibin20/Effidots#%E7%89%88%E6%9D%83%E4%B8%8E%E4%BD%BF%E7%94%A8%E8%AE%B8%E5%8F%AF--copyright-and-use">著作権と利用条件</a><a href="https://github.com/hejibin20/Effidots">GitHub <svg viewBox="0 0 24 24" aria-hidden="true" class="i" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a></nav></footer>
-<dialog aria-label="拡大表示"><form method="dialog"><button aria-label="閉じる"><svg viewBox="0 0 24 24" aria-hidden="true" class="i" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 6l12 12M6 18 18 6"/></svg></button></form><img alt=""></dialog>
-</body></html>
+</body>
+</html>
