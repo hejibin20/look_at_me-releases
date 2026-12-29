@@ -35,7 +35,7 @@ Na pontuação automática, atingir a meta diária de trabalho vale 1 ponto, com
 
 <p align="center">
   <a href="../../images/pt-BR/home.webp"><img src="../../images/pt-BR/home.webp" width="1080" alt="Tela inicial"></a><br>
-  <sub>Exemplo de uso</sub>
+  <sub>Os dados se baseiam nos registros reais do desenvolvedor, com alguns ajustes.</sub>
 </p>
 
 ## Lista de tarefas e anotações

@@ -35,7 +35,7 @@ Avec le calcul automatique, atteindre votre objectif quotidien rapporte 1 point.
 
 <p align="center">
   <a href="../../images/fr-FR/home.webp"><img src="../../images/fr-FR/home.webp" width="1080" alt="Écran d’accueil"></a><br>
-  <sub>Exemple d’utilisation</sub>
+  <sub>Ces données proviennent des relevés du développeur et ont été en partie modifiées.</sub>
 </p>
 
 ## Liste des tâches et notes

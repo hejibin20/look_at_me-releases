@@ -35,7 +35,7 @@ Reaching your daily work target earns 1 point, with a daily maximum of 1.5 point
 
 <p align="center">
   <a href="images/en-US/home.webp"><img src="images/en-US/home.webp" width="1080" alt="Dashboard"></a><br>
-  <sub>Example of Effidots in use</sub>
+  <sub>Based on the developer’s own records, with some details adjusted.</sub>
 </p>
 
 ## Tasks and notes

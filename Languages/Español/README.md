@@ -35,7 +35,7 @@ Con la puntuación automática, alcanzar tu objetivo diario vale 1 punto. El má
 
 <p align="center">
   <a href="../../images/es-ES/home.webp"><img src="../../images/es-ES/home.webp" width="1080" alt="Pantalla principal"></a><br>
-  <sub>Ejemplo de uso</sub>
+  <sub>Los datos se basan en los registros reales del desarrollador, con algunos cambios.</sub>
 </p>
 
 ## Lista de tareas y notas

@@ -35,7 +35,7 @@ Effidots用类似 GitHub 贡献图的彩色格子记录每天的工作投入。�
 
 <p align="center">
   <a href="../../images/zh-CN/home.webp"><img src="../../images/zh-CN/home.webp" width="1080" alt="Effidots 首页"></a><br>
-  <sub>此处为使用示意图</sub>
+  <sub>基于开发者的真实数据，展示内容与原始记录不完全一致。</sub>
 </p>
 
 ## 任务清单与心得笔记

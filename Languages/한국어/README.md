@@ -35,7 +35,7 @@ Effidots는 GitHub 기여도 그래프처럼 매일 일에 들인 노력을 색�
 
 <p align="center">
   <a href="../../images/ko-KR/home.webp"><img src="../../images/ko-KR/home.webp" width="1080" alt="홈 화면"></a><br>
-  <sub>사용 예시</sub>
+  <sub>개발자의 실제 기록을 바탕으로 일부 내용을 조정했습니다.</sub>
 </p>
 
 ## 할 일 목록과 하루 메모

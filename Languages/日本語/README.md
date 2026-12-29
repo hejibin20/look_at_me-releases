@@ -35,7 +35,7 @@ Effidots は GitHub のコントリビューショングラフのように、毎
 
 <p align="center">
   <a href="../../images/ja-JP/home.webp"><img src="../../images/ja-JP/home.webp" width="1080" alt="ホーム画面"></a><br>
-  <sub>使用例</sub>
+  <sub>開発者の実際の記録をもとに、一部を変更しています。</sub>
 </p>
 
 ## タスク一覧と振り返りメモ
