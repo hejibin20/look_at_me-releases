@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="https://github.com/hejibin20/Effidots/releases/latest"><img src="images/GitHub.svg" alt="Download · GitHub" width="122"></a>&nbsp;&nbsp;<a href="https://gitee.com/hejibin20/look_at_me-releases/releases"><img src="images/Gitee.svg" alt="Download · Gitee" width="122"></a><br>
-  <sub>Windows x64 · Ubuntu 22.04+ amd64 · <a href="https://github.com/hejibin20/Effidots/discussions">Discussions</a><br>No sign-up · Records stay on your device · Three recording modes</sub>
+  <sub>Windows x64 · Ubuntu 22.04+ amd64 · <a href="https://hejibin20.github.io/Effidots/">Effidots website</a> · <a href="https://github.com/hejibin20/Effidots/discussions">Discussions</a><br>No sign-up · Records stay on your device · Three recording modes</sub>
 </p>
 
 <p align="center">
