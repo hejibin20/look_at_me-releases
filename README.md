@@ -5,7 +5,6 @@
 </p>
 
 <h1 align="center">Effidots</h1>
-<p align="center"><sub>formerly Mirror</sub></p>
 <p align="center">
   <strong>Effidots tracks screen time and daily effort. Set limits online and build lasting habits to stay focused while studying, preparing for exams or doing research.</strong><br>
   Each square’s color shows the day’s score. Right-click a date to add notes and photos or plan tomorrow’s tasks. You can schedule focus sessions that count only time spent working in allowed windows.
@@ -144,11 +143,11 @@ You can send feedback from **Settings → Feedback**. For bugs, your Effidots ve
 
 Effidots 是闭源软件。你可以出于个人需要在自己的设备上下载安装和使用，也欢迎分享[GitHub 官方下载页](https://github.com/hejibin20/Effidots/releases)或 [Gitee 官方下载页](https://gitee.com/hejibin20/look_at_me-releases/releases)。除法律允许的情形外，未经授权，不得复制、修改或重新分发 Effidots 的专有代码和原创美术资源。
 
-本声明适用于 Effidots（原名 Mirror）已发布及未来发布的各个版本中著作权人依法享有权利的内容。各版本已有的授权及第三方组件许可不受影响。
+本声明适用于 Effidots 已发布及未来发布的各个版本中著作权人依法享有权利的内容。各版本已有的授权及第三方组件许可不受影响。
 
 Effidots is proprietary software. You may download, install and use it on your own devices for personal use. Please share the official download links. Except where permitted by law, copying, modifying or redistributing Effidots’ proprietary code or original artwork requires permission.
 
-This notice covers content in all past and future versions of Effidots (formerly Mirror) to which the copyright holder holds rights under applicable law. Existing permissions for each version and third-party licenses remain unaffected.
+This notice covers content in all past and future versions of Effidots to which the copyright holder holds rights under applicable law. Existing permissions for each version and third-party licenses remain unaffected.
 
 ### 第三方组件 · Third-party components
 

@@ -5,7 +5,6 @@
 </p>
 
 <h1 align="center">Effidots</h1>
-<p align="center"><sub>原名 Mirror</sub></p>
 <p align="center">
   <strong>一个记录屏幕使用、跟踪工作投入、约束网络行为、培养长期习惯的个人应用，帮助你在学习、备考、科研时减少分心、增强自律。</strong><br>
   格子颜色代表当天得分。右键点格子，写今天的图文日记，安排明天的任务。预约专注时，可选择只累计在指定窗口内工作的时间。

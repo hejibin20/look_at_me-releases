@@ -5,7 +5,6 @@
 </p>
 
 <h1 align="center">Effidots</h1>
-<p align="center"><sub>antes Mirror</sub></p>
 <p align="center">
   <strong>Effidots registra el tiempo de pantalla y el esfuerzo diario. Te ayuda a poner límites al uso de internet, adquirir hábitos duraderos y concentrarte al estudiar, preparar exámenes o investigar.</strong><br>
   El color de cada casilla indica la puntuación del día. Haz clic derecho para escribir en tu diario, añadir fotos o planificar las tareas de mañana. Puedes programar sesiones de concentración que solo cuenten el tiempo de trabajo en las ventanas permitidas.

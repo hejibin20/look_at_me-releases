@@ -5,7 +5,6 @@
 </p>
 
 <h1 align="center">Effidots</h1>
-<p align="center"><sub>antes Mirror</sub></p>
 <p align="center">
   <strong>O Effidots registra seu tempo de tela e sua dedicação diária. Ajuda você a limitar o uso da internet, criar hábitos duradouros e manter o foco nos estudos, na preparação para provas e na pesquisa.</strong><br>
   A cor de cada quadrado indica a pontuação do dia. Clique com o botão direito para escrever no diário, incluir fotos ou planejar as tarefas de amanhã. Você pode agendar sessões de foco que contem apenas o tempo de trabalho nas janelas permitidas.

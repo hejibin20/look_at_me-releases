@@ -5,7 +5,6 @@
 </p>
 
 <h1 align="center">Effidots</h1>
-<p align="center"><sub>anciennement Mirror</sub></p>
 <p align="center">
   <strong>Effidots suit votre temps d’écran et vos efforts quotidiens. L’application vous aide à limiter vos activités en ligne, à prendre des habitudes durables et à rester concentré pendant vos études, vos révisions ou vos recherches.</strong><br>
   La couleur de chaque case indique le score du jour. Un clic droit suffit pour tenir votre journal, ajouter des photos ou prévoir les tâches de demain. Vous pouvez programmer des séances de concentration qui ne comptent que le temps de travail dans les fenêtres autorisées.
