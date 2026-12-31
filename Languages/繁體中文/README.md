@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="https://github.com/hejibin20/Effidots/releases/latest"><img src="../../images/GitHub.svg" alt="下載 · GitHub" width="122"></a>&nbsp;&nbsp;<a href="https://gitee.com/hejibin20/look_at_me-releases/releases"><img src="../../images/Gitee.svg" alt="下載 · Gitee" width="122"></a><br>
-  <sub>Windows x64 · Ubuntu 22.04+ amd64 · <a href="https://hejibin20.github.io/Effidots/zh-TW/">Effidots 官網</a> · <a href="https://github.com/hejibin20/Effidots/discussions">社群討論</a><br>免註冊 · 記錄保存在本機 · 三種記錄模式可選</sub>
+  <sub>Windows x64 · Ubuntu 22.04+ amd64 · <a href="https://effidots.com/zh-TW/">Effidots 官網</a> · <a href="https://github.com/hejibin20/Effidots/discussions">社群討論</a><br>免註冊 · 記錄保存在本機 · 三種記錄模式可選</sub>
 </p>
 
 <p align="center">

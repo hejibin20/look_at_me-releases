@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="https://github.com/hejibin20/Effidots/releases/latest"><img src="../../images/GitHub.svg" alt="다운로드 · GitHub" width="122"></a>&nbsp;&nbsp;<a href="https://gitee.com/hejibin20/look_at_me-releases/releases"><img src="../../images/Gitee.svg" alt="다운로드 · Gitee" width="122"></a><br>
-  <sub>Windows x64 · Ubuntu 22.04+ amd64 · <a href="https://hejibin20.github.io/Effidots/ko-KR/">Effidots 공식 사이트</a> · <a href="https://github.com/hejibin20/Effidots/discussions">커뮤니티</a><br>가입 불필요 · 기록은 기기에 저장 · 세 가지 기록 모드 중 선택 가능</sub>
+  <sub>Windows x64 · Ubuntu 22.04+ amd64 · <a href="https://effidots.com/ko-KR/">Effidots 공식 사이트</a> · <a href="https://github.com/hejibin20/Effidots/discussions">커뮤니티</a><br>가입 불필요 · 기록은 기기에 저장 · 세 가지 기록 모드 중 선택 가능</sub>
 </p>
 
 <p align="center">
