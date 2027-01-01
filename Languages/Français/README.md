@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="https://github.com/hejibin20/Effidots/releases/latest"><img src="../../images/GitHub.svg" alt="Télécharger · GitHub" width="122"></a>&nbsp;&nbsp;<a href="https://gitee.com/hejibin20/look_at_me-releases/releases"><img src="../../images/Gitee.svg" alt="Télécharger · Gitee" width="122"></a><br>
-  <sub>Windows x64 · Ubuntu 22.04+ amd64 · <a href="https://effidots.com/fr-FR/">Site officiel d’Effidots</a> · <a href="https://github.com/hejibin20/Effidots/discussions">Communauté</a><br>Sans inscription · Données sur votre appareil · Trois modes d’enregistrement</sub>
+  <sub>Windows x64 · Ubuntu 22.04+ amd64 · <a href="https://effidots.com/fr-FR/?src=github">Site officiel d’Effidots</a> · <a href="https://github.com/hejibin20/Effidots/discussions">Communauté</a><br>Sans inscription · Données sur votre appareil · Trois modes d’enregistrement</sub>
 </p>
 
 <p align="center">
